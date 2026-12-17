@@ -12,6 +12,15 @@ The harpy is a flying mob that attacks by throwing razor feathers at you. Razor 
 - **Spawning:** only at Y 192 or higher, in any light level. Besides normal biome spawning, the mod makes its own spawn attempts on high terrain near players, keeping harpies at least 64 blocks apart.
 - **Sky City:** the Sky City's tower contains harpy spawners. See [Structures](Structures).
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/harpy-front-right.png" width="260" alt="Harpy, front right"></td><td align="center"><img src="images/mobs/harpy-back-left.png" width="260" alt="Harpy, back left"></td><td align="center"><img src="images/mobs/harpy-spin.png" width="260" alt="Harpy, rotating"></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=harpy"><kbd>&nbsp;Spin it yourself in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

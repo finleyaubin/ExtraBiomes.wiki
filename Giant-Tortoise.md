@@ -11,6 +11,15 @@ The giant tortoise is a very tough mob to encounter, especially in the early gam
 - Amphibious: it swims, breathes underwater and isn't pushed by flowing water.
 - Lightning damage against it is multiplied by 2,000.
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/giant_tortoise-front-right.png" width="260" alt="Giant Tortoise, front right"></td><td align="center"><img src="images/mobs/giant_tortoise-back-left.png" width="260" alt="Giant Tortoise, back left"></td><td align="center"><img src="images/mobs/giant_tortoise-spin.png" width="260" alt="Giant Tortoise, rotating"></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=giant_tortoise"><kbd>&nbsp;Spin it yourself in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

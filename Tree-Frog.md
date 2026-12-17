@@ -9,6 +9,15 @@ Treefrogs can be found in jungle biomes and their variants, as well as in swamps
 - Gets around by hopping and swims with a breaststroke.
 - Fall damage is reduced by 12 points, so hopping is safe but a long drop isn't.
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/treefrog-front-right.png" width="260" alt="Tree Frog, front right"></td><td align="center"><img src="images/mobs/treefrog-back-left.png" width="260" alt="Tree Frog, back left"></td><td align="center"><img src="images/mobs/treefrog-spin.png" width="260" alt="Tree Frog, rotating"></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=treefrog"><kbd>&nbsp;Spin it yourself in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

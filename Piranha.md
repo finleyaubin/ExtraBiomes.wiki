@@ -12,6 +12,21 @@ The piranha is a dangerous hostile mob that spawns in jungle and swamp water. An
 - **Spawn limit:** no new piranhas spawn once 30 are already nearby.
 - **Config:** the "weaker piranhas" option multiplies their damage by 0.4, lets only 40% of spawn attempts through and caps them at 12 in the world.
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/piranha-front-right.png" width="260" alt="Piranha, front right"></td><td align="center"><img src="images/mobs/piranha-back-left.png" width="260" alt="Piranha, back left"></td><td align="center"><img src="images/mobs/piranha-spin.png" width="260" alt="Piranha, rotating"></td></tr>
+</table>
+
+### Variants
+
+<table>
+<tr><td align="center"><img src="images/mobs/piranha-variant-1.png" width="180" alt="Piranha, Variant 1"><br><sub>Variant 1</sub></td><td align="center"><img src="images/mobs/piranha-variant-2.png" width="180" alt="Piranha, Variant 2"><br><sub>Variant 2</sub></td><td align="center"><img src="images/mobs/piranha-variant-3.png" width="180" alt="Piranha, Variant 3"><br><sub>Variant 3</sub></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=piranha"><kbd>&nbsp;Pick the texture and size in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

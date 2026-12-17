@@ -10,6 +10,15 @@ The worm can be found throughout the overworld, but most commonly in the rain or
 - **Picking up:** sneak and right-click a worm to put it in your inventory. A name tag name is kept.
 - **Breeding:** put two adult worms in a composter that has some compost in it. They use up one level of compost and a new worm comes out, provided there is open space below or beside the composter. Both parents then have a 5 minute cooldown.
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/worm-front-right.png" width="260" alt="Worm, front right"></td><td align="center"><img src="images/mobs/worm-back-left.png" width="260" alt="Worm, back left"></td><td align="center"><img src="images/mobs/worm-spin.png" width="260" alt="Worm, rotating"></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=worm"><kbd>&nbsp;Spin it yourself in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

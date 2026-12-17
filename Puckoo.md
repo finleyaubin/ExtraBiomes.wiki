@@ -15,6 +15,22 @@ The Puckoo is a chicken, koi and duck hybrid that likes eating the moss off pebb
 
 <img src="https://github.com/user-attachments/assets/6de7ce15-268c-418e-a579-2eb0b09f34f8" width="100%" alt="Puckoo concept art">
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/puckoo-front-right.png" width="260" alt="Puckoo, front right"></td><td align="center"><img src="images/mobs/puckoo-back-left.png" width="260" alt="Puckoo, back left"></td><td align="center"><img src="images/mobs/puckoo-spin.png" width="260" alt="Puckoo, rotating"></td></tr>
+</table>
+
+### Variants
+
+<table>
+<tr><td align="center"><img src="images/mobs/puckoo-white.png" width="180" alt="Puckoo, White"><br><sub>White</sub></td><td align="center"><img src="images/mobs/puckoo-brown.png" width="180" alt="Puckoo, Brown"><br><sub>Brown</sub></td><td align="center"><img src="images/mobs/puckoo-pink.png" width="180" alt="Puckoo, Pink"><br><sub>Pink</sub></td><td align="center"><img src="images/mobs/puckoo-yellow.png" width="180" alt="Puckoo, Yellow"><br><sub>Yellow</sub></td></tr>
+<tr><td align="center"><img src="images/mobs/puckoo-full-orange-markings.png" width="180" alt="Puckoo, Full orange markings"><br><sub>Full orange markings</sub></td><td align="center"><img src="images/mobs/puckoo-red-markings.png" width="180" alt="Puckoo, Red markings"><br><sub>Red markings</sub></td><td align="center"><img src="images/mobs/puckoo-semi-orange-markings.png" width="180" alt="Puckoo, Semi orange markings"><br><sub>Semi orange markings</sub></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=puckoo"><kbd>&nbsp;Pick the base and markings in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |

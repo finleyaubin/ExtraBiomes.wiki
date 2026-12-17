@@ -13,6 +13,21 @@ Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They 
 - **Beach spawns:** only between Y 62 and 64, with water within 5 blocks, and only 2% of otherwise valid attempts succeed.
 - Jellyfish can't be leashed.
 
+## 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/mobs/jellyfish-front-right.png" width="260" alt="Jellyfish, front right"></td><td align="center"><img src="images/mobs/jellyfish-back-left.png" width="260" alt="Jellyfish, back left"></td><td align="center"><img src="images/mobs/jellyfish-spin.png" width="260" alt="Jellyfish, rotating"></td></tr>
+</table>
+
+### Variants
+
+<table>
+<tr><td align="center"><img src="images/mobs/jellyfish-pink.png" width="180" alt="Jellyfish, Pink"><br><sub>Pink</sub></td><td align="center"><img src="images/mobs/jellyfish-purple.png" width="180" alt="Jellyfish, Purple"><br><sub>Purple</sub></td></tr>
+</table>
+
+<p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=jellyfish"><kbd>&nbsp;Pick the colour in the 3D viewer →&nbsp;</kbd></a></p>
+
 ## Overview
 
 | | |
