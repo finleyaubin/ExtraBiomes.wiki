@@ -19,7 +19,12 @@ A worm breeding machine (click to watch the video):
 
 Rename one worm **Archie** (with a capital A and the rest in lower case) and another **Ciaran** (capital letters don't matter), using name tags.
 
-- **Looks:** Archie grows a very long, thin extra tail, about 7 blocks of it, many times the length of the worm itself. Ciaran loses its rear segment, so it is half as long. The pictures in "Variants" under "3D model" show a normal worm, Archie (the whole tail, then a close-up) and Ciaran.
+- **Looks:** Archie grows a very long, thin extra tail, about 7 blocks of it, many times the length of the worm itself. Ciaran loses its rear segment, so it is half as long.
+
+<table>
+<tr><td align="center"><img src="images/mobs/worm-named-archie.png" width="180" alt="Worm named Archie"><br><sub>Archie, whole tail</sub></td><td align="center"><img src="images/mobs/worm-named-archie-close-up.png" width="180" alt="Worm named Archie, close-up"><br><sub>Archie, close-up of the worm</sub></td><td align="center"><img src="images/mobs/worm-named-ciaran.png" width="180" alt="Worm named Ciaran"><br><sub>Ciaran</sub></td></tr>
+</table>
+
 - **Breeding them:** put both in a composter with compost in it, the same as for normal breeding. The composter still uses up one level of compost and both worms get their 5 minute cooldown, but no baby worm comes out.
 - **What happens instead (Java):** a ring of lightning bolts starts to strike 50 blocks out from the composter's exit, two opposite bolts every fifth of a second, working their way round the full circle in about 6 seconds. When the ring closes, a horse named **Peter** appears at the exit with a random colour and stats. Every player within 100 blocks sees the title "Peter the horse is here" with the subtitle "Run." in red.
 - **On Bedrock:** the same pair simply produces a baby worm named **Pete**, and the names are matched without caring about capital letters.
@@ -31,12 +36,6 @@ Rename one worm **Archie** (with a capital A and the rest in lower case) and ano
 <table>
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/mobs/worm-front-right.png" width="260" alt="Worm, front right"></td><td align="center"><img src="images/mobs/worm-back-left.png" width="260" alt="Worm, back left"></td><td align="center"><img src="images/mobs/worm-spin.png" width="260" alt="Worm, rotating"></td></tr>
-</table>
-
-### Variants
-
-<table>
-<tr><td align="center"><img src="images/mobs/worm-normal.png" width="180" alt="Worm, Normal"><br><sub>Normal</sub></td><td align="center"><img src="images/mobs/worm-named-archie.png" width="180" alt="Worm, Named Archie"><br><sub>Named Archie</sub></td><td align="center"><img src="images/mobs/worm-named-archie-close-up-.png" width="180" alt="Worm, Named Archie (close-up)"><br><sub>Named Archie (close-up)</sub></td><td align="center"><img src="images/mobs/worm-named-ciaran.png" width="180" alt="Worm, Named Ciaran"><br><sub>Named Ciaran</sub></td></tr>
 </table>
 
 <p><a href="https://finleyaubin.github.io/ExtraBiomes/?mob=worm"><kbd>&nbsp;Spin it yourself in the 3D viewer →&nbsp;</kbd></a></p>
