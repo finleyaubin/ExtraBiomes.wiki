@@ -66,15 +66,13 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 
 ## ExtraBiomes features
 
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Lush grass
-- Lush grass placed
-- Select boulder
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Lush grass](Plants-and-Ground-Cover#lush-grass)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Biome tags
 

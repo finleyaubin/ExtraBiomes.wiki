@@ -60,11 +60,11 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 
 ## ExtraBiomes features
 
-- Bryce pillars tuff
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
-- Select taiga spike
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Ice spikes](Ice-and-Snow#ice-spikes)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Structures
 

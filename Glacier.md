@@ -69,26 +69,18 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 
 ## ExtraBiomes features
 
-- Glacier basalt pillar
-- Glacier blue ice
-- Glacier ceiling lavafall
-- Glacier crevasse
-- Glacier erratic
-- Glacier finish
-- Glacier ice
-- Glacier ice encased loot
-- Glacier lava pool
-- Glacier magma fissure
-- Glacier meltwater pool
-- Glacier meltwater stream
-- Glacier moraine
-- Glacier packed ice
-- Glacier snow pillar
-- Glacier surface pond
-- Glacier top ice
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Crevasses](Ice-and-Snow#crevasses)
+- [Glacial erratics](Rocks-and-Pillars#glacial-erratics)
+- [Glacier cave pillars](Caves-and-Ores#glacier-cave-pillars)
+- [Glacier ice](Ice-and-Snow#glacier-ice)
+- [Glacier lava](Water-and-Lava#glacier-lava)
+- [Glacier ponds and pools](Water-and-Lava#glacier-ponds-and-pools)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Ice-encased chests](Ice-and-Snow#ice-encased-chests)
+- [Meltwater streams](Water-and-Lava#meltwater-streams)
+- [Moraines](Rocks-and-Pillars#moraines)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Biome tags
 

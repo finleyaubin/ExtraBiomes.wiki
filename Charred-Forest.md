@@ -59,15 +59,12 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 ## ExtraBiomes features
 
-- Charred: burnt basalt
-- Charred: burnt magma
-- Charred: scatter fire
-- Charred: smoking ground
-- Charred placed
-- Huge glow mushroom underground
-- Select boulder
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Burning ground](Water-and-Lava#burning-ground)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Charred trees](Trees#charred-trees)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Biome tags
 

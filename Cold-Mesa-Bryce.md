@@ -59,10 +59,10 @@ Also like the frozen mesa plateau, this is a variant of the frozen mesa, but ins
 
 ## ExtraBiomes features
 
-- Bryce pillars terracotta
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Biome tags
 

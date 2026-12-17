@@ -59,9 +59,9 @@ These frozen mountain biomes were once mesa plateau's but as glacial erosion wor
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Biome tags
 

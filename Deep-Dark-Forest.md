@@ -58,11 +58,11 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Select boulder
-- Select mushroom underground
-- Select stick pile
-- Swamp huge mushroom
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
+- [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
 ## Biome tags
 

@@ -66,11 +66,11 @@ The shattered swamp is a variant of the swamp, with terrain generation similar t
 
 ## ExtraBiomes features
 
-- Bryce pillars tuff
-- Huge glow mushroom underground
-- Select mushroom underground
-- Shatteredswamp: shattered swamp bamboo
-- Swamp huge mushroom
+- [Bamboo](Plants-and-Ground-Cover#bamboo)
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
 ## Biome tags
 

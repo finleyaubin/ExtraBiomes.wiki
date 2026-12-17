@@ -77,14 +77,12 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Moss: jungle bush
-- Moss: moss carpet scatter
-- Moss: tall grass scatter
-- Palm placed
-- Select mushroom underground
-- Tropical: island grass floor
-- Tropical: tropical melon
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Island grass](Plants-and-Ground-Cover#island-grass)
+- [Melons](Plants-and-Ground-Cover#melons)
+- [Moss and bushes](Plants-and-Ground-Cover#moss-and-bushes)
+- [Palm trees](Trees#palm-trees)
 
 ## Structures
 

@@ -66,15 +66,14 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 ## ExtraBiomes features
 
-- Bryce pillars stone
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Select boulder
-- Select mushroom underground
-- Select stick pile
-- Select stone pillars
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
+- [Stone pillars](Rocks-and-Pillars#stone-pillars)
 
 ## Structures
 

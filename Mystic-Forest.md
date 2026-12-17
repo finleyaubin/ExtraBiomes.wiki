@@ -59,15 +59,12 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Mystic brown mushroom placed
-- Mystic flowers placed
-- Mystic goo conversion placed
-- Mystic grass placed
-- Mystic placed
-- Mystic red mushroom placed
-- Select mushroom underground
-- Swamp huge mushroom
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Goo](Water-and-Lava#goo)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Mystic plants](Plants-and-Ground-Cover#mystic-plants)
+- [Mystic trees](Trees#mystic-trees)
+- [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
 ## Biome tags
 

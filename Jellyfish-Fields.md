@@ -60,12 +60,9 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Jellycoral 1
-- Jellycoral 2
-- Jellycoral 3
-- Jellycoral 4
-- Select mushroom underground
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jellycoral](Landmarks#jellycoral)
 
 ## Structures
 

@@ -1,0 +1,102 @@
+[Features](Features) › Trees
+
+Trees that generate in ExtraBiomes biomes.
+
+## Charred trees
+
+Dead trees with basalt trunks and no leaves.
+
+**Generates in:** [Charred Forest](Charred-Forest)
+
+## Future trees
+
+White trees that grow in two heights.
+
+**Generates in:** [Future Desert](Future-Desert)
+
+### Future tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/future-2_tall_white_tree-south-front-right.png" width="260" alt="Future tree 1, front right"></td><td align="center"><img src="images/structures/future-2_tall_white_tree-south-back-left.png" width="260" alt="Future tree 1, back left"></td><td align="center"><img src="images/structures/future-2_tall_white_tree-south-spin.png" width="260" alt="Future tree 1, rotating"></td></tr>
+</table>
+
+### Future tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/future-3_tall_white_tree-south-front-right.png" width="260" alt="Future tree 2, front right"></td><td align="center"><img src="images/structures/future-3_tall_white_tree-south-back-left.png" width="260" alt="Future tree 2, back left"></td><td align="center"><img src="images/structures/future-3_tall_white_tree-south-spin.png" width="260" alt="Future tree 2, rotating"></td></tr>
+</table>
+
+## Giant jungle trees
+
+Huge jungle trees, in three variants.
+
+**Generates in:** [Floating Jungle](Floating-Jungle)
+
+### Giant Tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-front-right.png" width="260" alt="Giant Tree 1, front right"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-back-left.png" width="260" alt="Giant Tree 1, back left"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-spin.png" width="260" alt="Giant Tree 1, rotating"></td></tr>
+</table>
+
+### Giant Tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/floating_jungle-giant_tree_2-south-front-right.png" width="260" alt="Giant Tree 2, front right"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_2-south-back-left.png" width="260" alt="Giant Tree 2, back left"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_2-south-spin.png" width="260" alt="Giant Tree 2, rotating"></td></tr>
+</table>
+
+### Giant Tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/floating_jungle-giant_tree_3-south-front-right.png" width="260" alt="Giant Tree 3, front right"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_3-south-back-left.png" width="260" alt="Giant Tree 3, back left"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_3-south-spin.png" width="260" alt="Giant Tree 3, rotating"></td></tr>
+</table>
+
+## Larch trees
+
+Larches, both full grown and young, with some young spruce mixed in.
+
+**Generates in:** [Larch Forest](Larch-Forest) `Beta`
+
+## Mystic trees
+
+The trees of the Mystic Forest.
+
+**Generates in:** [Mystic Forest](Mystic-Forest)
+
+## Palm trees
+
+Palm trees, in several shapes.
+
+**Generates in:** [Grand Oasis](Grand-Oasis), [Tropical Island](Tropical-Island)
+
+### Palm Tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_1-south-front-right.png" width="260" alt="Palm Tree 1, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_1-south-back-left.png" width="260" alt="Palm Tree 1, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_1-south-spin.png" width="260" alt="Palm Tree 1, rotating"></td></tr>
+</table>
+
+### Palm Tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_2-south-front-right.png" width="260" alt="Palm Tree 2, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_2-south-back-left.png" width="260" alt="Palm Tree 2, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_2-south-spin.png" width="260" alt="Palm Tree 2, rotating"></td></tr>
+</table>
+
+### Palm Tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_3-south-front-right.png" width="260" alt="Palm Tree 3, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_3-south-back-left.png" width="260" alt="Palm Tree 3, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_3-south-spin.png" width="260" alt="Palm Tree 3, rotating"></td></tr>
+</table>
+
+### Palm Tree 4
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_4-south-front-right.png" width="260" alt="Palm Tree 4, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-back-left.png" width="260" alt="Palm Tree 4, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-spin.png" width="260" alt="Palm Tree 4, rotating"></td></tr>
+</table>

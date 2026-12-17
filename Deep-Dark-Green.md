@@ -47,13 +47,12 @@ This is a sub-biome to the deep dark, where the deep dark is competing with the 
 
 ## ExtraBiomes features
 
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Select boulder
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Biome tags
 

@@ -67,15 +67,14 @@ the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of
 
 ## ExtraBiomes features
 
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Mushroom island huge mushroom
-- Mushroom surface mycelium floor
-- Select boulder
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Fungle Jungle mushrooms](Giant-Mushrooms#fungle-jungle-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Mycelium floor](Plants-and-Ground-Cover#mycelium-floor)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Biome tags
 

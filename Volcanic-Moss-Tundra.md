@@ -56,16 +56,12 @@ The volcanic moss tundra is a biome inspred by the landscapes found in iceland. 
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Select mushroom underground
-- Volcanic moss tundra: basalt bank
-- Volcanic moss tundra: elevation moss
-- Volcanic moss tundra: high elevation moss floor
-- Volcanic moss tundra: lava flow kickstart
-- Volcanic moss tundra: lava river bank
-- Volcanic moss tundra: lava river core
-- Volcanic moss tundra: select rock formation
-- Volcanic moss tundra: select volcano
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Lava rivers](Water-and-Lava#lava-rivers)
+- [Volcanic moss](Plants-and-Ground-Cover#volcanic-moss)
+- [Volcanic rock formations](Rocks-and-Pillars#volcanic-rock-formations)
+- [Volcanoes](Water-and-Lava#volcanoes)
 
 ## Structures
 

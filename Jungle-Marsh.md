@@ -67,14 +67,13 @@ the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swam
 
 ## ExtraBiomes features
 
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Select boulder
-- Select mushroom underground
-- Select stick pile
-- Swamp huge mushroom
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
+- [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
 ## Biome tags
 

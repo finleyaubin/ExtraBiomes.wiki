@@ -20,3 +20,4 @@ A city of buildings on cloud islands, joined by paths.
 
 - [Sky City Buildings](Sky-City-Buildings)
 - [Sky City Islands and Paths](Sky-City-Islands-and-Paths)
+- [Sky City Clouds](Sky-City-Clouds)

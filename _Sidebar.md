@@ -43,8 +43,24 @@
 - [Sky City](Sky-City)
   - [Sky City Buildings](Sky-City-Buildings)
   - [Sky City Islands and Paths](Sky-City-Islands-and-Paths)
+  - [Sky City Clouds](Sky-City-Clouds)
 - [Desert Temples](Desert-Temples)
 - [Windmill](Windmill)
+
+</details>
+
+<details>
+<summary><b>Features</b></summary>
+
+- [Overview](Features)
+- [Trees](Trees)
+- [Giant Mushrooms](Giant-Mushrooms)
+- [Rocks and Pillars](Rocks-and-Pillars)
+- [Ice and Snow](Ice-and-Snow)
+- [Water and Lava](Water-and-Lava)
+- [Plants and Ground Cover](Plants-and-Ground-Cover)
+- [Landmarks](Landmarks)
+- [Caves and Ores](Caves-and-Ores)
 
 </details>
 

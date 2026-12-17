@@ -60,11 +60,10 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 
 ## ExtraBiomes features
 
-- Future desert circuit board
-- Future tree 2
-- Future tree 3
-- Huge glow mushroom underground
-- Select mushroom underground
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Circuit boards](Landmarks#circuit-boards)
+- [Future trees](Trees#future-trees)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 
 ## Structures
 

@@ -60,13 +60,12 @@ the moorlands biome is a hilly lowlands biome, covered in long grass, and podzol
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Moorland double tall grass placed
-- Moorland short dry grass placed
-- Moorland tall dry grass placed
-- Moorland waterlily placed
-- Select boulder
-- Select mushroom underground
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Double tall grass](Plants-and-Ground-Cover#double-tall-grass)
+- [Dry grass](Plants-and-Ground-Cover#dry-grass)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Water lilies](Plants-and-Ground-Cover#water-lilies)
 
 ## Structures
 

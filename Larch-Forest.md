@@ -65,17 +65,15 @@ Larch Forest is a cool forest of larch trees that generates on some of the mount
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Larch forest erratic
-- Larch forest kettle lake
-- Larch forest mossy rock
-- Larch forest short dry grass
-- Larch forest snow patch
-- Larch forest tall dry grass
-- Larch forest trees
-- Larch forest young trees
-- Select boulder
-- Select mushroom underground
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Dry grass](Plants-and-Ground-Cover#dry-grass)
+- [Glacial erratics](Rocks-and-Pillars#glacial-erratics)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Kettle lakes](Water-and-Lava#kettle-lakes)
+- [Larch trees](Trees#larch-trees)
+- [Mossy rocks](Rocks-and-Pillars#mossy-rocks)
+- [Snow patches](Ice-and-Snow#snow-patches)
 
 ## Biome tags
 

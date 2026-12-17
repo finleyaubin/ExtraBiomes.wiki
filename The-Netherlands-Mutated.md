@@ -59,21 +59,11 @@ Like the Netherlands but with wheat fields instead of tulips.
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Netherlands basalt blobs
-- Netherlands basalt pillar
-- Netherlands blackstone blobs
-- Netherlands coal ore
-- Netherlands copper ore
-- Netherlands diamond ore
-- Netherlands emerald ore
-- Netherlands gold ore
-- Netherlands iron ore
-- Netherlands lapis ore
-- Netherlands quartz ore
-- Netherlands redstone ore
-- Netherlands wheat floor
-- Select mushroom underground
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Netherrack ores](Caves-and-Ores#netherrack-ores)
+- [Netherrack underground](Caves-and-Ores#netherrack-underground)
+- [Wheat fields](Plants-and-Ground-Cover#wheat-fields)
 
 ## Structures
 

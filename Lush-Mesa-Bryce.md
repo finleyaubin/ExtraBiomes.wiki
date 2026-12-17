@@ -66,15 +66,14 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 
 ## ExtraBiomes features
 
-- Bryce pillars terracotta
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Lush grass placed
-- Select boulder
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Lush grass](Plants-and-Ground-Cover#lush-grass)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Biome tags
 

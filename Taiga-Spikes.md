@@ -60,10 +60,10 @@ The taiga spikes biome is a variation of the ice spikes biome that contains ever
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
-- Select taiga spike
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Ice spikes](Ice-and-Snow#ice-spikes)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Structures
 

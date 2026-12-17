@@ -60,9 +60,9 @@ Ever wondered what would happen to a mesa biome over the winter? well, this is i
 
 ## ExtraBiomes features
 
-- Huge glow mushroom underground
-- Select mushroom underground
-- Select snow drift
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Biome tags
 

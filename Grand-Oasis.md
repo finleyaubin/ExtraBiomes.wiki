@@ -66,12 +66,12 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 
 ## ExtraBiomes features
 
-- Grand oasis dead bush placed
-- Grand oasis palm placed
-- Huge glow mushroom underground
-- Oasis: select fossil
-- Oasis puddle scatter
-- Select mushroom underground
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Dead bushes](Plants-and-Ground-Cover#dead-bushes)
+- [Fossils](Landmarks#fossils)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Oasis puddles](Water-and-Lava#oasis-puddles)
+- [Palm trees](Trees#palm-trees)
 
 ## Structures
 
@@ -83,6 +83,46 @@ See [Desert Temples](Desert-Temples).
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-front-right.png" width="260" alt="Oasis Puddle, front right"></td><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-back-left.png" width="260" alt="Oasis Puddle, back left"></td><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-spin.png" width="260" alt="Oasis Puddle, rotating"></td></tr>
 </table>
+
+<details>
+<summary><b>Loot: Barrel</b></summary>
+
+*Pool 1, 3–6 rolls*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Iron Ingot | 1–5 | 60.0% |
+| Emerald | 1–5 | 26.7% |
+| Gold Ingot | 1–5 | 6.7% |
+| Diamond | 1 | 3.3% |
+| Experience Bottle | 1 | 3.3% |
+
+*Pool 2, 2–5 rolls*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Iron Nugget | 1–10 | 62.5% |
+| Lapis Lazuli | 1–10 | 25.0% |
+| Gold Nugget | 1–10 | 12.5% |
+
+*Pool 3, 1 roll*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Nothing | – | 83.3% |
+| Coast Armor Trim Smithing Template | 2 | 16.7% |
+
+*Pool 4, 1 roll*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Nothing | – | 80.0% |
+| Copper Nautilus Armor | 1 | 10.8% |
+| Iron Nautilus Armor | 1 | 5.4% |
+| Golden Nautilus Armor | 1 | 2.7% |
+| Diamond Nautilus Armor | 1 | 1.1% |
+
+</details>
 
 ## Biome tags
 

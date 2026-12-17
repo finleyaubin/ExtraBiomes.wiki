@@ -67,15 +67,14 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 
 ## ExtraBiomes features
 
-- Cave vine
-- Grass floor
-- Grass floor upper
-- Huge glow mushroom underground
-- Select boulder
-- Select floating island
-- Select giant jungle tree
-- Select mushroom underground
-- Select stick pile
+- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Cave vines](Caves-and-Ores#cave-vines)
+- [Floating islands](Landmarks#floating-islands)
+- [Giant jungle trees](Trees#giant-jungle-trees)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
+- [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
 ## Structures
 
@@ -92,6 +91,33 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-front-right.png" width="260" alt="Archipelago Ruin, front right"></td><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-back-left.png" width="260" alt="Archipelago Ruin, back left"></td><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-spin.png" width="260" alt="Archipelago Ruin, rotating"></td></tr>
 </table>
+
+<details>
+<summary><b>Loot: Chest</b></summary>
+
+*Pool 1, 1 roll*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Diamond Boots (enchanted at level 25; Feather Falling) | 1 | 30.0% |
+| Name Tag | 1 | 30.0% |
+| Saddle | 1 | 30.0% |
+| Enchanted Golden Apple | 1 | 10.0% |
+
+*Pool 2, 3–6 rolls*
+
+| Item | Count | Chance per roll |
+|---|---:|---:|
+| Bamboo | 4–12 | 15.0% |
+| Cocoa Beans | 4–10 | 15.0% |
+| Emerald | 2–6 | 15.0% |
+| Gold Ingot | 2–6 | 15.0% |
+| Jungle Sapling | 1–3 | 15.0% |
+| Diamond | 1–3 | 10.0% |
+| Experience Bottle | 2–5 | 10.0% |
+| Golden Apple | 1 | 5.0% |
+
+</details>
 
 ## Biome tags
 

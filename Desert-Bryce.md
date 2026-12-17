@@ -58,11 +58,10 @@ A desert biome with towering Bryce pillars
 
 ## ExtraBiomes features
 
-- Bryce pillars sand
-- Desert bryce short mud stalagmite
-- Desert bryce tall mud stalagmite
-- Huge glow mushroom underground
-- Select mushroom underground
+- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
+- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
+- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
+- [Mud stalagmites](Rocks-and-Pillars#mud-stalagmites)
 
 ## Structures
 
