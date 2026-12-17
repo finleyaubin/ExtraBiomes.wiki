@@ -34,7 +34,7 @@ Every biome, block, wood type, and structure has been migrated to Mojang's moder
 - All textures namespaced `extrabiomes_` to avoid cross-addon collisions.
 - Palm, Mystic, and Sky wood sets reworked and functional, including waterlogging.
 - Palm saplings have a custom model and grow correctly; palm/mushroom blocks break on water contact.
-- Palm leaves decay correctly and persist after placement.
+- <a href="Palm-Wood-Set#tree-logs-and-wood">Palm leaves</a> decay correctly and persist after placement.
 - Fixed dense cloud brick slabs/stairs, mushroom loot tables, pebbles, and stick pile rotation.
 
 ##### Mobs / Entities
@@ -155,7 +155,7 @@ Now that I have a working prototype for modern Minecraft Bedrock, I would like s
 #### Changes
 - All Biomes now generate again! :D
 - All Block Events have been updated to use the JavaScript API as opposed to the JSON-based event system
-- Dense Clouds and their variants now break a player's fall.
+- <a href="Clouds#dense-cloud">Dense Clouds</a> and their variants now break a player's fall.
 - Removed all river biomes as river transformations no longer work :(
 - removed variants of biomes that were just height changes, and either consolidated them into single biomes, had them replace things like mountains, or removed them.
 - Redesigned the Shattered Swamp:<img width="100%" alt="Screenshot_20251019_103906" src="https://github.com/user-attachments/assets/b78f75cd-1b9a-4cab-8316-c5a6e800ba11" />

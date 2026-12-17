@@ -81,7 +81,7 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 <table>
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-front-right.png" width="260" alt="Stone Pillar, front right"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-back-left.png" width="260" alt="Stone Pillar, back left"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-spin.png" width="260" alt="Stone Pillar, rotating"></td></tr>
+<tr><td align="center"><img src="images/structures/examples-stone_pillar_2-south-front-right.png" width="260" alt="Stone Pillar, front right"></td><td align="center"><img src="images/structures/examples-stone_pillar_2-south-back-left.png" width="260" alt="Stone Pillar, back left"></td><td align="center"><img src="images/structures/examples-stone_pillar_2-south-spin.png" width="260" alt="Stone Pillar, rotating"></td></tr>
 </table>
 
 ## Biome tags

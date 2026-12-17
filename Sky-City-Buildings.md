@@ -25,22 +25,22 @@ The five buildings that generate in a [Sky City](Sky-City).
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 4–6 | 41.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 0–2 | 8.3% |
+| <a href="https://minecraft.wiki/w/Gold_Nugget"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"></a> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> | 4–6 | 41.7% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"></a> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 0–2 | 8.3% |
 
 *Pool 2, 1–2 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"> Razor Feather | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"> Golden Axe (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"> Golden Boots (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"> Golden Chestplate (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"> Golden Helmet (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"> Golden Leggings (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"> Golden Sword | 1 | 12.5% |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"></a> <a href="Tools-and-Armour#razor-feather">Razor Feather</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Golden_Axe"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"></a> <a href="https://minecraft.wiki/w/Golden_Axe">Golden Axe</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"></a> <a href="https://minecraft.wiki/w/Golden_Boots">Golden Boots</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Chestplate"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"></a> <a href="https://minecraft.wiki/w/Golden_Chestplate">Golden Chestplate</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Helmet"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"></a> <a href="https://minecraft.wiki/w/Golden_Helmet">Golden Helmet</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Leggings"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"></a> <a href="https://minecraft.wiki/w/Golden_Leggings">Golden Leggings</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> | 1 | 12.5% |
 
 </details>
 
@@ -58,22 +58,22 @@ The five buildings that generate in a [Sky City](Sky-City).
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 4–6 | 41.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 0–2 | 8.3% |
+| <a href="https://minecraft.wiki/w/Gold_Nugget"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"></a> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> | 4–6 | 41.7% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"></a> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 0–2 | 8.3% |
 
 *Pool 2, 1–2 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"> Razor Feather | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"> Golden Axe (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"> Golden Boots (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"> Golden Chestplate (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"> Golden Helmet (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"> Golden Leggings (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"> Golden Sword | 1 | 12.5% |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"></a> <a href="Tools-and-Armour#razor-feather">Razor Feather</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Golden_Axe"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"></a> <a href="https://minecraft.wiki/w/Golden_Axe">Golden Axe</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"></a> <a href="https://minecraft.wiki/w/Golden_Boots">Golden Boots</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Chestplate"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"></a> <a href="https://minecraft.wiki/w/Golden_Chestplate">Golden Chestplate</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Helmet"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"></a> <a href="https://minecraft.wiki/w/Golden_Helmet">Golden Helmet</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Leggings"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"></a> <a href="https://minecraft.wiki/w/Golden_Leggings">Golden Leggings</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> | 1 | 12.5% |
 
 </details>
 
@@ -91,29 +91,29 @@ The five buildings that generate in a [Sky City](Sky-City).
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 4–6 | 33.3% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 0–3 | 16.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 0–3 | 16.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/gold_block.png" width="16" alt="" title="Gold Block"> Gold Block | 0–1 | 8.3% |
+| <a href="https://minecraft.wiki/w/Gold_Nugget"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"></a> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> | 4–6 | 33.3% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Diamond"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"></a> <a href="https://minecraft.wiki/w/Diamond">Diamond</a> | 0–3 | 16.7% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 0–3 | 16.7% |
+| <a href="https://minecraft.wiki/w/Gold_Block"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/gold_block.png" width="16" alt="" title="Gold Block"></a> <a href="https://minecraft.wiki/w/Gold_Block">Gold Block</a> | 0–1 | 8.3% |
 
 *Pool 2, 2–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="16" alt="" title="Diamond Razor Feather"> Diamond Razor Feather | 0–6 | 14.3% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_enchanted.png" width="16" alt="" title="Enchanted Book"> Enchanted Book (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"> Golden Axe (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"> Golden Boots (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"> Golden Chestplate (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"> Golden Helmet (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"> Golden Leggings (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"> Golden Sword (random enchantment) | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 7.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/totem.png" width="16" alt="" title="Totem of Undying"> Totem of Undying | 1 | 7.1% |
-| <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="16" alt="" title="Netherite Razor Feather"> Netherite Razor Feather | 1 | 7.1% |
+| <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="16" alt="" title="Diamond Razor Feather"></a> <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> | 0–6 | 14.3% |
+| <a href="https://minecraft.wiki/w/Enchanted_Golden_Apple"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"></a> <a href="https://minecraft.wiki/w/Enchanted_Golden_Apple">Enchanted Golden Apple</a> | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Apple"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"></a> <a href="https://minecraft.wiki/w/Golden_Apple">Golden Apple</a> | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Enchanted_Book"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_enchanted.png" width="16" alt="" title="Enchanted Book"></a> <a href="https://minecraft.wiki/w/Enchanted_Book">Enchanted Book</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Axe"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"></a> <a href="https://minecraft.wiki/w/Golden_Axe">Golden Axe</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"></a> <a href="https://minecraft.wiki/w/Golden_Boots">Golden Boots</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Chestplate"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"></a> <a href="https://minecraft.wiki/w/Golden_Chestplate">Golden Chestplate</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Helmet"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"></a> <a href="https://minecraft.wiki/w/Golden_Helmet">Golden Helmet</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Leggings"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"></a> <a href="https://minecraft.wiki/w/Golden_Leggings">Golden Leggings</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> (random enchantment) | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Saddle"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"></a> <a href="https://minecraft.wiki/w/Saddle">Saddle</a> | 1 | 7.1% |
+| <a href="https://minecraft.wiki/w/Totem_of_Undying"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/totem.png" width="16" alt="" title="Totem of Undying"></a> <a href="https://minecraft.wiki/w/Totem_of_Undying">Totem of Undying</a> | 1 | 7.1% |
+| <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="16" alt="" title="Netherite Razor Feather"></a> <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> | 1 | 7.1% |
 
 </details>
 
@@ -124,26 +124,26 @@ The five buildings that generate in a [Sky City](Sky-City).
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 4–6 | 40.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 0–3 | 30.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 0–3 | 20.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 0–2 | 10.0% |
+| <a href="https://minecraft.wiki/w/Gold_Nugget"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"></a> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> | 4–6 | 40.0% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–3 | 30.0% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 0–3 | 20.0% |
+| <a href="https://minecraft.wiki/w/Diamond"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"></a> <a href="https://minecraft.wiki/w/Diamond">Diamond</a> | 0–2 | 10.0% |
 
 *Pool 2, 1–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="16" alt="" title="Diamond Razor Feather"> Diamond Razor Feather | 0–6 | 23.1% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_enchanted.png" width="16" alt="" title="Enchanted Book"> Enchanted Book (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"> Golden Axe (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"> Golden Boots (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"> Golden Chestplate (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"> Golden Helmet (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"> Golden Leggings (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"> Golden Sword (random enchantment) | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 7.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/totem.png" width="16" alt="" title="Totem of Undying"> Totem of Undying | 1 | 7.7% |
+| <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="16" alt="" title="Diamond Razor Feather"></a> <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> | 0–6 | 23.1% |
+| <a href="https://minecraft.wiki/w/Golden_Apple"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"></a> <a href="https://minecraft.wiki/w/Golden_Apple">Golden Apple</a> | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Enchanted_Book"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_enchanted.png" width="16" alt="" title="Enchanted Book"></a> <a href="https://minecraft.wiki/w/Enchanted_Book">Enchanted Book</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Axe"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"></a> <a href="https://minecraft.wiki/w/Golden_Axe">Golden Axe</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"></a> <a href="https://minecraft.wiki/w/Golden_Boots">Golden Boots</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Chestplate"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"></a> <a href="https://minecraft.wiki/w/Golden_Chestplate">Golden Chestplate</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Helmet"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"></a> <a href="https://minecraft.wiki/w/Golden_Helmet">Golden Helmet</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Leggings"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"></a> <a href="https://minecraft.wiki/w/Golden_Leggings">Golden Leggings</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> (random enchantment) | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Saddle"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"></a> <a href="https://minecraft.wiki/w/Saddle">Saddle</a> | 1 | 7.7% |
+| <a href="https://minecraft.wiki/w/Totem_of_Undying"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/totem.png" width="16" alt="" title="Totem of Undying"></a> <a href="https://minecraft.wiki/w/Totem_of_Undying">Totem of Undying</a> | 1 | 7.7% |
 
 </details>
 
@@ -161,21 +161,21 @@ The five buildings that generate in a [Sky City](Sky-City).
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 4–6 | 41.7% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 0–2 | 8.3% |
+| <a href="https://minecraft.wiki/w/Gold_Nugget"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"></a> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> | 4–6 | 41.7% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Iron_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"></a> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 0–2 | 8.3% |
 
 *Pool 2, 1–2 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"> Razor Feather | 0–3 | 25.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"> Golden Axe (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"> Golden Boots (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"> Golden Chestplate (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"> Golden Helmet (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"> Golden Leggings (random enchantment) | 1 | 12.5% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"> Golden Sword | 1 | 12.5% |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="16" alt="" title="Razor Feather"></a> <a href="Tools-and-Armour#razor-feather">Razor Feather</a> | 0–3 | 25.0% |
+| <a href="https://minecraft.wiki/w/Golden_Axe"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_axe.png" width="16" alt="" title="Golden Axe"></a> <a href="https://minecraft.wiki/w/Golden_Axe">Golden Axe</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_boots.png" width="16" alt="" title="Golden Boots"></a> <a href="https://minecraft.wiki/w/Golden_Boots">Golden Boots</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Chestplate"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_chestplate.png" width="16" alt="" title="Golden Chestplate"></a> <a href="https://minecraft.wiki/w/Golden_Chestplate">Golden Chestplate</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Helmet"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_helmet.png" width="16" alt="" title="Golden Helmet"></a> <a href="https://minecraft.wiki/w/Golden_Helmet">Golden Helmet</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Leggings"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_leggings.png" width="16" alt="" title="Golden Leggings"></a> <a href="https://minecraft.wiki/w/Golden_Leggings">Golden Leggings</a> (random enchantment) | 1 | 12.5% |
+| <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> | 1 | 12.5% |
 
 </details>

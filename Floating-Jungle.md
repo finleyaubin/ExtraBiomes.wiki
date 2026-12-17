@@ -99,23 +99,23 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_boots.png" width="16" alt="" title="Diamond Boots"> Diamond Boots (enchanted at level 25; Feather Falling) | 1 | 30.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/name_tag.png" width="16" alt="" title="Name Tag"> Name Tag | 1 | 30.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 30.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 10.0% |
+| <a href="https://minecraft.wiki/w/Diamond_Boots"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_boots.png" width="16" alt="" title="Diamond Boots"></a> <a href="https://minecraft.wiki/w/Diamond_Boots">Diamond Boots</a> (enchanted at level 25; Feather Falling) | 1 | 30.0% |
+| <a href="https://minecraft.wiki/w/Name_Tag"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/name_tag.png" width="16" alt="" title="Name Tag"></a> <a href="https://minecraft.wiki/w/Name_Tag">Name Tag</a> | 1 | 30.0% |
+| <a href="https://minecraft.wiki/w/Saddle"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"></a> <a href="https://minecraft.wiki/w/Saddle">Saddle</a> | 1 | 30.0% |
+| <a href="https://minecraft.wiki/w/Enchanted_Golden_Apple"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"></a> <a href="https://minecraft.wiki/w/Enchanted_Golden_Apple">Enchanted Golden Apple</a> | 1 | 10.0% |
 
 *Pool 2, 3–6 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sapling_jungle.png" width="16" alt="" title="Jungle Sapling"> Jungle Sapling | 1–3 | 15.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bamboo.png" width="16" alt="" title="Bamboo"> Bamboo | 4–12 | 15.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_brown.png" width="16" alt="" title="Cocoa Beans"> Cocoa Beans | 4–10 | 15.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 2–6 | 15.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–6 | 15.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 10.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"> Experience Bottle | 2–5 | 10.0% |
-| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 5.0% |
+| <a href="https://minecraft.wiki/w/Jungle_Sapling"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sapling_jungle.png" width="16" alt="" title="Jungle Sapling"></a> <a href="https://minecraft.wiki/w/Jungle_Sapling">Jungle Sapling</a> | 1–3 | 15.0% |
+| <a href="https://minecraft.wiki/w/Bamboo"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bamboo.png" width="16" alt="" title="Bamboo"></a> <a href="https://minecraft.wiki/w/Bamboo">Bamboo</a> | 4–12 | 15.0% |
+| <a href="https://minecraft.wiki/w/Cocoa_Beans"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_brown.png" width="16" alt="" title="Cocoa Beans"></a> <a href="https://minecraft.wiki/w/Cocoa_Beans">Cocoa Beans</a> | 4–10 | 15.0% |
+| <a href="https://minecraft.wiki/w/Emerald"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"></a> <a href="https://minecraft.wiki/w/Emerald">Emerald</a> | 2–6 | 15.0% |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"></a> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 2–6 | 15.0% |
+| <a href="https://minecraft.wiki/w/Diamond"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"></a> <a href="https://minecraft.wiki/w/Diamond">Diamond</a> | 1–3 | 10.0% |
+| <a href="https://minecraft.wiki/w/Experience_Bottle"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"></a> <a href="https://minecraft.wiki/w/Experience_Bottle">Experience Bottle</a> | 2–5 | 10.0% |
+| <a href="https://minecraft.wiki/w/Golden_Apple"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"></a> <a href="https://minecraft.wiki/w/Golden_Apple">Golden Apple</a> | 1 | 5.0% |
 
 </details>
 

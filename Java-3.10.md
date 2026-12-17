@@ -65,7 +65,7 @@ this changelog is a brief overview of the whole java mod :)
 <img width="100%" alt="Sky City" src="https://github.com/user-attachments/assets/a4748f97-ffcc-4d73-a02e-485e7ecce3f5" />
 
 - A huge floating city above the mountains, built from a jigsaw structure with streets, roundabouts, fountains and buildings. The fountain's water pours through the island, so you can swim up into the city.
-- The **Cloud Condenser** is a building with a working Dense Cloud farm and a lectern with a book that explains how it works.
+- The **Cloud Condenser** is a building with a working <a href="Clouds#dense-cloud">Dense Cloud</a> farm and a lectern with a book that explains how it works.
 - The island has a lumpy outline, with an underbelly of hanging clouds, cloud lobes under the streets, fuzzy edges, rain streaks and long low cloud banks.
 - Sky trees come in three shapes, some with gilded trunks.
 - Chests use tiered common, rare and epic loot tables, including the razor feather line, golden apples, enchanted books and totems.
@@ -80,7 +80,7 @@ this changelog is a brief overview of the whole java mod :)
 #### Mobs
 <img width="100%" alt="Saddled Puckoos" src="https://github.com/user-attachments/assets/10488ce4-9c84-419a-b18c-ef23c84210bd" />
 
-- **Puckoo:** a chicken, koi and duck hybrid that likes eating the moss off pebbles. Tame it with a Mossy Pebble or by riding it. It can be saddled, and spawns on beaches.
+- **Puckoo:** a chicken, koi and duck hybrid that likes eating the moss off pebbles. Tame it with a <a href="Other-Items#mossy-pebble">Mossy Pebble</a> or by riding it. It can be saddled, and spawns on beaches.
 - **Giant Tortoise** Inspired by the giant tortoises from terraria, a hostile mob that drops scutes.
 - **Jellyfish:** found in Jellyfish Fields, and washes up on beaches and milked for jellyfish jam.
 - **Piranha:** comes in small, normal and large sizes. they are lured away with bait, they spawn in jungle and swamp water, a single one does little damage, but they can spawn in large groups which is where they get scary and there is a config option to make them less aggressive.
@@ -93,25 +93,25 @@ this changelog is a brief overview of the whole java mod :)
 <img width="100%" alt="All of the blocks added by the mod" src="https://github.com/user-attachments/assets/b664a534-c310-4971-bcfc-e02434d9d464" />
 
 - **Wood sets:** Mystic, Sky, Gilded Sky and Palm, each with a full set of blocks, stripped logs, doors, signs, hanging signs and boats.
-- **Dense Cloud:** a translucent cloud block with brick, slab and stair variants. It gives a floaty slow fall, and can be farmed (see below).
+- **<a href="Clouds#dense-cloud">Dense Cloud</a>:** a translucent cloud block with brick, slab and stair variants. It gives a floaty slow fall, and can be farmed (see below).
 - **Nether ores:** coal, copper, emerald, iron, lapis and redstone, found in The underground Netherlands.
-- **Grass Stone:** forms the sea floor of Jellyfish Fields can be crafted with grass and stone.
-- **Pebbles and Mossy Pebbles:** hold right-click and release to throw, like a bow, can be placed on the ground with a shift click and then stacked, and also mossy pebbles are used to breed puckoos.
-- Stick Piles, Black Sand and Black Sandstone, huge colored mushrooms, Goo, and Bait for luring piranhas.
-- **Gear and food:** Frog Helmet, Jellyfishing Net, Razor Feathers (diamond and netherite) and Cooked Piranha.
+- **<a href="Other-Blocks#grass-stone">Grass Stone</a>:** forms the sea floor of Jellyfish Fields can be crafted with grass and stone.
+- **Pebbles and <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>:** hold right-click and release to throw, like a bow, can be placed on the ground with a shift click and then stacked, and also mossy pebbles are used to breed puckoos.
+- <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a>, huge colored mushrooms, Goo, and Bait for luring piranhas.
+- **Gear and food:** <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a> (diamond and netherite) and <a href="Food#cooked-piranha">Cooked Piranha</a>.
 
 ##### Dense Cloud farming
 <img width="100%" alt="Dense Cloud Farm" src="https://github.com/user-attachments/assets/e274c269-ffec-41e7-9d5f-d41a5e558e93" />
 
-Build a column with magma at the bottom, water on top of it, and a blue ice block above the water. Dense Cloud then buds outward from any Dense Cloud next to the ice, in a flattened cloud shape.
+Build a column with magma at the bottom, water on top of it, and a blue ice block above the water. <a href="Clouds#dense-cloud">Dense Cloud</a> then buds outward from any <a href="Clouds#dense-cloud">Dense Cloud</a> next to the ice, in a flattened cloud shape.
 - The blue ice must be at Y 200 or higher, and at most 20 blocks above the water.
 - Cloud grows out to 10 blocks sideways and 5 blocks up or down from the ice.
-- It only buds from full Dense Cloud blocks, so place one next to the ice to start the farm. It never grows into a space a player or mob is standing in.
+- It only buds from full <a href="Clouds#dense-cloud">Dense Cloud</a> blocks, so place one next to the ice to start the farm. It never grows into a space a player or mob is standing in.
 - It breaks almost instantly and is easily blown up, so it can be harvested by hand or by machine.
 
 #### Recipes and Advancements
-- Recipes for Pebbles, Stick Piles, Razor Feathers, Cooked Piranha, Black Sand, Grass Stone, the Frog Helmet, the Jellyfishing Net and the Dense Cloud variants.
-- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting Mystic Planks, obtaining a Frog Helmet, eating Cooked Piranha, luring a piranha with bait, visiting The Netherlands and mining its diamond ore, and a challenge for visiting every biome the mod adds.
+- Recipes for Pebbles, <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a>, <a href="Food#cooked-piranha">Cooked Piranha</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a>, <a href="Other-Blocks#grass-stone">Grass Stone</a>, the <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the <a href="Clouds#dense-cloud">Dense Cloud</a> variants.
+- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, luring a piranha with bait, visiting The Netherlands and mining its diamond ore, and a challenge for visiting every biome the mod adds.
 
 #### Visuals and sound
 - LabPBR normal and specular maps are included for shader packs. Heightmaps and a few blocks still need tweaking.
@@ -150,7 +150,7 @@ A small beta update this time with a couple of bug fixes :)
 ## 3.10.0-beta-11
 
 ### ExtraBiomes for Java Edition v3.10.0 Beta 11
-Dense Cloud is now farmable, and the Sky City has a new building that shows you how, alongside a round of fixes from playtesting beta 10.
+<a href="Clouds#dense-cloud">Dense Cloud</a> is now farmable, and the Sky City has a new building that shows you how, alongside a round of fixes from playtesting beta 10.
 ### Changes
 
 #### World Generation
@@ -171,7 +171,7 @@ Dense Cloud is now farmable, and the Sky City has a new building that shows you 
 <img width="100%" alt="Cloud Condenser" src="https://github.com/user-attachments/assets/92845848-ad37-4cf1-a0c6-96de3db49604" />
 
 
-- New building: the Cloud Condenser. It has a magma-heated water tank with blue ice hung above it on a tall wooden frame, a puff of Dense Cloud already growing around the ice, and a lectern at the entrance with a book that walks through how the farm works. It sits on a trimmed brick plaza with benches, flowers and lantern posts. It generates along the Sky City paths like the other buildings.
+- New building: the Cloud Condenser. It has a magma-heated water tank with blue ice hung above it on a tall wooden frame, a puff of <a href="Clouds#dense-cloud">Dense Cloud</a> already growing around the ice, and a lectern at the entrance with a book that walks through how the farm works. It sits on a trimmed brick plaza with benches, flowers and lantern posts. It generates along the Sky City paths like the other buildings.
 
 
 #### Blocks
@@ -180,21 +180,21 @@ Dense Cloud is now farmable, and the Sky City has a new building that shows you 
 
 
 
-Dense Cloud can now be grown instead of only being mined from Sky Cities. Build a column with magma at the bottom, water on top of it, and a blue ice block above the water. Dense Cloud then buds outward from any Dense Cloud next to the ice, in a flattened cloud shape around it.
+<a href="Clouds#dense-cloud">Dense Cloud</a> can now be grown instead of only being mined from Sky Cities. Build a column with magma at the bottom, water on top of it, and a blue ice block above the water. <a href="Clouds#dense-cloud">Dense Cloud</a> then buds outward from any <a href="Clouds#dense-cloud">Dense Cloud</a> next to the ice, in a flattened cloud shape around it.
 
 - The blue ice must be at Y 200 or higher, around where Sky Cities generate, and at most 20 blocks above the water. The water has to sit directly on a magma block.
 - Cloud grows out to 10 blocks sideways and 5 blocks up or down from the ice.
-- Cloud only buds from existing Dense Cloud, so place a block of it next to the ice to start the farm. Only full Dense Cloud blocks bud, not the slabs, stairs or bricks.
+- Cloud only buds from existing <a href="Clouds#dense-cloud">Dense Cloud</a>, so place a block of it next to the ice to start the farm. Only full <a href="Clouds#dense-cloud">Dense Cloud</a> blocks bud, not the slabs, stairs or bricks.
 - Cloud never grows into a space a player or mob is standing in.
 - It breaks almost instantly or have a low blast resistance so can easily be exploded, so it can be harvested by hand or with a machine.
 
 
 #### Fixes
-- Palm leaves, along with the Mystic and Sky leaves, are now mined quickly with a hoe and with shears. They were missing from the leaves tag, so no tool was effective on them.
+- <a href="Palm-Wood-Set#tree-logs-and-wood">Palm leaves</a>, along with the Mystic and <a href="Sky-Wood-Set#tree-logs-and-wood">Sky leaves</a>, are now mined quickly with a hoe and with shears. They were missing from the leaves tag, so no tool was effective on them.
 - Palm logs and palm wood can now be stripped with an axe.
 - Fixed axes not stripping any of the Mystic, Sky, Gilded Sky or Palm logs and wood on the newest NeoForge versions.
-- Stripped Palm Wood is now counted as a log, and the palm and gilded sky logs now appear in the log item tags, so they work with recipes and tools that look for logs.
-- Added the missing block and item tags for our blocks, so recipes and other mods that ask for a whole group now accept ours. The Mystic, Sky, Palm and Gilded Sky doors, trapdoors, buttons, pressure plates, stairs, slabs, signs and hanging signs are now in the matching wooden tags. Saplings are now in the sapling tag, Black Sand in the sand tag, Dense Cloud and Black Sandstone stairs and slabs in the stairs and slabs tags, and the stripped logs and woods and the nether ores in the common `c:` tags. A test now checks that every wood type, sapling and nether ore is tagged on every loader.
+- <a href="Palm-Wood-Set#tree-logs-and-wood">Stripped Palm Wood</a> is now counted as a log, and the palm and gilded sky logs now appear in the log item tags, so they work with recipes and tools that look for logs.
+- Added the missing block and item tags for our blocks, so recipes and other mods that ask for a whole group now accept ours. The Mystic, Sky, Palm and Gilded Sky doors, trapdoors, buttons, pressure plates, stairs, slabs, signs and hanging signs are now in the matching wooden tags. Saplings are now in the sapling tag, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> in the sand tag, <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> stairs and slabs in the stairs and slabs tags, and the stripped logs and woods and the nether ores in the common `c:` tags. A test now checks that every wood type, sapling and nether ore is tagged on every loader.
 - Pebbles no longer destroy other blocks. Placing one used to wipe out redstone, levers and other small blocks on the ground, and pebbles generating in the world could replace tree trunks. They now only take the place of air, or of lava and water, and a pebble placed in water is waterlogged.
 - Jellyfish on beaches now only spawn between Y 62 and 64 and within 5 blocks of water, instead of anywhere on the sand.
 - Fixed signs and hanging signs from every wood type rendering with no board on the newest versions, leaving just floating text. They now show the proper sign, with matching textures for each wood.
@@ -233,7 +233,7 @@ An example worm farm using this setup can be shown here:
 <img width="100%" alt="20261004_013142" src="https://github.com/user-attachments/assets/d3edba15-43e2-42c7-beb4-995df3dbd6da" />
 <img width="100%" alt="20261004_013125" src="https://github.com/user-attachments/assets/ea6c21ca-36ee-4a53-85d1-6907151d3e59" />
 
-- The Frog Helmet and the Jellyfishing Net can now be crafted, using the same recipes as Bedrock.
+- The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> and the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> can now be crafted, using the same recipes as Bedrock.
 - Palm trees, and the log-supported leaves of the Floating Jungle giant trees, now decay when their logs are removed. Their leaves were being generated as permanent.
 - Huge mushroom blocks now render like vanilla ones: faces that used to touch another mushroom block show the pore texture once the neighbour is gone, instead of the cap texture.
 - Jellyfish now actually spawn in Jellyfish Fields. They shared a spawn cap of 5 with squid and dolphins; they now use the same, much larger, cap as piranhas. They stay rare on beaches, where only about one in fifty spawn attempts succeeds.
@@ -291,7 +291,7 @@ The clouds under the Sky City are redone so they look a bit more natural instead
 - Clouds under each street and building now hang as rounded lobes, and the gaps between paths are filled with organic oval slabs in several sizes instead of identical squares.
 - Larger clouds sit off to one side of the city instead of stacking up directly underneath it, with smaller cloudlets trailing off below and beside them so the clouds thin out gradually.
 - Sky trees now grow on some of the flat cloud in the gaps between paths and on the smaller flat-topped cloudlets.
-- The new Dense Cloud slabs and stairs round off the curves of the clouds, so their undersides and edges are smoother.
+- The new <a href="Clouds#dense-cloud">Dense Cloud</a> slabs and stairs round off the curves of the clouds, so their undersides and edges are smoother.
 - Cloud edges are fuzzier and some clouds hang thin threads of cloud from their undersides. A few clouds trail rain streaks, and long low cloud banks stretch out far from the city, some with trees of their own.
 - Sky trees come in three shapes now (the original, a tall spruce-like one and a broad round one), some with a gilded trunk, with saplings at their feet.
 - The fountain's water still pours through the island and falls to the ground, so you can swim up into the city.
@@ -299,8 +299,8 @@ The clouds under the Sky City are redone so they look a bit more natural instead
 #### Blocks
 <img width="100%" alt="New translucent dense clouds" src="https://github.com/user-attachments/assets/07565cd1-c8c7-4d0c-b680-15883b413329" />
 
-- Dense Cloud and Dense Cloud Brick (and the brick slab and stairs) are now slightly translucent.
-- Added Dense Cloud Slab and Dense Cloud Stairs, crafted from Dense Cloud like the brick versions. They break as easily as Dense Cloud and give the same floaty slow fall effect when you drop onto them.
+- <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> (and the brick slab and stairs) are now slightly translucent.
+- Added <a href="Clouds#dense-cloud">Dense Cloud Slab</a> and <a href="Clouds#dense-cloud">Dense Cloud Stairs</a>, crafted from <a href="Clouds#dense-cloud">Dense Cloud</a> like the brick versions. They break as easily as <a href="Clouds#dense-cloud">Dense Cloud</a> and give the same floaty slow fall effect when you drop onto them.
   
 
 
@@ -342,7 +342,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 <img width="100%" alt="2026-09-25_23 18 23" src="https://github.com/user-attachments/assets/06187c41-fe6f-445b-9d72-ba881425b33a" />
 
 - Added Nether Coal, Copper, Emerald, Iron, Lapis and Redstone Ores (ported from Bedrock), which replace the vanilla stone ores in The Netherlands.
-- Added Grass Stone (ported from Bedrock, including its rare Easter egg top texture). It now forms the sea floor of Jellyfish Fields wherever there is no moss. Craftable with short grass over stone.
+- Added <a href="Other-Blocks#grass-stone">Grass Stone</a> (ported from Bedrock, including its rare Easter egg top texture). It now forms the sea floor of Jellyfish Fields wherever there is no moss. Craftable with short grass over stone.
 - Custom wood signs (Mystic, Sky, Palm, Gilded Sky): fixed break particles showing the missing-texture sprite instead of the sign's plank texture.
 
 #### Visuals
@@ -428,12 +428,12 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 ### Changes
 
 #### Biomes
-- Fixed several Sky City structures having wrong or missing block states from the NBT porting tools - affected stair, fence gate, button, door, and trapdoor rotations, glass panes/fences not connecting, and a stripped Sky Log id typo that dropped it from structures entirely.
+- Fixed several Sky City structures having wrong or missing block states from the NBT porting tools - affected stair, fence gate, button, door, and trapdoor rotations, glass panes/fences not connecting, and a stripped <a href="Sky-Wood-Set#tree-logs-and-wood">Sky Log</a> id typo that dropped it from structures entirely.
 - Fixed several Sky City buildings and the windmill structure missing their chest loot tables.
 
 #### Items & Blocks
-- Fixed Palm Sapling's frond position being wrong (it looked disconnected from the trunk), and its leaf/frond faces not rendering when viewed from behind.
-- Fixed Pebble and Mossy Pebble blocks dropping nothing when broken.
+- Fixed <a href="Palm-Wood-Set#tree-logs-and-wood">Palm Sapling</a>'s frond position being wrong (it looked disconnected from the trunk), and its leaf/frond faces not rendering when viewed from behind.
+- Fixed Pebble and <a href="Other-Items#mossy-pebble">Mossy Pebble</a> blocks dropping nothing when broken.
 
 #### Beta status
 Still a beta release - the Java port remains newer and less battle-tested than the Bedrock addon, so please keep reporting anything that looks wrong on the GitHub issue tracker.
@@ -467,7 +467,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - Worms now spawn based on current weather (rare in clear weather, common in rain, guaranteed in thunder) instead of at a flat rate year-round.
 - Puckoos can now spawn naturally on beach biomes, instead of only being obtainable via eggs or breeding.
 - Piranha, Treefrog, Hoppleshroom, and Jellyfish spawn biomes are now driven by biome tags instead of hardcoded lists, so third-party swamp/mushroom biomes tagged into either mod-loader's convention tags pick up these spawns automatically - and this mod's own biomes now contribute back into those same tags.
-- Frog Helmet now has proper durability instead of being unbreakable.
+- <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> now has proper durability instead of being unbreakable.
 
 #### Compatibility
 <img width="100%" alt="2026-08-28_13 19 38" src="https://github.com/user-attachments/assets/20f1a5fb-2511-4305-b7dc-e4613c04aab5" />
@@ -491,7 +491,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - Rebalanced huge mushroom colors against vanilla's red/brown so modded colors actually show up in Mushroom Fields/Dark Forest instead of reading as barely-there.
 - Split the primary TerraBlender region in two and rebalanced region weights, spreading this mod's ~17 biomes across two regions instead of one to fix biome-adjacency generation quirks and rare-biome weighting.
 - Fixed the mesa "regular vanilla ore" fix from the last release never actually taking effect - it was written to the wrong (1.21+-style) tag path for this version of Minecraft.
-- Made Dense Cloud (and its brick/slab/stairs variants) properly translucent to light instead of fully opaque.
+- Made <a href="Clouds#dense-cloud">Dense Cloud</a> (and its brick/slab/stairs variants) properly translucent to light instead of fully opaque.
 - Stick piles no longer intersect trees/terrain they land inside of, or float over ledges and gaps - placement now checks the whole footprint's floor, not just one sampled point.
 - Raised stick pile placement by one block so it no longer sits sunk into the ground.
 - Fixed the stick pile item icon rendering with no inventory/GUI framing, and made it mineable with an axe.
@@ -504,7 +504,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 #### Mobs
 - Fixed piranhas not actually swimming to chase bait - their move-toward call was never picked up by their smooth-swimming AI, so they'd just stare at it instead of closing the distance.
 - Piranhas now vary in size (small/normal/large, weighted like Bedrock's spawn table), scaling health, attack damage, and their model/hitbox together instead of every piranha being identical.
-- Puckoos can now actually be tamed by feeding them a Mossy Pebble (their real Bedrock taming method) alongside the existing ride-and-buck path.
+- Puckoos can now actually be tamed by feeding them a <a href="Other-Items#mossy-pebble">Mossy Pebble</a> (their real Bedrock taming method) alongside the existing ride-and-buck path.
 - Puckoos now have proper ambient, hurt, and death sounds instead of borrowing a chicken's.
 - Added a saddle render layer so ridden Puckoos actually show their saddle.
 - Fixed several other small AI/model issues found during play testing (tortoise charge, hoppleshroom/treefrog hopping, tortoise shell roll pivot).
@@ -513,7 +513,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - Fixed several wood blocks across the Mystic, Sky, and Palm sets being misnamed "striped" instead of "stripped".
 - Gilded Sky wood was missing its Stripped Log and Stripped Wood blocks entirely - added, including their crafting recipes and creative tab entries.
 - Fixed block sounds to match the Bedrock reference: leaves no longer use a crystal-chime sound, huge mushroom blocks have a proper sound instead of falling back to wood, and Goo now has a slime squish sound instead of none at all.
-- Pebble and Mossy Pebble now have a short throw cooldown so they can't be spammed.
+- Pebble and <a href="Other-Items#mossy-pebble">Mossy Pebble</a> now have a short throw cooldown so they can't be spammed.
 - Bait now has proper gravity when thrown instead of barely falling, and floats up to rest at the water's surface instead of sinking to the bottom - keeping it reachable by piranhas.
 - Bait's model no longer renders upside down or offset from its hitbox, its worm animation is slowed down and no longer has all 9 worms wiggling in perfect sync, and its hitbox is now sized to match the model instead of a tiny placeholder box.
 - Landed bait is now a proper attackable target with much more health, so it survives as a decoy instead of being an inert prop only piranhas could interact with.
@@ -548,19 +548,19 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - Fixed the worm item's texture (it had a stray extra line baked into the bottom) and gave it a small flipbook animation.
 - Worm items can now be right-clicked against a block to place a worm entity, the same way a spawn egg works.
 - Fixed the small glow mushroom's item icon, which was missing/broken.
-- Pebble and Mossy Pebble blocks now pick-block to their placeable item form instead of the plain block form, and show a proper name instead of a raw key.
-- Fixed Stick Pile rotating onto the wrong axis when placed.
+- Pebble and <a href="Other-Items#mossy-pebble">Mossy Pebble</a> blocks now pick-block to their placeable item form instead of the plain block form, and show a proper name instead of a raw key.
+- Fixed <a href="Other-Blocks#stick-pile">Stick Pile</a> rotating onto the wrong axis when placed.
 - The 9 huge mushroom blocks (blue, purple, yellow, green, cyan, white, black, orange, glow) now only drop themselves with Silk Touch; otherwise they drop a small chance of the matching small mushroom, same as vanilla's mushroom blocks.
 
 #### Recipes
-- Pebbles and Mossy Pebbles are now craftable from Cobblestone and Mossy Cobblestone (and back).
-- Stick Piles are now craftable from 9 sticks (and back).
-- Diamond and Netherite Razor Feathers now have crafting recipes.
-- Cooked Piranha is now craftable via furnace, smoker, and campfire.
-- Black Sand can now be crafted by dyeing a batch of sand black.
+- Pebbles and <a href="Other-Items#mossy-pebble">Mossy Pebbles</a> are now craftable from Cobblestone and <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a> (and back).
+- <a href="Other-Blocks#stick-pile">Stick Piles</a> are now craftable from 9 sticks (and back).
+- Diamond and <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feathers</a> now have crafting recipes.
+- <a href="Food#cooked-piranha">Cooked Piranha</a> is now craftable via furnace, smoker, and campfire.
+- <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> can now be crafted by dyeing a batch of sand black.
 
 #### Achievements
-- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting Mystic Planks, obtaining a Frog Helmet, eating Cooked Piranha, visiting The Netherlands and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
+- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, visiting The Netherlands and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
 
 #### Fixed
 - Declared Fabric API and Architectury API as required runtime dependencies, so launchers correctly prompt for them instead of players hitting an unexplained crash.

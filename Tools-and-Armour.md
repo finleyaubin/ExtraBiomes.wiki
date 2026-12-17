@@ -4,33 +4,33 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"> | [Frog Helmet](#frog-helmet) | `extrabiomes:frog_helmet` |
-| <img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"> | [Razor Feather](#razor-feather) | `extrabiomes:razor_feather` |
-| <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> | [Diamond Razor Feather](#diamond-razor-feather) | `extrabiomes:diamond_razor_feather` |
-| <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> | [Netherite Razor Feather](#netherite-razor-feather) | `extrabiomes:netherite_razor_feather` |
-| <img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"> | [Bait](#bait) | `extrabiomes:bait` |
-| <img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"> | [Jellyfishing Net](#jellyfishing-net) | `extrabiomes:jellyfishing_net_empty` |
-| <img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"> | [Jellyfish In A Jellyfishing Net](#jellyfish-in-a-jellyfishing-net) | `extrabiomes:jellyfishing_net_full` |
+| <a href="Tools-and-Armour#frog-helmet"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></a> | [Frog Helmet](#frog-helmet) | `extrabiomes:frog_helmet` |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a> | [Razor Feather](#razor-feather) | `extrabiomes:razor_feather` |
+| <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a> | [Diamond Razor Feather](#diamond-razor-feather) | `extrabiomes:diamond_razor_feather` |
+| <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a> | [Netherite Razor Feather](#netherite-razor-feather) | `extrabiomes:netherite_razor_feather` |
+| <a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a> | [Bait](#bait) | `extrabiomes:bait` |
+| <a href="Tools-and-Armour#jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"></a> | [Jellyfishing Net](#jellyfishing-net) | `extrabiomes:jellyfishing_net_empty` |
+| <a href="Tools-and-Armour#jellyfish-in-a-jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"></a> | [Jellyfish In A Jellyfishing Net](#jellyfish-in-a-jellyfishing-net) | `extrabiomes:jellyfishing_net_full` |
 
 ## Frog Helmet
 
-<img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet">
+<a href="Tools-and-Armour#frog-helmet"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></a>
 
 | | |
 |---|---|
 | ID | `extrabiomes:frog_helmet` |
 | Armour points | 2 |
-| Repaired with | Frogs Legs |
+| Repaired with | <a href="Food#frogs-legs">Frogs Legs</a> |
 
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-turtle_helmet.png" width="48" alt="Turtle Helmet" title="Turtle Helmet"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Lime_Wool"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Turtle_Helmet"><img src="images/icons/minecraft-turtle_helmet.png" width="48" alt="Turtle Helmet" title="Turtle Helmet"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Lime_Wool"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Tools-and-Armour#frog-helmet"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Lime_Wool"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Lime_Wool"><img src="images/icons/minecraft-lime_wool.png" width="48" alt="Lime Wool" title="Lime Wool"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a></td></tr>
 </table>
 
-<sub>4× Lime Wool + 1× Turtle Helmet + 2× Frogs Legs</sub>
+<sub>4× <a href="https://minecraft.wiki/w/Lime_Wool">Lime Wool</a> + 1× <a href="https://minecraft.wiki/w/Turtle_Helmet">Turtle Helmet</a> + 2× <a href="Food#frogs-legs">Frogs Legs</a></sub>
 
 ### Used for
 
@@ -39,7 +39,7 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 
 ## Razor Feather
 
-<img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather">
+<a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a>
 
 | | |
 |---|---|
@@ -57,11 +57,11 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 
 Crafting or smelting:
 
-- <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> Diamond Razor Feather
+- <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a> <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a>
 
 ## Diamond Razor Feather
 
-<img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather">
+<a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a>
 
 | | |
 |---|---|
@@ -74,11 +74,11 @@ Crafting or smelting:
 - Sky City chests (rare)
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-diamond.png" width="48" alt="Diamond" title="Diamond"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Diamond"><img src="images/icons/minecraft-diamond.png" width="48" alt="Diamond" title="Diamond"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a></td></tr>
 </table>
 
-<sub>3× Razor Feather + 1× Diamond</sub>
+<sub>3× <a href="Tools-and-Armour#razor-feather">Razor Feather</a> + 1× <a href="https://minecraft.wiki/w/Diamond">Diamond</a></sub>
 
 ### Used for
 
@@ -86,11 +86,11 @@ Crafting or smelting:
 
 Crafting or smelting:
 
-- <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> Netherite Razor Feather
+- <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a> <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a>
 
 ## Netherite Razor Feather
 
-<img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather">
+<a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a>
 
 | | |
 |---|---|
@@ -102,12 +102,12 @@ Crafting or smelting:
 - Sky City chests (epic)
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-netherite_ingot.png" width="48" alt="Netherite Ingot" title="Netherite Ingot"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> <b>×8</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Netherite_Ingot"><img src="images/icons/minecraft-netherite_ingot.png" width="48" alt="Netherite Ingot" title="Netherite Ingot"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a> <b>×8</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td><td align="center" width="80" height="64"><a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a></td></tr>
 </table>
 
-<sub>8× Diamond Razor Feather + 1× Netherite Ingot</sub>
+<sub>8× <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> + 1× <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a></sub>
 
 ### Used for
 
@@ -116,7 +116,7 @@ Crafting or smelting:
 
 ## Bait
 
-<img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait">
+<a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a>
 
 | | |
 |---|---|
@@ -126,12 +126,12 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td><td align="center" width="80" height="64"><a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a></td></tr>
 </table>
 
-<sub>9× Worm</sub>
+<sub>9× <a href="Other-Items#worm">Worm</a></sub>
 
 ### Used for
 
@@ -140,7 +140,7 @@ Crafting or smelting:
 
 ## Jellyfishing Net
 
-<img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net">
+<a href="Tools-and-Armour#jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"></a>
 
 | | |
 |---|---|
@@ -152,12 +152,12 @@ Crafting or smelting:
 - Emptying a full net gives you this back.
 
 <table>
-<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/minecraft-string.png" width="48" alt="String" title="String"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"></td></tr>
-<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64">&nbsp;</td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td></tr>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/String"><img src="images/icons/minecraft-string.png" width="48" alt="String" title="String"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Tools-and-Armour#jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"></a></td></tr>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64">&nbsp;</td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td></tr>
 </table>
 
-<sub>1× String + 2× Stick</sub>
+<sub>1× <a href="https://minecraft.wiki/w/String">String</a> + 2× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
 ### Used for
 
@@ -165,7 +165,7 @@ Crafting or smelting:
 
 ## Jellyfish In A Jellyfishing Net
 
-<img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net">
+<a href="Tools-and-Armour#jellyfish-in-a-jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"></a>
 
 | | |
 |---|---|
@@ -174,7 +174,7 @@ Crafting or smelting:
 
 ### How to get it
 
-- Right-click a [Jellyfish](Jellyfish) with an empty Jellyfishing Net.
+- Right-click a [Jellyfish](Jellyfish) with an empty <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>.
 
 ### Used for
 

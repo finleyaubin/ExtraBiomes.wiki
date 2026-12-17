@@ -69,17 +69,17 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"> | Piranha | 1 | Always | – |
-| <img src="images/icons/minecraft-bone.png" width="48" alt="Bone" title="Bone"> | Bone | 1 | 25% (26% with Looting I, +1% per level above) | +1–2 per level |
+| <a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a> | <a href="Food#piranha">Piranha</a> | 1 | Always | – |
+| <a href="https://minecraft.wiki/w/Bone"><img src="images/icons/minecraft-bone.png" width="48" alt="Bone" title="Bone"></a> | <a href="https://minecraft.wiki/w/Bone">Bone</a> | 1 | 25% (26% with Looting I, +1% per level above) | +1–2 per level |
 
 ## Related items
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"> | Piranha | `extrabiomes:piranha` |
-| <img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"> | Cooked Piranha | `extrabiomes:cooked_piranha` |
-| <img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"> | Bait | `extrabiomes:bait` |
-| <img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"> | Worm | `extrabiomes:worm` |
+| <a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a> | <a href="Food#piranha">Piranha</a> | `extrabiomes:piranha` |
+| <a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a> | <a href="Food#cooked-piranha">Cooked Piranha</a> | `extrabiomes:cooked_piranha` |
+| <a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a> | <a href="Tools-and-Armour#bait">Bait</a> | `extrabiomes:bait` |
+| <a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a> | <a href="Other-Items#worm">Worm</a> | `extrabiomes:worm` |
 | <img src="images/icons/extrabiomes-piranha_spawn_egg.png" width="48" alt="Piranha Spawn Egg" title="Piranha Spawn Egg"> | Piranha Spawn Egg | `extrabiomes:piranha_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

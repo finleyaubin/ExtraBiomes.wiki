@@ -2,13 +2,13 @@
 
 <img src="https://github.com/user-attachments/assets/e95fa1db-a385-4aa9-8685-3cbee10705ab" width="100%" alt="Jellyfish">
 
-Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They come in 2 colours, pink and purple. Getting near one can cause it to sting you, and you can catch it in a Jellyfishing Net, or click it with a glass bottle to get a bottle of jellyfish jam.
+Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They come in 2 colours, pink and purple. Getting near one can cause it to sting you, and you can catch it in a <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, or click it with a glass bottle to get a bottle of jellyfish jam.
 
 ## Behaviour
 
 - **Sting:** every half second, players and hostile mobs touching a jellyfish take 2 damage and get Poison for 10 seconds.
-- **Jam:** using a glass bottle on a jellyfish gives a Bottle Of Jellyfish Jam. That jellyfish can't be milked again for 30 seconds.
-- **Catching:** using an empty Jellyfishing Net on a jellyfish picks it up.
+- **Jam:** using a glass bottle on a jellyfish gives a <a href="Food#bottle-of-jellyfish-jam">Bottle Of Jellyfish Jam</a>. That jellyfish can't be milked again for 30 seconds.
+- **Catching:** using an empty <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> on a jellyfish picks it up.
 - **On land:** a jellyfish out of water slowly flattens and turns grey. It doesn't suffocate.
 - **Beach spawns:** only between Y 62 and 64, with water within 5 blocks, and only 2% of otherwise valid attempts succeed.
 - Jellyfish can't be leashed.
@@ -65,9 +65,9 @@ Nothing. This mob has no loot table.
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"> | Jellyfishing Net | `extrabiomes:jellyfishing_net_empty` |
-| <img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"> | Jellyfish In A Jellyfishing Net | `extrabiomes:jellyfishing_net_full` |
-| <img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"> | Bottle Of Jellyfish Jam | `extrabiomes:jellyfish_jam_bottle` |
+| <a href="Tools-and-Armour#jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"></a> | <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> | `extrabiomes:jellyfishing_net_empty` |
+| <a href="Tools-and-Armour#jellyfish-in-a-jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"></a> | <a href="Tools-and-Armour#jellyfish-in-a-jellyfishing-net">Jellyfish In A Jellyfishing Net</a> | `extrabiomes:jellyfishing_net_full` |
+| <a href="Food#bottle-of-jellyfish-jam"><img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"></a> | <a href="Food#bottle-of-jellyfish-jam">Bottle Of Jellyfish Jam</a> | `extrabiomes:jellyfish_jam_bottle` |
 | <img src="images/icons/extrabiomes-jellyfish_spawn_egg.png" width="48" alt="Jellyfish Spawn Egg" title="Jellyfish Spawn Egg"> | Jellyfish Spawn Egg | `extrabiomes:jellyfish_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

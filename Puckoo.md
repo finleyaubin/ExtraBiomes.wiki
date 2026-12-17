@@ -6,8 +6,8 @@ The Puckoo is a chicken, koi and duck hybrid that likes eating the moss off pebb
 
 ## Behaviour
 
-- **Taming:** feed it Mossy Pebbles, or keep riding it until it stops bucking you off.
-- **Grazing:** walks to nearby Mossy Pebble Piles and eats them down one stage at a time, dropping a Pebble each time.
+- **Taming:** feed it <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>, or keep riding it until it stops bucking you off.
+- **Grazing:** walks to nearby <a href="Other-Blocks#mossy-pebble-pile">Mossy Pebble Piles</a> and eats them down one stage at a time, dropping a Pebble each time.
 - **Fall damage:** immune, including while ridden.
 - **Variants:** each Puckoo has a random base colour and koi marking.
 
@@ -63,14 +63,14 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/minecraft-feather.png" width="48" alt="Feather" title="Feather"> | Feather | 0–2 | Always | +0–1 per level |
+| <a href="https://minecraft.wiki/w/Feather"><img src="images/icons/minecraft-feather.png" width="48" alt="Feather" title="Feather"></a> | <a href="https://minecraft.wiki/w/Feather">Feather</a> | 0–2 | Always | +0–1 per level |
 
 ## Related items
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-mossy_pebble.png" width="48" alt="Mossy Pebble" title="Mossy Pebble"> | Mossy Pebble | `extrabiomes:mossy_pebble` |
-| <img src="images/icons/extrabiomes-pebble.png" width="48" alt="Pebble" title="Pebble"> | Pebble | `extrabiomes:pebble` |
+| <a href="Other-Items#mossy-pebble"><img src="images/icons/extrabiomes-mossy_pebble.png" width="48" alt="Mossy Pebble" title="Mossy Pebble"></a> | <a href="Other-Items#mossy-pebble">Mossy Pebble</a> | `extrabiomes:mossy_pebble` |
+| <a href="Other-Items#pebble"><img src="images/icons/extrabiomes-pebble.png" width="48" alt="Pebble" title="Pebble"></a> | <a href="Other-Items#pebble">Pebble</a> | `extrabiomes:pebble` |
 | <img src="images/icons/extrabiomes-puckoo_spawn_egg.png" width="48" alt="Puckoo Spawn Egg" title="Puckoo Spawn Egg"> | Puckoo Spawn Egg | `extrabiomes:puckoo_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

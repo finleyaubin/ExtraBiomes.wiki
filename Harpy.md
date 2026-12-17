@@ -6,7 +6,7 @@ The harpy is a flying mob that attacks by throwing razor feathers at you. Razor 
 
 ## Behaviour
 
-- Throws a Razor Feather (4 damage) about every 2 seconds, from up to 15 blocks away.
+- Throws a <a href="Tools-and-Armour#razor-feather">Razor Feather</a> (4 damage) about every 2 seconds, from up to 15 blocks away.
 - Attacks players, iron golems, snow golems and phantoms. Phantoms attack harpies back.
 - Takes no fall damage.
 - **Spawning:** only at Y 192 or higher, in any light level. Besides normal biome spawning, the mod makes its own spawn attempts on high terrain near players, keeping harpies at least 64 blocks apart.
@@ -47,8 +47,8 @@ Every vanilla Overworld biome. Group size 1, weight 50.
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"> | Razor Feather | 0–1 | 67% of each roll | +0–3 per level |
-| <img src="images/icons/minecraft-gold_ingot.png" width="48" alt="Gold Ingot" title="Gold Ingot"> | Gold Ingot | 0–1 | 33% of each roll | +0–1 per level |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a> | <a href="Tools-and-Armour#razor-feather">Razor Feather</a> | 0–1 | 67% of each roll | +0–3 per level |
+| <a href="https://minecraft.wiki/w/Gold_Ingot"><img src="images/icons/minecraft-gold_ingot.png" width="48" alt="Gold Ingot" title="Gold Ingot"></a> | <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> | 0–1 | 33% of each roll | +0–1 per level |
 
 The table is rolled 2 times, and each roll picks one of the items above.
 
@@ -56,9 +56,9 @@ The table is rolled 2 times, and each roll picks one of the items above.
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"> | Razor Feather | `extrabiomes:razor_feather` |
-| <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> | Diamond Razor Feather | `extrabiomes:diamond_razor_feather` |
-| <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> | Netherite Razor Feather | `extrabiomes:netherite_razor_feather` |
+| <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a> | <a href="Tools-and-Armour#razor-feather">Razor Feather</a> | `extrabiomes:razor_feather` |
+| <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a> | <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> | `extrabiomes:diamond_razor_feather` |
+| <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a> | <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> | `extrabiomes:netherite_razor_feather` |
 | <img src="images/icons/extrabiomes-harpy_spawn_egg.png" width="48" alt="Harpy Spawn Egg" title="Harpy Spawn Egg"> | Harpy Spawn Egg | `extrabiomes:harpy_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

@@ -62,7 +62,7 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/minecraft-turtle_scute.png" width="48" alt="Turtle Scute" title="Turtle Scute"> | Turtle Scute | 0–1 | Always | +0–1 per level |
+| <a href="https://minecraft.wiki/w/Turtle_Scute"><img src="images/icons/minecraft-turtle_scute.png" width="48" alt="Turtle Scute" title="Turtle Scute"></a> | <a href="https://minecraft.wiki/w/Turtle_Scute">Turtle Scute</a> | 0–1 | Always | +0–1 per level |
 
 ## Related items
 

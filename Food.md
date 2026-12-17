@@ -4,15 +4,15 @@ Food and drink added by ExtraBiomes. Nutrition is in hunger points (2 points = o
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"> | [Frogs Legs](#frogs-legs) | `extrabiomes:frogs_legs` |
-| <img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"> | [Cooked Frogs Legs](#cooked-frogs-legs) | `extrabiomes:cooked_frogs_legs` |
-| <img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"> | [Piranha](#piranha) | `extrabiomes:piranha` |
-| <img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"> | [Cooked Piranha](#cooked-piranha) | `extrabiomes:cooked_piranha` |
-| <img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"> | [Bottle Of Jellyfish Jam](#bottle-of-jellyfish-jam) | `extrabiomes:jellyfish_jam_bottle` |
+| <a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a> | [Frogs Legs](#frogs-legs) | `extrabiomes:frogs_legs` |
+| <a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a> | [Cooked Frogs Legs](#cooked-frogs-legs) | `extrabiomes:cooked_frogs_legs` |
+| <a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a> | [Piranha](#piranha) | `extrabiomes:piranha` |
+| <a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a> | [Cooked Piranha](#cooked-piranha) | `extrabiomes:cooked_piranha` |
+| <a href="Food#bottle-of-jellyfish-jam"><img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"></a> | [Bottle Of Jellyfish Jam](#bottle-of-jellyfish-jam) | `extrabiomes:jellyfish_jam_bottle` |
 
 ## Frogs Legs
 
-<img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs">
+<a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a>
 
 | | |
 |---|---|
@@ -28,16 +28,16 @@ Food and drink added by ExtraBiomes. Nutrition is in hunger points (2 points = o
 ### Used for
 
 - Eat it.
-- Repairs the Frog Helmet.
+- Repairs the <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>.
 
 Crafting or smelting:
 
-- <img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"> Cooked Frogs Legs
-- <img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"> Frog Helmet
+- <a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a> <a href="Food#cooked-frogs-legs">Cooked Frogs Legs</a>
+- <a href="Tools-and-Armour#frog-helmet"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></a> <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>
 
 ## Cooked Frogs Legs
 
-<img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs">
+<a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a>
 
 | | |
 |---|---|
@@ -48,22 +48,22 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a></td></tr>
 </table>
 
-<sub>Campfire: Frogs Legs (30s, 0.25 XP)</sub>
+<sub>Campfire: <a href="Food#frogs-legs">Frogs Legs</a> (30s, 0.25 XP)</sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a></td></tr>
 </table>
 
-<sub>Furnace: Frogs Legs (5s, 0.25 XP)</sub>
+<sub>Furnace: <a href="Food#frogs-legs">Frogs Legs</a> (5s, 0.25 XP)</sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a></td></tr>
 </table>
 
-<sub>Smoker: Frogs Legs (5s, 0.25 XP)</sub>
+<sub>Smoker: <a href="Food#frogs-legs">Frogs Legs</a> (5s, 0.25 XP)</sub>
 
 ### Used for
 
@@ -71,7 +71,7 @@ Crafting or smelting:
 
 ## Piranha
 
-<img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha">
+<a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a>
 
 | | |
 |---|---|
@@ -89,11 +89,11 @@ Crafting or smelting:
 
 Crafting or smelting:
 
-- <img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"> Cooked Piranha
+- <a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a> <a href="Food#cooked-piranha">Cooked Piranha</a>
 
 ## Cooked Piranha
 
-<img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha">
+<a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a>
 
 | | |
 |---|---|
@@ -104,22 +104,22 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a></td></tr>
 </table>
 
-<sub>Campfire: Piranha (30s, 0.25 XP)</sub>
+<sub>Campfire: <a href="Food#piranha">Piranha</a> (30s, 0.25 XP)</sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a></td></tr>
 </table>
 
-<sub>Furnace: Piranha (5s, 0.25 XP)</sub>
+<sub>Furnace: <a href="Food#piranha">Piranha</a> (5s, 0.25 XP)</sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Food#piranha"><img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Food#cooked-piranha"><img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"></a></td></tr>
 </table>
 
-<sub>Smoker: Piranha (5s, 0.25 XP)</sub>
+<sub>Smoker: <a href="Food#piranha">Piranha</a> (5s, 0.25 XP)</sub>
 
 ### Used for
 
@@ -127,7 +127,7 @@ Crafting or smelting:
 
 ## Bottle Of Jellyfish Jam
 
-<img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam">
+<a href="Food#bottle-of-jellyfish-jam"><img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"></a>
 
 | | |
 |---|---|

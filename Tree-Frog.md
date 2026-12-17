@@ -61,15 +61,15 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"> | Frogs Legs | 0–1 | Always | +0–1 per level |
+| <a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a> | <a href="Food#frogs-legs">Frogs Legs</a> | 0–1 | Always | +0–1 per level |
 
 ## Related items
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"> | Frogs Legs | `extrabiomes:frogs_legs` |
-| <img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"> | Cooked Frogs Legs | `extrabiomes:cooked_frogs_legs` |
-| <img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"> | Frog Helmet | `extrabiomes:frog_helmet` |
+| <a href="Food#frogs-legs"><img src="images/icons/extrabiomes-frogs_legs.png" width="48" alt="Frogs Legs" title="Frogs Legs"></a> | <a href="Food#frogs-legs">Frogs Legs</a> | `extrabiomes:frogs_legs` |
+| <a href="Food#cooked-frogs-legs"><img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"></a> | <a href="Food#cooked-frogs-legs">Cooked Frogs Legs</a> | `extrabiomes:cooked_frogs_legs` |
+| <a href="Tools-and-Armour#frog-helmet"><img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"></a> | <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> | `extrabiomes:frog_helmet` |
 | <img src="images/icons/extrabiomes-treefrog_spawn_egg.png" width="48" alt="Tree Frog Spawn Egg" title="Tree Frog Spawn Egg"> | Tree Frog Spawn Egg | `extrabiomes:treefrog_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

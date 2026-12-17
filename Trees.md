@@ -247,3 +247,43 @@ Palm trees, in several shapes.
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/structures/palm-palm_tree_4-south-front-right.png" width="260" alt="Palm Tree 4, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-back-left.png" width="260" alt="Palm Tree 4, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-spin.png" width="260" alt="Palm Tree 4, rotating"></td></tr>
 </table>
+
+## Tropical island trees
+
+Jungle trees that grow on the grassy parts of a Tropical Island: trees with cocoa, mega jungle trees and fallen logs.
+
+**Generates in:** [Tropical Island](Tropical-Island)
+
+### Jungle tree with cocoa
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-jungle_tree_with_cocoa-south-front-right.png" width="260" alt="Jungle tree with cocoa, front right"></td><td align="center"><img src="images/structures/examples-jungle_tree_with_cocoa-south-back-left.png" width="260" alt="Jungle tree with cocoa, back left"></td><td align="center"><img src="images/structures/examples-jungle_tree_with_cocoa-south-spin.png" width="260" alt="Jungle tree with cocoa, rotating"></td></tr>
+</table>
+
+### Mega jungle tree
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mega_jungle_tree-south-front-right.png" width="260" alt="Mega jungle tree, front right"></td><td align="center"><img src="images/structures/examples-mega_jungle_tree-south-back-left.png" width="260" alt="Mega jungle tree, back left"></td><td align="center"><img src="images/structures/examples-mega_jungle_tree-south-spin.png" width="260" alt="Mega jungle tree, rotating"></td></tr>
+</table>
+
+### Fallen jungle tree
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-fallen_jungle_tree-south-front-right.png" width="260" alt="Fallen jungle tree, front right"></td><td align="center"><img src="images/structures/examples-fallen_jungle_tree-south-back-left.png" width="260" alt="Fallen jungle tree, back left"></td><td align="center"><img src="images/structures/examples-fallen_jungle_tree-south-spin.png" width="260" alt="Fallen jungle tree, rotating"></td></tr>
+</table>
+
+## Sky trees
+
+Trees with blue trunks and teal leaves.
+
+**Generates in:** nowhere naturally; grown from a <a href="Sky-Wood-Set#tree-logs-and-wood">Sky Sapling</a>
+
+### Sky tree
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-sky_tree-south-front-right.png" width="260" alt="Sky tree, front right"></td><td align="center"><img src="images/structures/examples-sky_tree-south-back-left.png" width="260" alt="Sky tree, back left"></td><td align="center"><img src="images/structures/examples-sky_tree-south-spin.png" width="260" alt="Sky tree, rotating"></td></tr>
+</table>

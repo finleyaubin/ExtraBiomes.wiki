@@ -87,7 +87,7 @@ Each temple chest has the normal desert pyramid loot, plus 1-3 extra picks from 
 
 
 - The grand oasis temple is made of red sandstone, on the inside is a water pool at the back.
-- Extra chest loot: palm saplings, melon seeds, sugar cane, cactus, lily pads, sea pickles, pufferfish, lapis lazuli, nautilus shells, and rarely a Heart of the Sea.
+- Extra chest loot: palm saplings, melon seeds, sugar cane, cactus, lily pads, sea pickles, pufferfish, lapis lazuli, nautilus shells, and rarely a <a href="https://minecraft.wiki/w/Heart_of_the_Sea">Heart of the Sea</a>.
 
 ##### Future Desert temple
 <img width="100%" alt="The Future Desert Temple" src="https://github.com/user-attachments/assets/0c5d120c-84ec-4dcb-9421-c8631486a003" />
@@ -223,7 +223,7 @@ The first beta of the next big update! This one brings a brand new Larch Forest 
 #### Food
 - Food stats now match the Bedrock version:
   - Frog's Legs and Cooked Frog's Legs are a bit more filling.
-  - Piranha and Cooked Piranha restore more hunger.
+  - Piranha and <a href="Food#cooked-piranha">Cooked Piranha</a> restore more hunger.
   - Jellyfish Jam is now a filling drink, and it **cures** poison instead of giving it to you.
 
 #### Languages

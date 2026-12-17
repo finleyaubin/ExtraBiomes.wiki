@@ -56,6 +56,34 @@ Tall, narrow hoodoos like those in Bryce Canyon. They are sandstone in Desert Br
 
 **Generates in:** [Cold Mesa Bryce](Cold-Mesa-Bryce), [Desert Bryce](Desert-Bryce), [Jungle Pillars](Jungle-Pillars), [Lush Mesa Bryce](Lush-Mesa-Bryce), [Shattered Swamp](Shattered-Swamp), [Shattered Taiga Spikes](Shattered-Taiga-Spikes)
 
+### Bryce pillars (sand)
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-bryce_pillars_sand-south-front-right.png" width="260" alt="Bryce pillars (sand), front right"></td><td align="center"><img src="images/structures/examples-bryce_pillars_sand-south-back-left.png" width="260" alt="Bryce pillars (sand), back left"></td><td align="center"><img src="images/structures/examples-bryce_pillars_sand-south-spin.png" width="260" alt="Bryce pillars (sand), rotating"></td></tr>
+</table>
+
+### Bryce pillars (stone)
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-bryce_pillars_stone-south-front-right.png" width="260" alt="Bryce pillars (stone), front right"></td><td align="center"><img src="images/structures/examples-bryce_pillars_stone-south-back-left.png" width="260" alt="Bryce pillars (stone), back left"></td><td align="center"><img src="images/structures/examples-bryce_pillars_stone-south-spin.png" width="260" alt="Bryce pillars (stone), rotating"></td></tr>
+</table>
+
+### Bryce pillars (terracotta)
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-bryce_pillars_terracotta-south-front-right.png" width="260" alt="Bryce pillars (terracotta), front right"></td><td align="center"><img src="images/structures/examples-bryce_pillars_terracotta-south-back-left.png" width="260" alt="Bryce pillars (terracotta), back left"></td><td align="center"><img src="images/structures/examples-bryce_pillars_terracotta-south-spin.png" width="260" alt="Bryce pillars (terracotta), rotating"></td></tr>
+</table>
+
+### Bryce pillars (tuff)
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-bryce_pillars_tuff-south-front-right.png" width="260" alt="Bryce pillars (tuff), front right"></td><td align="center"><img src="images/structures/examples-bryce_pillars_tuff-south-back-left.png" width="260" alt="Bryce pillars (tuff), back left"></td><td align="center"><img src="images/structures/examples-bryce_pillars_tuff-south-spin.png" width="260" alt="Bryce pillars (tuff), rotating"></td></tr>
+</table>
+
 ## Stone pillars
 
 Large weathered columns of stone.
@@ -66,21 +94,14 @@ Large weathered columns of stone.
 
 <table>
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-front-right.png" width="260" alt="Stone Pillar 1, front right"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-back-left.png" width="260" alt="Stone Pillar 1, back left"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-spin.png" width="260" alt="Stone Pillar 1, rotating"></td></tr>
+<tr><td align="center"><img src="images/structures/examples-stone_pillar_2-south-front-right.png" width="260" alt="Stone Pillar 1, front right"></td><td align="center"><img src="images/structures/examples-stone_pillar_2-south-back-left.png" width="260" alt="Stone Pillar 1, back left"></td><td align="center"><img src="images/structures/examples-stone_pillar_2-south-spin.png" width="260" alt="Stone Pillar 1, rotating"></td></tr>
 </table>
 
 ### Stone Pillar 2
 
 <table>
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/stone_pillars-stone_pillar_2-south-front-right.png" width="260" alt="Stone Pillar 2, front right"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_2-south-back-left.png" width="260" alt="Stone Pillar 2, back left"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_2-south-spin.png" width="260" alt="Stone Pillar 2, rotating"></td></tr>
-</table>
-
-### Stone Pillar 3
-
-<table>
-<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/stone_pillars-stone_pillar_3-south-front-right.png" width="260" alt="Stone Pillar 3, front right"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_3-south-back-left.png" width="260" alt="Stone Pillar 3, back left"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_3-south-spin.png" width="260" alt="Stone Pillar 3, rotating"></td></tr>
+<tr><td align="center"><img src="images/structures/examples-stone_pillar_3-south-front-right.png" width="260" alt="Stone Pillar 2, front right"></td><td align="center"><img src="images/structures/examples-stone_pillar_3-south-back-left.png" width="260" alt="Stone Pillar 2, back left"></td><td align="center"><img src="images/structures/examples-stone_pillar_3-south-spin.png" width="260" alt="Stone Pillar 2, rotating"></td></tr>
 </table>
 
 ## Mud stalagmites
@@ -89,11 +110,32 @@ Short and tall dripstone spikes that rise from packed mud.
 
 **Generates in:** [Desert Bryce](Desert-Bryce)
 
+### Mud stalagmites
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mud_stalagmites-south-front-right.png" width="260" alt="Mud stalagmites, front right"></td><td align="center"><img src="images/structures/examples-mud_stalagmites-south-back-left.png" width="260" alt="Mud stalagmites, back left"></td><td align="center"><img src="images/structures/examples-mud_stalagmites-south-spin.png" width="260" alt="Mud stalagmites, rotating"></td></tr>
+</table>
+
 ## Glacial erratics
 
 Lone boulders left behind by ice. Andesite on the Glacier, and granite, diorite or andesite in the Larch Forest.
 
 **Generates in:** [Glacier](Glacier), [Larch Forest](Larch-Forest) `Beta`
+
+### Glacier erratic
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-erratic_glacier-south-front-right.png" width="260" alt="Glacier erratic, front right"></td><td align="center"><img src="images/structures/examples-erratic_glacier-south-back-left.png" width="260" alt="Glacier erratic, back left"></td><td align="center"><img src="images/structures/examples-erratic_glacier-south-spin.png" width="260" alt="Glacier erratic, rotating"></td></tr>
+</table>
+
+### Larch Forest erratic
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-erratic_larch-south-front-right.png" width="260" alt="Larch Forest erratic, front right"></td><td align="center"><img src="images/structures/examples-erratic_larch-south-back-left.png" width="260" alt="Larch Forest erratic, back left"></td><td align="center"><img src="images/structures/examples-erratic_larch-south-spin.png" width="260" alt="Larch Forest erratic, rotating"></td></tr>
+</table>
 
 ## Moraines
 
@@ -101,11 +143,25 @@ Seams of gravel running through the ice and snow.
 
 **Generates in:** [Glacier](Glacier)
 
+### Moraine
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-moraine-south-front-right.png" width="260" alt="Moraine, front right"></td><td align="center"><img src="images/structures/examples-moraine-south-back-left.png" width="260" alt="Moraine, back left"></td><td align="center"><img src="images/structures/examples-moraine-south-spin.png" width="260" alt="Moraine, rotating"></td></tr>
+</table>
+
 ## Mossy rocks
 
 Mossy cobblestone boulders on the forest floor.
 
 **Generates in:** [Larch Forest](Larch-Forest) `Beta`
+
+### Mossy rock
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mossy_rock-south-front-right.png" width="260" alt="Mossy rock, front right"></td><td align="center"><img src="images/structures/examples-mossy_rock-south-back-left.png" width="260" alt="Mossy rock, back left"></td><td align="center"><img src="images/structures/examples-mossy_rock-south-spin.png" width="260" alt="Mossy rock, rotating"></td></tr>
+</table>
 
 ## Volcanic rock formations
 

@@ -10,7 +10,7 @@ ExtraBiomes adds nine new mushrooms, each with its own huge mushroom. Using bone
 <tr><th colspan="2">Black Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/black_mushroom.png" width="128" alt="Black Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Black Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#black-mushroom">Black Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:black_mushroom</code></td></tr>
@@ -33,7 +33,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Black Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/black_mushroom_block.png" width="128" alt="Black Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Black Mushroom Block (with Silk Touch)<br>0–2 × Black Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#black-mushroom-block">Black Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#black-mushroom">Black Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:black_mushroom_block</code></td></tr>
@@ -51,7 +51,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Blue Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/blue_mushroom.png" width="128" alt="Blue Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Blue Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#blue-mushroom">Blue Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:blue_mushroom</code></td></tr>
@@ -74,7 +74,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Blue Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/blue_mushroom_block.png" width="128" alt="Blue Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Blue Mushroom Block (with Silk Touch)<br>0–2 × Blue Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#blue-mushroom-block">Blue Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#blue-mushroom">Blue Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:blue_mushroom_block</code></td></tr>
@@ -92,7 +92,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Cyan Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/cyan_mushroom.png" width="128" alt="Cyan Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Cyan Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#cyan-mushroom">Cyan Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:cyan_mushroom</code></td></tr>
@@ -115,7 +115,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Cyan Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/cyan_mushroom_block.png" width="128" alt="Cyan Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Cyan Mushroom Block (with Silk Touch)<br>0–2 × Cyan Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#cyan-mushroom-block">Cyan Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#cyan-mushroom">Cyan Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:cyan_mushroom_block</code></td></tr>
@@ -133,7 +133,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Glow Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/glow_mushroom.png" width="128" alt="Glow Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Glow Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#glow-mushroom">Glow Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>10</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:glow_mushroom</code></td></tr>
@@ -156,7 +156,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Glow Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/glow_mushroom_block.png" width="128" alt="Glow Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Glow Mushroom Block (with Silk Touch)<br>0–2 × Glow Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#glow-mushroom-block">Glow Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#glow-mushroom">Glow Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>13</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:glow_mushroom_block</code></td></tr>
@@ -174,7 +174,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Green Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/green_mushroom.png" width="128" alt="Green Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Green Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#green-mushroom">Green Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:green_mushroom</code></td></tr>
@@ -197,7 +197,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Green Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/green_mushroom_block.png" width="128" alt="Green Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Green Mushroom Block (with Silk Touch)<br>0–2 × Green Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#green-mushroom-block">Green Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#green-mushroom">Green Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:green_mushroom_block</code></td></tr>
@@ -215,7 +215,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Orange Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/orange_mushroom.png" width="128" alt="Orange Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Orange Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#orange-mushroom">Orange Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:orange_mushroom</code></td></tr>
@@ -238,7 +238,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Orange Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/orange_mushroom_block.png" width="128" alt="Orange Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Orange Mushroom Block (with Silk Touch)<br>0–2 × Orange Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#orange-mushroom-block">Orange Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#orange-mushroom">Orange Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:orange_mushroom_block</code></td></tr>
@@ -256,7 +256,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Purple Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/purple_mushroom.png" width="128" alt="Purple Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Purple Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#purple-mushroom">Purple Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:purple_mushroom</code></td></tr>
@@ -279,7 +279,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Purple Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/purple_mushroom_block.png" width="128" alt="Purple Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Purple Mushroom Block (with Silk Touch)<br>0–2 × Purple Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#purple-mushroom-block">Purple Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#purple-mushroom">Purple Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:purple_mushroom_block</code></td></tr>
@@ -297,7 +297,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">White Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/white_mushroom.png" width="128" alt="White Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × White Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#white-mushroom">White Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:white_mushroom</code></td></tr>
@@ -320,7 +320,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">White Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/white_mushroom_block.png" width="128" alt="White Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × White Mushroom Block (with Silk Touch)<br>0–2 × White Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#white-mushroom-block">White Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#white-mushroom">White Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:white_mushroom_block</code></td></tr>
@@ -338,7 +338,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Yellow Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/yellow_mushroom.png" width="128" alt="Yellow Mushroom"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Yellow Mushroom</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#yellow-mushroom">Yellow Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:yellow_mushroom</code></td></tr>
@@ -361,7 +361,7 @@ Not used in any ExtraBiomes recipes.
 <tr><th colspan="2">Yellow Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/yellow_mushroom_block.png" width="128" alt="Yellow Mushroom Block"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a><br><a href="Mystic-Forest">Mystic Forest</a><br><a href="Shattered-Swamp">Shattered Swamp</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
-<tr><td><b>Drops</b></td><td>1 × Yellow Mushroom Block (with Silk Touch)<br>0–2 × Yellow Mushroom (otherwise)</td></tr>
+<tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#yellow-mushroom-block">Yellow Mushroom Block</a> (with Silk Touch)<br>0–2 × <a href="Mushrooms#yellow-mushroom">Yellow Mushroom</a> (otherwise)</td></tr>
 <tr><td><b>Light level</b></td><td>None</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:yellow_mushroom_block</code></td></tr>

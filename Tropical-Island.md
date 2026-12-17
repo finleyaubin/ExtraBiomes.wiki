@@ -65,7 +65,7 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | Tropical Fish | 8 | 25 | 55.6% |
-| Pufferfish | 1–3 | 15 | 33.3% |
+| <a href="https://minecraft.wiki/w/Pufferfish">Pufferfish</a> | 1–3 | 15 | 33.3% |
 | [Jellyfish](Jellyfish) | 1 | 5 | 11.1% |
 
 ### Water creature

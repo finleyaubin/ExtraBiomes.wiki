@@ -44,14 +44,14 @@ Every vanilla Overworld biome. Group size 1–3, weight 25.
 
 | | Item | Amount | Chance | Looting |
 |:---:|---|---:|---|---|
-| <img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"> | Worm | 1 | Always | – |
+| <a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a> | <a href="Other-Items#worm">Worm</a> | 1 | Always | – |
 
 ## Related items
 
 | | Item | ID |
 |:---:|---|---|
-| <img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"> | Worm | `extrabiomes:worm` |
-| <img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"> | Bait | `extrabiomes:bait` |
+| <a href="Other-Items#worm"><img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"></a> | <a href="Other-Items#worm">Worm</a> | `extrabiomes:worm` |
+| <a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a> | <a href="Tools-and-Armour#bait">Bait</a> | `extrabiomes:bait` |
 | <img src="images/icons/extrabiomes-worm_spawn_egg.png" width="48" alt="Worm Spawn Egg" title="Worm Spawn Egg"> | Worm Spawn Egg | `extrabiomes:worm_spawn_egg` |
 
 See [Recipes](Recipes) for how to make them.

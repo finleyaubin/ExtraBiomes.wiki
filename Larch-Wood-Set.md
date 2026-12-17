@@ -1,10 +1,10 @@
-[Blocks](Blocks) › [Wood Types](Wood-Types) › Larch Wood Set
+[Blocks](Blocks) › [Wood Types](Wood-Types) › <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Wood</a> Set
 
 > **Java only.** None of these are in the Bedrock add-on.
 
-> **Not on Minecraft 1.21.8 or older:** Larch Shelf.
+> **Not on Minecraft 1.21.8 or older:** <a href="Larch-Wood-Set#signs-and-shelves">Larch Shelf</a>.
 
-Wood from larch trees. Larch Saplings drop from Larch Leaves and grow new trees. Larch leaves change colour, from gold to green, depending on where they are in the world. Logs and wood can be stripped with an axe.
+Wood from larch trees. <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Saplings</a> drop from <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Leaves</a> and grow new trees. Larch leaves change colour, from gold to green, depending on where they are in the world. Logs and wood can be stripped with an axe.
 
 <img src="https://github.com/user-attachments/assets/81343f3b-f3a7-4434-83ef-a3242b644f40" width="100%" alt="The full Larch wood set">
 
@@ -18,42 +18,42 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 <table>
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td><td><b>Larch Log</b> <code>Beta</code><br><sub><code>extrabiomes:larch_log</code></sub></td><td><i>Surface:</i><br><a href="Larch-Forest">Larch Forest</a></td><td>1 × Larch Log</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></td><td><b>Larch Wood</b> <code>Beta</code><br><sub><code>extrabiomes:larch_wood</code></sub></td><td>—</td><td>1 × Larch Wood</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_leaves.png" width="48" alt="Larch Leaves" title="Larch Leaves"></td><td><b>Larch Leaves</b> <code>Beta</code><br><sub><code>extrabiomes:larch_leaves</code></sub></td><td><i>Surface:</i><br><a href="Larch-Forest">Larch Forest</a></td><td>1 × Larch Leaves (with shears or Silk Touch)<br>1 × Larch Sapling (5% chance, higher with Fortune)<br>1–2 × Stick (without shears or Silk Touch; 2% chance, higher with Fortune)</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_sapling.png" width="48" alt="Larch Sapling" title="Larch Sapling"></td><td><b>Larch Sapling</b> <code>Beta</code><br><sub><code>extrabiomes:larch_sapling</code></sub></td><td>—</td><td>1 × Larch Sapling</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td><b>Stripped Larch Log</b> <code>Beta</code><br><sub><code>extrabiomes:stripped_larch_log</code></sub></td><td>—</td><td>1 × Stripped Larch Log</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></td><td><b>Stripped Larch Wood</b> <code>Beta</code><br><sub><code>extrabiomes:stripped_larch_wood</code></sub></td><td>—</td><td>1 × Stripped Larch Wood</td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Larch Log</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_log</code></sub></td><td><i>Surface:</i><br><a href="Larch-Forest">Larch Forest</a></td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Log</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Larch Wood</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_wood</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Wood</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_leaves.png" width="48" alt="Larch Leaves" title="Larch Leaves"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Larch Leaves</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_leaves</code></sub></td><td><i>Surface:</i><br><a href="Larch-Forest">Larch Forest</a></td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Leaves</a> (with shears or Silk Touch)<br>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Sapling</a> (5% chance, higher with Fortune)<br>1–2 × <a href="https://minecraft.wiki/w/Stick">Stick</a> (without shears or Silk Touch; 2% chance, higher with Fortune)</td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_sapling.png" width="48" alt="Larch Sapling" title="Larch Sapling"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Larch Sapling</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_sapling</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Sapling</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></b> <code>Beta</code><br><sub><code>extrabiomes:stripped_larch_log</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></a></td><td><b><a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Wood</a></b> <code>Beta</code><br><sub><code>extrabiomes:stripped_larch_wood</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Wood</a></td><td>Yes</td></tr>
 </table>
 
 ## Building blocks
 
 <table>
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_slab.png" width="48" alt="Larch Slab" title="Larch Slab"></td><td><b>Larch Slab</b> <code>Beta</code><br><sub><code>extrabiomes:larch_slab</code></sub></td><td>—</td><td>1 × Larch Slab (2 from a double slab)</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_fence.png" width="48" alt="Larch Fence" title="Larch Fence"></td><td><b>Larch Fence</b> <code>Beta</code><br><sub><code>extrabiomes:larch_fence</code></sub></td><td>—</td><td>1 × Larch Fence</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td><b>Larch Planks</b> <code>Beta</code><br><sub><code>extrabiomes:larch_planks</code></sub></td><td>—</td><td>1 × Larch Planks</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_stairs.png" width="48" alt="Larch Stairs" title="Larch Stairs"></td><td><b>Larch Stairs</b> <code>Beta</code><br><sub><code>extrabiomes:larch_stairs</code></sub></td><td>—</td><td>1 × Larch Stairs</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_fence_gate.png" width="48" alt="Larch Fence Gate" title="Larch Fence Gate"></td><td><b>Larch Fence Gate</b> <code>Beta</code><br><sub><code>extrabiomes:larch_fence_gate</code></sub></td><td>—</td><td>1 × Larch Fence Gate</td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_slab.png" width="48" alt="Larch Slab" title="Larch Slab"></a></td><td><b><a href="Larch-Wood-Set#building-blocks">Larch Slab</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_slab</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#building-blocks">Larch Slab</a> (2 from a double slab)</td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_fence.png" width="48" alt="Larch Fence" title="Larch Fence"></a></td><td><b><a href="Larch-Wood-Set#building-blocks">Larch Fence</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_fence</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#building-blocks">Larch Fence</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td><b><a href="Larch-Wood-Set#building-blocks">Larch Planks</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_planks</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_stairs.png" width="48" alt="Larch Stairs" title="Larch Stairs"></a></td><td><b><a href="Larch-Wood-Set#building-blocks">Larch Stairs</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_stairs</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#building-blocks">Larch Stairs</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_fence_gate.png" width="48" alt="Larch Fence Gate" title="Larch Fence Gate"></a></td><td><b><a href="Larch-Wood-Set#building-blocks">Larch Fence Gate</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_fence_gate</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#building-blocks">Larch Fence Gate</a></td><td>Yes</td></tr>
 </table>
 
 ## Doors and redstone
 
 <table>
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_door.png" width="48" alt="Larch Door" title="Larch Door"></td><td><b>Larch Door</b> <code>Beta</code><br><sub><code>extrabiomes:larch_door</code></sub></td><td>—</td><td>1 × Larch Door</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_button.png" width="48" alt="Larch Button" title="Larch Button"></td><td><b>Larch Button</b> <code>Beta</code><br><sub><code>extrabiomes:larch_button</code></sub></td><td>—</td><td>1 × Larch Button</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_trapdoor.png" width="48" alt="Larch Trapdoor" title="Larch Trapdoor"></td><td><b>Larch Trapdoor</b> <code>Beta</code><br><sub><code>extrabiomes:larch_trapdoor</code></sub></td><td>—</td><td>1 × Larch Trapdoor</td><td>Yes</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_pressure_plate.png" width="48" alt="Larch Pressure Plate" title="Larch Pressure Plate"></td><td><b>Larch Pressure Plate</b> <code>Beta</code><br><sub><code>extrabiomes:larch_pressure_plate</code></sub></td><td>—</td><td>1 × Larch Pressure Plate</td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_door.png" width="48" alt="Larch Door" title="Larch Door"></a></td><td><b><a href="Larch-Wood-Set#doors-and-redstone">Larch Door</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_door</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#doors-and-redstone">Larch Door</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_button.png" width="48" alt="Larch Button" title="Larch Button"></a></td><td><b><a href="Larch-Wood-Set#doors-and-redstone">Larch Button</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_button</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#doors-and-redstone">Larch Button</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_trapdoor.png" width="48" alt="Larch Trapdoor" title="Larch Trapdoor"></a></td><td><b><a href="Larch-Wood-Set#doors-and-redstone">Larch Trapdoor</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_trapdoor</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#doors-and-redstone">Larch Trapdoor</a></td><td>Yes</td></tr>
+<tr><td><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_pressure_plate.png" width="48" alt="Larch Pressure Plate" title="Larch Pressure Plate"></a></td><td><b><a href="Larch-Wood-Set#doors-and-redstone">Larch Pressure Plate</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_pressure_plate</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#doors-and-redstone">Larch Pressure Plate</a></td><td>Yes</td></tr>
 </table>
 
 ## Signs and shelves
 
 <table>
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_sign.png" width="48" alt="Larch Sign" title="Larch Sign"></td><td><b>Larch Sign</b> <code>Beta</code><br><sub><code>extrabiomes:larch_sign</code></sub></td><td>—</td><td>1 × Larch Sign</td><td>No</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_shelf.png" width="48" alt="Larch Shelf" title="Larch Shelf"></td><td><b>Larch Shelf</b> <code>Beta</code><br><sub><code>extrabiomes:larch_shelf</code></sub></td><td>—</td><td>1 × Larch Shelf</td><td>Fabric only</td></tr>
-<tr><td><img src="images/icons/extrabiomes-larch_hanging_sign.png" width="48" alt="Larch Hanging Sign" title="Larch Hanging Sign"></td><td><b>Larch Hanging Sign</b> <code>Beta</code><br><sub><code>extrabiomes:larch_hanging_sign</code></sub></td><td>—</td><td>1 × Larch Hanging Sign</td><td>No</td></tr>
+<tr><td><a href="Larch-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-larch_sign.png" width="48" alt="Larch Sign" title="Larch Sign"></a></td><td><b><a href="Larch-Wood-Set#signs-and-shelves">Larch Sign</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_sign</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#signs-and-shelves">Larch Sign</a></td><td>No</td></tr>
+<tr><td><a href="Larch-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-larch_shelf.png" width="48" alt="Larch Shelf" title="Larch Shelf"></a></td><td><b><a href="Larch-Wood-Set#signs-and-shelves">Larch Shelf</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_shelf</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#signs-and-shelves">Larch Shelf</a></td><td>Fabric only</td></tr>
+<tr><td><a href="Larch-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-larch_hanging_sign.png" width="48" alt="Larch Hanging Sign" title="Larch Hanging Sign"></a></td><td><b><a href="Larch-Wood-Set#signs-and-shelves">Larch Hanging Sign</a></b> <code>Beta</code><br><sub><code>extrabiomes:larch_hanging_sign</code></sub></td><td>—</td><td>1 × <a href="Larch-Wood-Set#signs-and-shelves">Larch Hanging Sign</a></td><td>No</td></tr>
 </table>
 
 ## Crafting
@@ -61,152 +61,152 @@ A dash under *Found in* means the block doesn't generate naturally.
 #### Larch Wood `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td></tr>
 </table>
 
-<sub>4× Larch Log</sub>
+<sub>4× <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Log</a></sub>
 
 #### Stripped Larch Wood `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td></tr>
 </table>
 
-<sub>4× Stripped Larch Log</sub>
+<sub>4× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></sub>
 
 #### Larch Slab `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_slab.png" width="48" alt="Larch Slab" title="Larch Slab"> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_slab.png" width="48" alt="Larch Slab" title="Larch Slab"></a> <b>×6</b></td></tr>
 </table>
 
-<sub>3× Larch Planks</sub>
+<sub>3× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Fence `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-larch_fence.png" width="48" alt="Larch Fence" title="Larch Fence"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_fence.png" width="48" alt="Larch Fence" title="Larch Fence"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>4× Larch Planks + 2× Stick</sub>
+<sub>4× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a> + 2× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
 #### Larch Planks `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"> <b>×4</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a> <b>×4</b></td></tr>
 </table>
 
-<sub>Shapeless: 1× Larch Log</sub>
+<sub>Shapeless: 1× <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Log</a></sub>
 
 <details>
 <summary>3 other ways to make Larch Planks</summary>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"> <b>×4</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a> <b>×4</b></td></tr>
 </table>
 
-<sub>Shapeless: 1× Larch Wood</sub>
+<sub>Shapeless: 1× <a href="Larch-Wood-Set#tree-logs-and-wood">Larch Wood</a></sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"> <b>×4</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a> <b>×4</b></td></tr>
 </table>
 
-<sub>Shapeless: 1× Stripped Larch Log</sub>
+<sub>Shapeless: 1× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></sub>
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"> <b>×4</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a> <b>×4</b></td></tr>
 </table>
 
-<sub>Shapeless: 1× Stripped Larch Wood</sub>
+<sub>Shapeless: 1× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Wood</a></sub>
 
 </details>
 
 #### Larch Stairs `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-larch_stairs.png" width="48" alt="Larch Stairs" title="Larch Stairs"> <b>×4</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64">&nbsp;</td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_stairs.png" width="48" alt="Larch Stairs" title="Larch Stairs"></a> <b>×4</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>6× Larch Planks</sub>
+<sub>6× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Fence Gate `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-larch_fence_gate.png" width="48" alt="Larch Fence Gate" title="Larch Fence Gate"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_fence_gate.png" width="48" alt="Larch Fence Gate" title="Larch Fence Gate"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td></tr>
 </table>
 
-<sub>4× Stick + 2× Larch Planks</sub>
+<sub>4× <a href="https://minecraft.wiki/w/Stick">Stick</a> + 2× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Door `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-larch_door.png" width="48" alt="Larch Door" title="Larch Door"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_door.png" width="48" alt="Larch Door" title="Larch Door"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>6× Larch Planks</sub>
+<sub>6× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Button `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_button.png" width="48" alt="Larch Button" title="Larch Button"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_button.png" width="48" alt="Larch Button" title="Larch Button"></a></td></tr>
 </table>
 
-<sub>Shapeless: 1× Larch Planks</sub>
+<sub>Shapeless: 1× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Trapdoor `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-larch_trapdoor.png" width="48" alt="Larch Trapdoor" title="Larch Trapdoor"> <b>×2</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_trapdoor.png" width="48" alt="Larch Trapdoor" title="Larch Trapdoor"></a> <b>×2</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>6× Larch Planks</sub>
+<sub>6× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Pressure Plate `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><img src="images/icons/extrabiomes-larch_pressure_plate.png" width="48" alt="Larch Pressure Plate" title="Larch Pressure Plate"> <b>×2</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#doors-and-redstone"><img src="images/icons/extrabiomes-larch_pressure_plate.png" width="48" alt="Larch Pressure Plate" title="Larch Pressure Plate"></a> <b>×2</b></td></tr>
 </table>
 
-<sub>2× Larch Planks</sub>
+<sub>2× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
 
 #### Larch Sign `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-larch_sign.png" width="48" alt="Larch Sign" title="Larch Sign"> <b>×3</b></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
-<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></td><td align="center" width="80" height="64">&nbsp;</td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-larch_sign.png" width="48" alt="Larch Sign" title="Larch Sign"></a> <b>×3</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64">&nbsp;</td></tr>
 </table>
 
-<sub>6× Larch Planks + 1× Stick</sub>
+<sub>6× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a> + 1× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
 #### Larch Shelf `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><img src="images/icons/extrabiomes-larch_shelf.png" width="48" alt="Larch Shelf" title="Larch Shelf"> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-larch_shelf.png" width="48" alt="Larch Shelf" title="Larch Shelf"></a> <b>×6</b></td></tr>
 <tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td></tr>
 </table>
 
-<sub>6× Stripped Larch Log</sub>
+<sub>6× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></sub>
 
-ExtraBiomes has no crafting recipe for the Larch Hanging Sign.
+ExtraBiomes has no crafting recipe for the <a href="Larch-Wood-Set#signs-and-shelves">Larch Hanging Sign</a>.
 
 ## Other recipes using these blocks
 
 #### Larch Boat `Beta`
 
 <table>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></td></tr>
-<tr><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td><td align="center" width="80" height="64"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>5× Larch Planks</sub>
+<sub>5× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
