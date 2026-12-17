@@ -25,22 +25,22 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Archer Pottery Sherd | 1 | 10.5% |
-| Miner Pottery Sherd | 1 | 10.5% |
-| Prize Pottery Sherd | 1 | 10.5% |
-| Amethyst Shard | 1 | 5.3% |
-| Brick | 1 | 5.3% |
-| Clay Ball | 1 | 5.3% |
-| Diamond | 1 | 5.3% |
-| Dripstone Block | 1 | 5.3% |
-| Emerald | 1 | 5.3% |
-| Gunpowder | 1 | 5.3% |
-| Mud Bricks | 1 | 5.3% |
-| Packed Mud | 1 | 5.3% |
-| Pointed Dripstone | 1 | 5.3% |
-| Raw Copper | 1 | 5.3% |
-| Skull Pottery Sherd | 1 | 5.3% |
-| Tnt | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 10.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 10.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 10.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/dripstone_block.png" width="16" alt="" title="Dripstone Block"> Dripstone Block | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/mud_bricks.png" width="16" alt="" title="Mud Bricks"> Mud Bricks | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/packed_mud.png" width="16" alt="" title="Packed Mud"> Packed Mud | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/pointed_dripstone_down_tip.png" width="16" alt="" title="Pointed Dripstone"> Pointed Dripstone | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/tnt_side.png" width="16" alt="" title="Tnt"> Tnt | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/amethyst_shard.png" width="16" alt="" title="Amethyst Shard"> Amethyst Shard | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/brick.png" width="16" alt="" title="Brick"> Brick | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/clay_ball.png" width="16" alt="" title="Clay Ball"> Clay Ball | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/raw_copper.png" width="16" alt="" title="Raw Copper"> Raw Copper | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/skull_pottery_sherd.png" width="16" alt="" title="Skull Pottery Sherd"> Skull Pottery Sherd | 1 | 5.3% |
 
 </details>
 
@@ -51,55 +51,55 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 4–6 | 10.1% |
-| Rotten Flesh | 3–7 | 10.1% |
-| Spider Eye | 1–3 | 10.1% |
-| Book (random enchantment) | 1 | 8.1% |
-| Golden Apple | 1 | 8.1% |
-| Leather | 1–5 | 8.1% |
-| Copper Horse Armor | 1 | 6.1% |
-| Emerald | 1–3 | 6.1% |
-| Gold Ingot | 2–7 | 6.1% |
-| Iron Horse Armor | 1 | 6.1% |
-| Iron Ingot | 1–5 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 4–6 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 3–7 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spider_eye.png" width="16" alt="" title="Spider Eye"> Spider Eye | 1–3 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/leather.png" width="16" alt="" title="Leather"> Leather | 1–5 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_horse_armor.png" width="16" alt="" title="Copper Horse Armor"> Copper Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–3 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–7 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 6.1% |
 | Nothing | – | 6.1% |
-| Golden Horse Armor | 1 | 4.0% |
-| Diamond | 1–3 | 2.0% |
-| Diamond Horse Armor | 1 | 2.0% |
-| Enchanted Golden Apple | 1 | 0.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 4.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 0.8% |
 
 *Pool 2, 4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Gunpowder | 1–8 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| Sand | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sand.png" width="16" alt="" title="Sand"> Sand | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 85.7% |
-| Dune Armor Trim Smithing Template | 2 | 14.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dune_armor_trim_smithing_template.png" width="16" alt="" title="Dune Armor Trim Smithing Template"> Dune Armor Trim Smithing Template | 2 | 14.3% |
 
 *Pool 4, 1–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Pointed Dripstone | 1 | 17.2% |
-| Clay Ball | 1 | 12.9% |
-| Dripstone Block | 1 | 12.9% |
-| Packed Mud | 1 | 12.9% |
-| Brick | 1 | 8.6% |
-| Mud Bricks | 1 | 8.6% |
-| Raw Copper | 1 | 8.6% |
-| Amethyst Shard | 1 | 6.9% |
-| Archer Pottery Sherd | 1 | 4.3% |
-| Miner Pottery Sherd | 1 | 4.3% |
-| Prize Pottery Sherd | 1 | 2.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/pointed_dripstone_down_tip.png" width="16" alt="" title="Pointed Dripstone"> Pointed Dripstone | 1 | 17.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/dripstone_block.png" width="16" alt="" title="Dripstone Block"> Dripstone Block | 1 | 12.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/packed_mud.png" width="16" alt="" title="Packed Mud"> Packed Mud | 1 | 12.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/clay_ball.png" width="16" alt="" title="Clay Ball"> Clay Ball | 1 | 12.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/mud_bricks.png" width="16" alt="" title="Mud Bricks"> Mud Bricks | 1 | 8.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/brick.png" width="16" alt="" title="Brick"> Brick | 1 | 8.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/raw_copper.png" width="16" alt="" title="Raw Copper"> Raw Copper | 1 | 8.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/amethyst_shard.png" width="16" alt="" title="Amethyst Shard"> Amethyst Shard | 1 | 6.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 2.6% |
 
 </details>
 
@@ -119,27 +119,27 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Amethyst Shard | 1 | 4.8% |
-| Archer Pottery Sherd | 1 | 4.8% |
-| Clock | 1 | 4.8% |
-| Comparator | 1 | 4.8% |
-| Copper Ingot | 1 | 4.8% |
-| Diamond | 1 | 4.8% |
-| Emerald | 1 | 4.8% |
-| Ender Pearl | 1 | 4.8% |
-| Experience Bottle | 1 | 4.8% |
-| Glowstone Dust | 1 | 4.8% |
-| Gunpowder | 1 | 4.8% |
-| Iron Nugget | 1 | 4.8% |
-| Miner Pottery Sherd | 1 | 4.8% |
-| Netherite Scrap | 1 | 4.8% |
-| Prize Pottery Sherd | 1 | 4.8% |
-| Quartz | 1 | 4.8% |
-| Redstone | 1 | 4.8% |
-| Repeater | 1 | 4.8% |
-| Skull Pottery Sherd | 1 | 4.8% |
-| Spyglass | 1 | 4.8% |
-| Tnt | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/tnt_side.png" width="16" alt="" title="Tnt"> Tnt | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/amethyst_shard.png" width="16" alt="" title="Amethyst Shard"> Amethyst Shard | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/clock_item.png" width="16" alt="" title="Clock"> Clock | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/comparator.png" width="16" alt="" title="Comparator"> Comparator | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_ingot.png" width="16" alt="" title="Copper Ingot"> Copper Ingot | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/ender_pearl.png" width="16" alt="" title="Ender Pearl"> Ender Pearl | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"> Experience Bottle | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/glowstone_dust.png" width="16" alt="" title="Glowstone Dust"> Glowstone Dust | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_nugget.png" width="16" alt="" title="Iron Nugget"> Iron Nugget | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/netherite_scrap.png" width="16" alt="" title="Netherite Scrap"> Netherite Scrap | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/quartz.png" width="16" alt="" title="Quartz"> Quartz | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/redstone_dust.png" width="16" alt="" title="Redstone"> Redstone | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/repeater.png" width="16" alt="" title="Repeater"> Repeater | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/skull_pottery_sherd.png" width="16" alt="" title="Skull Pottery Sherd"> Skull Pottery Sherd | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spyglass.png" width="16" alt="" title="Spyglass"> Spyglass | 1 | 4.8% |
 
 </details>
 
@@ -150,57 +150,57 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 4–6 | 10.1% |
-| Rotten Flesh | 3–7 | 10.1% |
-| Spider Eye | 1–3 | 10.1% |
-| Book (random enchantment) | 1 | 8.1% |
-| Golden Apple | 1 | 8.1% |
-| Leather | 1–5 | 8.1% |
-| Copper Horse Armor | 1 | 6.1% |
-| Emerald | 1–3 | 6.1% |
-| Gold Ingot | 2–7 | 6.1% |
-| Iron Horse Armor | 1 | 6.1% |
-| Iron Ingot | 1–5 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 4–6 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 3–7 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spider_eye.png" width="16" alt="" title="Spider Eye"> Spider Eye | 1–3 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/leather.png" width="16" alt="" title="Leather"> Leather | 1–5 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_horse_armor.png" width="16" alt="" title="Copper Horse Armor"> Copper Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–3 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–7 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 6.1% |
 | Nothing | – | 6.1% |
-| Golden Horse Armor | 1 | 4.0% |
-| Diamond | 1–3 | 2.0% |
-| Diamond Horse Armor | 1 | 2.0% |
-| Enchanted Golden Apple | 1 | 0.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 4.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 0.8% |
 
 *Pool 2, 4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Gunpowder | 1–8 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| Sand | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sand.png" width="16" alt="" title="Sand"> Sand | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 85.7% |
-| Dune Armor Trim Smithing Template | 2 | 14.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dune_armor_trim_smithing_template.png" width="16" alt="" title="Dune Armor Trim Smithing Template"> Dune Armor Trim Smithing Template | 2 | 14.3% |
 
 *Pool 4, 1–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Redstone | 1 | 18.2% |
-| Quartz | 1 | 13.6% |
-| Copper Ingot | 1 | 10.9% |
-| Glowstone Dust | 1 | 10.9% |
-| Amethyst Shard | 1 | 9.1% |
-| Iron Nugget | 1 | 9.1% |
-| Experience Bottle | 1 | 5.5% |
-| Repeater | 1 | 5.5% |
-| Clock | 1 | 4.5% |
-| Comparator | 1 | 4.5% |
-| Spyglass | 1 | 4.5% |
-| Ender Pearl | 1 | 2.7% |
-| Netherite Scrap | 1 | 0.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/redstone_dust.png" width="16" alt="" title="Redstone"> Redstone | 1 | 18.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/quartz.png" width="16" alt="" title="Quartz"> Quartz | 1 | 13.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_ingot.png" width="16" alt="" title="Copper Ingot"> Copper Ingot | 1 | 10.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/glowstone_dust.png" width="16" alt="" title="Glowstone Dust"> Glowstone Dust | 1 | 10.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/amethyst_shard.png" width="16" alt="" title="Amethyst Shard"> Amethyst Shard | 1 | 9.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_nugget.png" width="16" alt="" title="Iron Nugget"> Iron Nugget | 1 | 9.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"> Experience Bottle | 1 | 5.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/repeater.png" width="16" alt="" title="Repeater"> Repeater | 1 | 5.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/clock_item.png" width="16" alt="" title="Clock"> Clock | 1 | 4.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/comparator.png" width="16" alt="" title="Comparator"> Comparator | 1 | 4.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spyglass.png" width="16" alt="" title="Spyglass"> Spyglass | 1 | 4.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/ender_pearl.png" width="16" alt="" title="Ender Pearl"> Ender Pearl | 1 | 2.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/netherite_scrap.png" width="16" alt="" title="Netherite Scrap"> Netherite Scrap | 1 | 0.9% |
 
 </details>
 
@@ -220,24 +220,24 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Archer Pottery Sherd | 1 | 5.6% |
-| Cactus | 1 | 5.6% |
-| Diamond | 1 | 5.6% |
-| Emerald | 1 | 5.6% |
-| Gunpowder | 1 | 5.6% |
-| Heart of the Sea | 1 | 5.6% |
-| Lapis Lazuli | 1 | 5.6% |
-| Lily Pad | 1 | 5.6% |
-| Melon Seeds | 1 | 5.6% |
-| Miner Pottery Sherd | 1 | 5.6% |
-| Nautilus Shell | 1 | 5.6% |
-| Palm Sapling | 1 | 5.6% |
-| Prize Pottery Sherd | 1 | 5.6% |
-| Pufferfish | 1 | 5.6% |
-| Sea Pickle | 1 | 5.6% |
-| Skull Pottery Sherd | 1 | 5.6% |
-| Sugar Cane | 1 | 5.6% |
-| Tnt | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/carried_waterlily.png" width="16" alt="" title="Lily Pad"> Lily Pad | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/tnt_side.png" width="16" alt="" title="Tnt"> Tnt | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_blue.png" width="16" alt="" title="Lapis Lazuli"> Lapis Lazuli | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/fish_pufferfish_raw.png" width="16" alt="" title="Pufferfish"> Pufferfish | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/heartofthesea_closed.png" width="16" alt="" title="Heart of the Sea"> Heart of the Sea | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus.png" width="16" alt="" title="Nautilus Shell"> Nautilus Shell | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/reeds.png" width="16" alt="" title="Sugar Cane"> Sugar Cane | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/sea_pickle.png" width="16" alt="" title="Sea Pickle"> Sea Pickle | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_melon.png" width="16" alt="" title="Melon Seeds"> Melon Seeds | 1 | 5.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/skull_pottery_sherd.png" width="16" alt="" title="Skull Pottery Sherd"> Skull Pottery Sherd | 1 | 5.6% |
+| <img src="images/icons/extrabiomes-palm_sapling.png" width="16" alt="" title="Palm Sapling"> Palm Sapling | 1 | 5.6% |
+| <img src="images/icons/minecraft-cactus.png" width="16" alt="" title="Cactus"> Cactus | 1 | 5.6% |
 
 </details>
 
@@ -248,54 +248,54 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 4–6 | 10.1% |
-| Rotten Flesh | 3–7 | 10.1% |
-| Spider Eye | 1–3 | 10.1% |
-| Book (random enchantment) | 1 | 8.1% |
-| Golden Apple | 1 | 8.1% |
-| Leather | 1–5 | 8.1% |
-| Copper Horse Armor | 1 | 6.1% |
-| Emerald | 1–3 | 6.1% |
-| Gold Ingot | 2–7 | 6.1% |
-| Iron Horse Armor | 1 | 6.1% |
-| Iron Ingot | 1–5 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 4–6 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 3–7 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spider_eye.png" width="16" alt="" title="Spider Eye"> Spider Eye | 1–3 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/leather.png" width="16" alt="" title="Leather"> Leather | 1–5 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_horse_armor.png" width="16" alt="" title="Copper Horse Armor"> Copper Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–3 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–7 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 6.1% |
 | Nothing | – | 6.1% |
-| Golden Horse Armor | 1 | 4.0% |
-| Diamond | 1–3 | 2.0% |
-| Diamond Horse Armor | 1 | 2.0% |
-| Enchanted Golden Apple | 1 | 0.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 4.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 0.8% |
 
 *Pool 2, 4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Gunpowder | 1–8 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| Sand | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sand.png" width="16" alt="" title="Sand"> Sand | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 85.7% |
-| Dune Armor Trim Smithing Template | 2 | 14.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dune_armor_trim_smithing_template.png" width="16" alt="" title="Dune Armor Trim Smithing Template"> Dune Armor Trim Smithing Template | 2 | 14.3% |
 
 *Pool 4, 1–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Palm Sapling | 1 | 19.2% |
-| Melon Seeds | 1 | 14.4% |
-| Sugar Cane | 1 | 14.4% |
-| Lapis Lazuli | 1 | 11.5% |
-| Cactus | 1 | 9.6% |
-| Lily Pad | 1 | 9.6% |
-| Pufferfish | 1 | 7.7% |
-| Sea Pickle | 1 | 7.7% |
-| Nautilus Shell | 1 | 4.8% |
-| Heart of the Sea | 1 | 1.0% |
+| <img src="images/icons/extrabiomes-palm_sapling.png" width="16" alt="" title="Palm Sapling"> Palm Sapling | 1 | 19.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/reeds.png" width="16" alt="" title="Sugar Cane"> Sugar Cane | 1 | 14.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_melon.png" width="16" alt="" title="Melon Seeds"> Melon Seeds | 1 | 14.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_blue.png" width="16" alt="" title="Lapis Lazuli"> Lapis Lazuli | 1 | 11.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/carried_waterlily.png" width="16" alt="" title="Lily Pad"> Lily Pad | 1 | 9.6% |
+| <img src="images/icons/minecraft-cactus.png" width="16" alt="" title="Cactus"> Cactus | 1 | 9.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/fish_pufferfish_raw.png" width="16" alt="" title="Pufferfish"> Pufferfish | 1 | 7.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/sea_pickle.png" width="16" alt="" title="Sea Pickle"> Sea Pickle | 1 | 7.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus.png" width="16" alt="" title="Nautilus Shell"> Nautilus Shell | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/heartofthesea_closed.png" width="16" alt="" title="Heart of the Sea"> Heart of the Sea | 1 | 1.0% |
 
 </details>
 
@@ -315,25 +315,25 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Archer Pottery Sherd | 1 | 5.3% |
-| Blackstone | 1 | 5.3% |
-| Blaze Powder | 1 | 5.3% |
-| Coal | 1 | 5.3% |
-| Diamond | 1 | 5.3% |
-| Emerald | 1 | 5.3% |
-| Fire Charge | 1 | 5.3% |
-| Flint | 1 | 5.3% |
-| Gunpowder | 1 | 5.3% |
-| Magma Cream | 1 | 5.3% |
-| Miner Pottery Sherd | 1 | 5.3% |
-| Moss Block | 1 | 5.3% |
-| Mossy Pebble | 1 | 5.3% |
-| Netherite Scrap | 1 | 5.3% |
-| Obsidian | 1 | 5.3% |
-| Pebble | 1 | 5.3% |
-| Prize Pottery Sherd | 1 | 5.3% |
-| Skull Pottery Sherd | 1 | 5.3% |
-| Tnt | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/blackstone.png" width="16" alt="" title="Blackstone"> Blackstone | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/moss_block.png" width="16" alt="" title="Moss Block"> Moss Block | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/obsidian.png" width="16" alt="" title="Obsidian"> Obsidian | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/tnt_side.png" width="16" alt="" title="Tnt"> Tnt | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/blaze_powder.png" width="16" alt="" title="Blaze Powder"> Blaze Powder | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coal.png" width="16" alt="" title="Coal"> Coal | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/fireball.png" width="16" alt="" title="Fire Charge"> Fire Charge | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/flint.png" width="16" alt="" title="Flint"> Flint | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/magma_cream.png" width="16" alt="" title="Magma Cream"> Magma Cream | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/netherite_scrap.png" width="16" alt="" title="Netherite Scrap"> Netherite Scrap | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 5.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/skull_pottery_sherd.png" width="16" alt="" title="Skull Pottery Sherd"> Skull Pottery Sherd | 1 | 5.3% |
+| <img src="images/icons/extrabiomes-mossy_pebble.png" width="16" alt="" title="Mossy Pebble"> Mossy Pebble | 1 | 5.3% |
+| <img src="images/icons/extrabiomes-pebble.png" width="16" alt="" title="Pebble"> Pebble | 1 | 5.3% |
 
 </details>
 
@@ -344,55 +344,55 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 4–6 | 10.1% |
-| Rotten Flesh | 3–7 | 10.1% |
-| Spider Eye | 1–3 | 10.1% |
-| Book (random enchantment) | 1 | 8.1% |
-| Golden Apple | 1 | 8.1% |
-| Leather | 1–5 | 8.1% |
-| Copper Horse Armor | 1 | 6.1% |
-| Emerald | 1–3 | 6.1% |
-| Gold Ingot | 2–7 | 6.1% |
-| Iron Horse Armor | 1 | 6.1% |
-| Iron Ingot | 1–5 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 4–6 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 3–7 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/spider_eye.png" width="16" alt="" title="Spider Eye"> Spider Eye | 1–3 | 10.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/leather.png" width="16" alt="" title="Leather"> Leather | 1–5 | 8.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_horse_armor.png" width="16" alt="" title="Copper Horse Armor"> Copper Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–3 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–7 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 6.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 6.1% |
 | Nothing | – | 6.1% |
-| Golden Horse Armor | 1 | 4.0% |
-| Diamond | 1–3 | 2.0% |
-| Diamond Horse Armor | 1 | 2.0% |
-| Enchanted Golden Apple | 1 | 0.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 4.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 2.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 0.8% |
 
 *Pool 2, 4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Gunpowder | 1–8 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| Sand | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sand.png" width="16" alt="" title="Sand"> Sand | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 85.7% |
-| Dune Armor Trim Smithing Template | 2 | 14.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dune_armor_trim_smithing_template.png" width="16" alt="" title="Dune Armor Trim Smithing Template"> Dune Armor Trim Smithing Template | 2 | 14.3% |
 
 *Pool 4, 1–3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Blackstone | 1 | 16.5% |
-| Coal | 1 | 12.4% |
-| Flint | 1 | 12.4% |
-| Mossy Pebble | 1 | 9.9% |
-| Obsidian | 1 | 9.9% |
-| Pebble | 1 | 9.9% |
-| Moss Block | 1 | 8.3% |
-| Blaze Powder | 1 | 6.6% |
-| Fire Charge | 1 | 6.6% |
-| Magma Cream | 1 | 6.6% |
-| Netherite Scrap | 1 | 0.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/blackstone.png" width="16" alt="" title="Blackstone"> Blackstone | 1 | 16.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coal.png" width="16" alt="" title="Coal"> Coal | 1 | 12.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/flint.png" width="16" alt="" title="Flint"> Flint | 1 | 12.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/obsidian.png" width="16" alt="" title="Obsidian"> Obsidian | 1 | 9.9% |
+| <img src="images/icons/extrabiomes-mossy_pebble.png" width="16" alt="" title="Mossy Pebble"> Mossy Pebble | 1 | 9.9% |
+| <img src="images/icons/extrabiomes-pebble.png" width="16" alt="" title="Pebble"> Pebble | 1 | 9.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/moss_block.png" width="16" alt="" title="Moss Block"> Moss Block | 1 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/blaze_powder.png" width="16" alt="" title="Blaze Powder"> Blaze Powder | 1 | 6.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/fireball.png" width="16" alt="" title="Fire Charge"> Fire Charge | 1 | 6.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/magma_cream.png" width="16" alt="" title="Magma Cream"> Magma Cream | 1 | 6.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/netherite_scrap.png" width="16" alt="" title="Netherite Scrap"> Netherite Scrap | 1 | 0.8% |
 
 </details>
 

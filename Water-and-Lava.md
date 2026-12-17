@@ -28,36 +28,36 @@ Pools of water in the desert.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Iron Ingot | 1–5 | 60.0% |
-| Emerald | 1–5 | 26.7% |
-| Gold Ingot | 1–5 | 6.7% |
-| Diamond | 1 | 3.3% |
-| Experience Bottle | 1 | 3.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 60.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–5 | 26.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 1–5 | 6.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1 | 3.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"> Experience Bottle | 1 | 3.3% |
 
 *Pool 2, 2–5 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Iron Nugget | 1–10 | 62.5% |
-| Lapis Lazuli | 1–10 | 25.0% |
-| Gold Nugget | 1–10 | 12.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_nugget.png" width="16" alt="" title="Iron Nugget"> Iron Nugget | 1–10 | 62.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_blue.png" width="16" alt="" title="Lapis Lazuli"> Lapis Lazuli | 1–10 | 25.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 1–10 | 12.5% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 83.3% |
-| Coast Armor Trim Smithing Template | 2 | 16.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coast_armor_trim_smithing_template.png" width="16" alt="" title="Coast Armor Trim Smithing Template"> Coast Armor Trim Smithing Template | 2 | 16.7% |
 
 *Pool 4, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 80.0% |
-| Copper Nautilus Armor | 1 | 10.8% |
-| Iron Nautilus Armor | 1 | 5.4% |
-| Golden Nautilus Armor | 1 | 2.7% |
-| Diamond Nautilus Armor | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus_armor/copper_nautilus_armor.png" width="16" alt="" title="Copper Nautilus Armor"> Copper Nautilus Armor | 1 | 10.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus_armor/iron_nautilus_armor.png" width="16" alt="" title="Iron Nautilus Armor"> Iron Nautilus Armor | 1 | 5.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus_armor/gold_nautilus_armor.png" width="16" alt="" title="Golden Nautilus Armor"> Golden Nautilus Armor | 1 | 2.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/nautilus_armor/diamond_nautilus_armor.png" width="16" alt="" title="Diamond Nautilus Armor"> Diamond Nautilus Armor | 1 | 1.1% |
 
 </details>
 

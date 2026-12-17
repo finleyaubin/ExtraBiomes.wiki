@@ -27,53 +27,53 @@ A loot chest buried underground, sealed inside a 3×3×3 cube of ice.
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Apple | 1–3 | 23.8% |
-| Coal | 1–4 | 23.8% |
-| Gold Nugget | 1–3 | 15.9% |
-| Rotten Flesh | 1 | 15.9% |
-| Wheat | 2–3 | 15.9% |
-| Stone Axe | 1 | 3.2% |
-| Emerald | 1 | 1.6% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple.png" width="16" alt="" title="Apple"> Apple | 1–3 | 23.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coal.png" width="16" alt="" title="Coal"> Coal | 1–4 | 23.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_nugget.png" width="16" alt="" title="Gold Nugget"> Gold Nugget | 1–3 | 15.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1 | 15.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wheat.png" width="16" alt="" title="Wheat"> Wheat | 2–3 | 15.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/stone_axe.png" width="16" alt="" title="Stone Axe"> Stone Axe | 1 | 3.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1 | 1.6% |
 
 *Pool 2, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Golden Apple | 1 | 100.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 100.0% |
 
 *Pool 3, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Music Disc (flurry) | 1 | 100.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/music_disc_flurry.png" width="16" alt="" title="Music Disc (flurry)"> Music Disc (flurry) | 1 | 100.0% |
 
 *Pool 4, 1–2 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Angler Pottery Sherd | 1 | 4.3% |
-| Archer Pottery Sherd | 1 | 4.3% |
-| Arms Up Pottery Sherd | 1 | 4.3% |
-| Blade Pottery Sherd | 1 | 4.3% |
-| Brewer Pottery Sherd | 1 | 4.3% |
-| Burn Pottery Sherd | 1 | 4.3% |
-| Danger Pottery Sherd | 1 | 4.3% |
-| Explorer Pottery Sherd | 1 | 4.3% |
-| Flow Pottery Sherd | 1 | 4.3% |
-| Friend Pottery Sherd | 1 | 4.3% |
-| Guster Pottery Sherd | 1 | 4.3% |
-| Heart Pottery Sherd | 1 | 4.3% |
-| Heartbreak Pottery Sherd | 1 | 4.3% |
-| Howl Pottery Sherd | 1 | 4.3% |
-| Miner Pottery Sherd | 1 | 4.3% |
-| Mourner Pottery Sherd | 1 | 4.3% |
-| Plenty Pottery Sherd | 1 | 4.3% |
-| Prize Pottery Sherd | 1 | 4.3% |
-| Scrape Pottery Sherd | 1 | 4.3% |
-| Sheaf Pottery Sherd | 1 | 4.3% |
-| Shelter Pottery Sherd | 1 | 4.3% |
-| Skull Pottery Sherd | 1 | 4.3% |
-| Snort Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/angler_pottery_sherd.png" width="16" alt="" title="Angler Pottery Sherd"> Angler Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/archer_pottery_sherd.png" width="16" alt="" title="Archer Pottery Sherd"> Archer Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/arms_up_pottery_sherd.png" width="16" alt="" title="Arms Up Pottery Sherd"> Arms Up Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/blade_pottery_sherd.png" width="16" alt="" title="Blade Pottery Sherd"> Blade Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/brewer_pottery_sherd.png" width="16" alt="" title="Brewer Pottery Sherd"> Brewer Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/burn_pottery_sherd.png" width="16" alt="" title="Burn Pottery Sherd"> Burn Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/danger_pottery_sherd.png" width="16" alt="" title="Danger Pottery Sherd"> Danger Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/explorer_pottery_sherd.png" width="16" alt="" title="Explorer Pottery Sherd"> Explorer Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/flow_pottery_sherd.png" width="16" alt="" title="Flow Pottery Sherd"> Flow Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/friend_pottery_sherd.png" width="16" alt="" title="Friend Pottery Sherd"> Friend Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/guster_pottery_sherd.png" width="16" alt="" title="Guster Pottery Sherd"> Guster Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/heart_pottery_sherd.png" width="16" alt="" title="Heart Pottery Sherd"> Heart Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/heartbreak_pottery_sherd.png" width="16" alt="" title="Heartbreak Pottery Sherd"> Heartbreak Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/howl_pottery_sherd.png" width="16" alt="" title="Howl Pottery Sherd"> Howl Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/miner_pottery_sherd.png" width="16" alt="" title="Miner Pottery Sherd"> Miner Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/mourner_pottery_sherd.png" width="16" alt="" title="Mourner Pottery Sherd"> Mourner Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/plenty_pottery_sherd.png" width="16" alt="" title="Plenty Pottery Sherd"> Plenty Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/prize_pottery_sherd.png" width="16" alt="" title="Prize Pottery Sherd"> Prize Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/scrape_pottery_sherd.png" width="16" alt="" title="Scrape Pottery Sherd"> Scrape Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/sheaf_pottery_sherd.png" width="16" alt="" title="Sheaf Pottery Sherd"> Sheaf Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/shelter_pottery_sherd.png" width="16" alt="" title="Shelter Pottery Sherd"> Shelter Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/skull_pottery_sherd.png" width="16" alt="" title="Skull Pottery Sherd"> Skull Pottery Sherd | 1 | 4.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/snort_pottery_sherd.png" width="16" alt="" title="Snort Pottery Sherd"> Snort Pottery Sherd | 1 | 4.3% |
 
 </details>
 
@@ -202,20 +202,20 @@ Wind-shaped banks of snow, in sixteen variants ranging from low mounds to enormo
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Diamond Boots (enchanted at level 30; Frost Walker) | 1 | 33.3% |
-| Enchanted Golden Apple | 1 | 33.3% |
-| Totem of Undying | 1 | 33.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 33.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_boots.png" width="16" alt="" title="Diamond Boots"> Diamond Boots (enchanted at level 30; Frost Walker) | 1 | 33.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/totem.png" width="16" alt="" title="Totem of Undying"> Totem of Undying | 1 | 33.3% |
 
 *Pool 2, 4–7 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Diamond | 2–5 | 23.1% |
-| Emerald | 3–8 | 23.1% |
-| Blue Ice | 8–16 | 15.4% |
-| Book (Frost Walker or Feather Falling or Protection) | 1 | 15.4% |
-| Gold Ingot | 3–7 | 15.4% |
-| Golden Apple | 1–2 | 7.7% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 2–5 | 23.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 3–8 | 23.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/blue_ice.png" width="16" alt="" title="Blue Ice"> Blue Ice | 8–16 | 15.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (Frost Walker or Feather Falling or Protection) | 1 | 15.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 3–7 | 15.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1–2 | 7.7% |
 
 </details>
 

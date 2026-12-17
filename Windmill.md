@@ -16,44 +16,44 @@ A windmill. If the Create mod is installed, a variant with a working Create wind
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bread | 1–4 | 12.0% |
-| Name Tag | 1 | 12.0% |
-| Saddle | 1 | 12.0% |
-| Wheat | 1–7 | 12.0% |
-| Golden Apple | 1 | 9.0% |
-| Iron Horse Armor | 1 | 9.0% |
-| Music Disc (13) | 1 | 9.0% |
-| Music Disc (cat) | 1 | 9.0% |
-| Golden Horse Armor | 1 | 6.0% |
-| Book (random enchantment) | 1 | 4.8% |
-| Diamond Horse Armor | 1 | 3.0% |
-| Enchanted Golden Apple | 1 | 1.2% |
-| Music Disc (otherside) | 1 | 1.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bread.png" width="16" alt="" title="Bread"> Bread | 1–4 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/name_tag.png" width="16" alt="" title="Name Tag"> Name Tag | 1 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wheat.png" width="16" alt="" title="Wheat"> Wheat | 1–7 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_13.png" width="16" alt="" title="Music Disc (13)"> Music Disc (13) | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_cat.png" width="16" alt="" title="Music Disc (cat)"> Music Disc (cat) | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 6.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 3.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 1.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_otherside.png" width="16" alt="" title="Music Disc (otherside)"> Music Disc (otherside) | 1 | 1.2% |
 
 *Pool 2, 1–4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bread | 1 | 16.5% |
-| Wheat | 1–4 | 16.5% |
-| Coal | 1–4 | 12.4% |
-| Beetroot Seeds | 2–4 | 8.3% |
-| Bucket | 1 | 8.3% |
-| Emerald | 1–4 | 8.3% |
-| Iron Ingot | 1–4 | 8.3% |
-| Melon Seeds | 2–4 | 8.3% |
-| Pumpkin Seeds | 2–4 | 8.3% |
-| Gold Ingot | 1–4 | 5.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bread.png" width="16" alt="" title="Bread"> Bread | 1 | 16.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wheat.png" width="16" alt="" title="Wheat"> Wheat | 1–4 | 16.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coal.png" width="16" alt="" title="Coal"> Coal | 1–4 | 12.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bucket_empty.png" width="16" alt="" title="Bucket"> Bucket | 1 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_beetroot.png" width="16" alt="" title="Beetroot Seeds"> Beetroot Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_melon.png" width="16" alt="" title="Melon Seeds"> Melon Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_pumpkin.png" width="16" alt="" title="Pumpkin Seeds"> Pumpkin Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 1–4 | 5.0% |
 
 *Pool 3, 3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Cobweb | 1–8 | 20.0% |
-| Gunpowder | 4–20 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/web.png" width="16" alt="" title="Cobweb"> Cobweb | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 4–20 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 </details>
 
@@ -71,44 +71,44 @@ A windmill. If the Create mod is installed, a variant with a working Create wind
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bread | 1–4 | 12.0% |
-| Name Tag | 1 | 12.0% |
-| Saddle | 1 | 12.0% |
-| Wheat | 1–7 | 12.0% |
-| Golden Apple | 1 | 9.0% |
-| Iron Horse Armor | 1 | 9.0% |
-| Music Disc (13) | 1 | 9.0% |
-| Music Disc (cat) | 1 | 9.0% |
-| Golden Horse Armor | 1 | 6.0% |
-| Book (random enchantment) | 1 | 4.8% |
-| Diamond Horse Armor | 1 | 3.0% |
-| Enchanted Golden Apple | 1 | 1.2% |
-| Music Disc (otherside) | 1 | 1.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bread.png" width="16" alt="" title="Bread"> Bread | 1–4 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/name_tag.png" width="16" alt="" title="Name Tag"> Name Tag | 1 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wheat.png" width="16" alt="" title="Wheat"> Wheat | 1–7 | 12.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_13.png" width="16" alt="" title="Music Disc (13)"> Music Disc (13) | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_cat.png" width="16" alt="" title="Music Disc (cat)"> Music Disc (cat) | 1 | 9.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 6.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (random enchantment) | 1 | 4.8% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 3.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 1.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/record_otherside.png" width="16" alt="" title="Music Disc (otherside)"> Music Disc (otherside) | 1 | 1.2% |
 
 *Pool 2, 1–4 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bread | 1 | 16.5% |
-| Wheat | 1–4 | 16.5% |
-| Coal | 1–4 | 12.4% |
-| Beetroot Seeds | 2–4 | 8.3% |
-| Bucket | 1 | 8.3% |
-| Emerald | 1–4 | 8.3% |
-| Iron Ingot | 1–4 | 8.3% |
-| Melon Seeds | 2–4 | 8.3% |
-| Pumpkin Seeds | 2–4 | 8.3% |
-| Gold Ingot | 1–4 | 5.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bread.png" width="16" alt="" title="Bread"> Bread | 1 | 16.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wheat.png" width="16" alt="" title="Wheat"> Wheat | 1–4 | 16.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/coal.png" width="16" alt="" title="Coal"> Coal | 1–4 | 12.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bucket_empty.png" width="16" alt="" title="Bucket"> Bucket | 1 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_beetroot.png" width="16" alt="" title="Beetroot Seeds"> Beetroot Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_melon.png" width="16" alt="" title="Melon Seeds"> Melon Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/seeds_pumpkin.png" width="16" alt="" title="Pumpkin Seeds"> Pumpkin Seeds | 2–4 | 8.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 1–4 | 5.0% |
 
 *Pool 3, 3 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 1–8 | 20.0% |
-| Cobweb | 1–8 | 20.0% |
-| Gunpowder | 4–20 | 20.0% |
-| Rotten Flesh | 1–8 | 20.0% |
-| String | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/web.png" width="16" alt="" title="Cobweb"> Cobweb | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gunpowder.png" width="16" alt="" title="Gunpowder"> Gunpowder | 4–20 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 1–8 | 20.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/string.png" width="16" alt="" title="String"> String | 1–8 | 20.0% |
 
 </details>
 

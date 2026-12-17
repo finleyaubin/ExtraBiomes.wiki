@@ -57,26 +57,26 @@ Islands hanging in the air, from small islets to whole archipelagos. Some have a
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bone | 4–6 | 22.5% |
-| Rotten Flesh | 3–7 | 18.0% |
-| Bamboo | 1–3 | 16.9% |
-| Gold Ingot | 2–7 | 16.9% |
-| Iron Ingot | 1–5 | 11.2% |
-| Diamond | 1–3 | 3.4% |
-| Leather | 1–5 | 3.4% |
-| Emerald | 1–3 | 2.2% |
-| Book (enchanted at level 30) | 1 | 1.1% |
-| Copper Horse Armor | 1 | 1.1% |
-| Diamond Horse Armor | 1 | 1.1% |
-| Golden Horse Armor | 1 | 1.1% |
-| Iron Horse Armor | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bone.png" width="16" alt="" title="Bone"> Bone | 4–6 | 22.5% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/rotten_flesh.png" width="16" alt="" title="Rotten Flesh"> Rotten Flesh | 3–7 | 18.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bamboo.png" width="16" alt="" title="Bamboo"> Bamboo | 1–3 | 16.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–7 | 16.9% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_ingot.png" width="16" alt="" title="Iron Ingot"> Iron Ingot | 1–5 | 11.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 3.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/leather.png" width="16" alt="" title="Leather"> Leather | 1–5 | 3.4% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 1–3 | 2.2% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/book_normal.png" width="16" alt="" title="Book"> Book (enchanted at level 30) | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/copper_horse_armor.png" width="16" alt="" title="Copper Horse Armor"> Copper Horse Armor | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_horse_armor.png" width="16" alt="" title="Diamond Horse Armor"> Diamond Horse Armor | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_horse_armor.png" width="16" alt="" title="Golden Horse Armor"> Golden Horse Armor | 1 | 1.1% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/iron_horse_armor.png" width="16" alt="" title="Iron Horse Armor"> Iron Horse Armor | 1 | 1.1% |
 
 *Pool 2, 1 roll*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
 | Nothing | – | 66.7% |
-| Wild Armor Trim Smithing Template | 2 | 33.3% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/wild_armor_trim_smithing_template.png" width="16" alt="" title="Wild Armor Trim Smithing Template"> Wild Armor Trim Smithing Template | 2 | 33.3% |
 
 </details>
 
@@ -87,7 +87,7 @@ Islands hanging in the air, from small islets to whole archipelagos. Some have a
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Arrow | 2–7 | 100.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/arrow.png" width="16" alt="" title="Arrow"> Arrow | 2–7 | 100.0% |
 
 </details>
 
@@ -119,23 +119,23 @@ Islands hanging in the air, from small islets to whole archipelagos. Some have a
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Diamond Boots (enchanted at level 25; Feather Falling) | 1 | 30.0% |
-| Name Tag | 1 | 30.0% |
-| Saddle | 1 | 30.0% |
-| Enchanted Golden Apple | 1 | 10.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond_boots.png" width="16" alt="" title="Diamond Boots"> Diamond Boots (enchanted at level 25; Feather Falling) | 1 | 30.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/name_tag.png" width="16" alt="" title="Name Tag"> Name Tag | 1 | 30.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/saddle.png" width="16" alt="" title="Saddle"> Saddle | 1 | 30.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Enchanted Golden Apple"> Enchanted Golden Apple | 1 | 10.0% |
 
 *Pool 2, 3–6 rolls*
 
 | Item | Count | Chance per roll |
 |---|---:|---:|
-| Bamboo | 4–12 | 15.0% |
-| Cocoa Beans | 4–10 | 15.0% |
-| Emerald | 2–6 | 15.0% |
-| Gold Ingot | 2–6 | 15.0% |
-| Jungle Sapling | 1–3 | 15.0% |
-| Diamond | 1–3 | 10.0% |
-| Experience Bottle | 2–5 | 10.0% |
-| Golden Apple | 1 | 5.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/blocks/sapling_jungle.png" width="16" alt="" title="Jungle Sapling"> Jungle Sapling | 1–3 | 15.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/bamboo.png" width="16" alt="" title="Bamboo"> Bamboo | 4–12 | 15.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/dye_powder_brown.png" width="16" alt="" title="Cocoa Beans"> Cocoa Beans | 4–10 | 15.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/emerald.png" width="16" alt="" title="Emerald"> Emerald | 2–6 | 15.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_ingot.png" width="16" alt="" title="Gold Ingot"> Gold Ingot | 2–6 | 15.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/diamond.png" width="16" alt="" title="Diamond"> Diamond | 1–3 | 10.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/experience_bottle.png" width="16" alt="" title="Experience Bottle"> Experience Bottle | 2–5 | 10.0% |
+| <img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/apple_golden.png" width="16" alt="" title="Golden Apple"> Golden Apple | 1 | 5.0% |
 
 </details>
 
