@@ -225,6 +225,12 @@ Ragged patches of snow below the snowline, like a first snowfall.
 
 **Generates in:** [Larch Forest](Larch-Forest) `Beta`
 
+## Icicles and ice crystals
+
+Icicles and ice crystals, on the ground, under overhangs and in the glacier's caves.
+
+**Generates in:** [Glacier](Glacier), [Shattered Taiga Spikes](Shattered-Taiga-Spikes), [Taiga Spikes](Taiga-Spikes)
+
 ## Ice spikes
 
 Large spikes of ice, in three variants.

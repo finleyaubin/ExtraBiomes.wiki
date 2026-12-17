@@ -64,6 +64,7 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 - [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 - [Ice spikes](Ice-and-Snow#ice-spikes)
+- [Icicles and ice crystals](Ice-and-Snow#icicles-and-ice-crystals)
 - [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Structures
@@ -77,9 +78,15 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 
 ## Biome tags
 
+- `#c:is_cold/overworld`
+- `#c:is_rare`
+- `#c:is_snowy`
+- `#c:is_tree/coniferous`
+- `#minecraft:has_structure/igloo`
 - `#minecraft:has_structure/mineshaft`
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:has_structure/village_taiga`
 - `#minecraft:is_overworld`
 - `#minecraft:is_taiga`

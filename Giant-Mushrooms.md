@@ -97,8 +97,190 @@ Huge mushrooms growing on the surface of the Fungle Jungle.
 
 **Generates in:** [Fungle Jungle](Fungle-Jungle)
 
+### Black mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-front-right.png" width="260" alt="Black mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-back-left.png" width="260" alt="Black mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-spin.png" width="260" alt="Black mushroom, rotating"></td></tr>
+</table>
+
+### Blue mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-front-right.png" width="260" alt="Blue mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-back-left.png" width="260" alt="Blue mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-spin.png" width="260" alt="Blue mushroom, rotating"></td></tr>
+</table>
+
+### Brown mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-front-right.png" width="260" alt="Brown mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-back-left.png" width="260" alt="Brown mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-spin.png" width="260" alt="Brown mushroom, rotating"></td></tr>
+</table>
+
+### Cyan mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-front-right.png" width="260" alt="Cyan mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-back-left.png" width="260" alt="Cyan mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-spin.png" width="260" alt="Cyan mushroom, rotating"></td></tr>
+</table>
+
+### Glow mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-front-right.png" width="260" alt="Glow mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-back-left.png" width="260" alt="Glow mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-spin.png" width="260" alt="Glow mushroom, rotating"></td></tr>
+</table>
+
+### Green mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-front-right.png" width="260" alt="Green mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-back-left.png" width="260" alt="Green mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-spin.png" width="260" alt="Green mushroom, rotating"></td></tr>
+</table>
+
+### Orange mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-front-right.png" width="260" alt="Orange mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-back-left.png" width="260" alt="Orange mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-spin.png" width="260" alt="Orange mushroom, rotating"></td></tr>
+</table>
+
+### Purple mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-front-right.png" width="260" alt="Purple mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-back-left.png" width="260" alt="Purple mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-spin.png" width="260" alt="Purple mushroom, rotating"></td></tr>
+</table>
+
+### Red mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-front-right.png" width="260" alt="Red mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-back-left.png" width="260" alt="Red mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-spin.png" width="260" alt="Red mushroom, rotating"></td></tr>
+</table>
+
+### White mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-front-right.png" width="260" alt="White mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-back-left.png" width="260" alt="White mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-spin.png" width="260" alt="White mushroom, rotating"></td></tr>
+</table>
+
+### Yellow mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-front-right.png" width="260" alt="Yellow mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-back-left.png" width="260" alt="Yellow mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-spin.png" width="260" alt="Yellow mushroom, rotating"></td></tr>
+</table>
+
+### Vanilla brown mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-front-right.png" width="260" alt="Vanilla brown mushroom, front right"></td><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-back-left.png" width="260" alt="Vanilla brown mushroom, back left"></td><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-spin.png" width="260" alt="Vanilla brown mushroom, rotating"></td></tr>
+</table>
+
+### Vanilla red mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-front-right.png" width="260" alt="Vanilla red mushroom, front right"></td><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-back-left.png" width="260" alt="Vanilla red mushroom, back left"></td><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-spin.png" width="260" alt="Vanilla red mushroom, rotating"></td></tr>
+</table>
+
 ## Swamp mushrooms
 
 Huge mushrooms growing in darker and wetter biomes.
 
 **Generates in:** [Deep Dark Forest](Deep-Dark-Forest), [Jungle Marsh](Jungle-Marsh), [Mystic Forest](Mystic-Forest), [Shattered Swamp](Shattered-Swamp)
+
+### Black mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-front-right.png" width="260" alt="Black mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-back-left.png" width="260" alt="Black mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_black_mushroom-south-spin.png" width="260" alt="Black mushroom, rotating"></td></tr>
+</table>
+
+### Blue mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-front-right.png" width="260" alt="Blue mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-back-left.png" width="260" alt="Blue mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_blue_mushroom-south-spin.png" width="260" alt="Blue mushroom, rotating"></td></tr>
+</table>
+
+### Brown mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-front-right.png" width="260" alt="Brown mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-back-left.png" width="260" alt="Brown mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_brown_mushroom1-south-spin.png" width="260" alt="Brown mushroom, rotating"></td></tr>
+</table>
+
+### Cyan mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-front-right.png" width="260" alt="Cyan mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-back-left.png" width="260" alt="Cyan mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_cyan_mushroom-south-spin.png" width="260" alt="Cyan mushroom, rotating"></td></tr>
+</table>
+
+### Glow mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-front-right.png" width="260" alt="Glow mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-back-left.png" width="260" alt="Glow mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_glow_mushroom-south-spin.png" width="260" alt="Glow mushroom, rotating"></td></tr>
+</table>
+
+### Green mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-front-right.png" width="260" alt="Green mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-back-left.png" width="260" alt="Green mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_green_mushroom-south-spin.png" width="260" alt="Green mushroom, rotating"></td></tr>
+</table>
+
+### Orange mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-front-right.png" width="260" alt="Orange mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-back-left.png" width="260" alt="Orange mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_orange_mushroom-south-spin.png" width="260" alt="Orange mushroom, rotating"></td></tr>
+</table>
+
+### Purple mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-front-right.png" width="260" alt="Purple mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-back-left.png" width="260" alt="Purple mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_purple_mushroom-south-spin.png" width="260" alt="Purple mushroom, rotating"></td></tr>
+</table>
+
+### Red mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-front-right.png" width="260" alt="Red mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-back-left.png" width="260" alt="Red mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_red_mushroom1-south-spin.png" width="260" alt="Red mushroom, rotating"></td></tr>
+</table>
+
+### White mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-front-right.png" width="260" alt="White mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-back-left.png" width="260" alt="White mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_white_mushroom-south-spin.png" width="260" alt="White mushroom, rotating"></td></tr>
+</table>
+
+### Yellow mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-front-right.png" width="260" alt="Yellow mushroom, front right"></td><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-back-left.png" width="260" alt="Yellow mushroom, back left"></td><td align="center"><img src="images/structures/examples-huge_yellow_mushroom-south-spin.png" width="260" alt="Yellow mushroom, rotating"></td></tr>
+</table>
+
+### Vanilla brown mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-front-right.png" width="260" alt="Vanilla brown mushroom, front right"></td><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-back-left.png" width="260" alt="Vanilla brown mushroom, back left"></td><td align="center"><img src="images/structures/examples-vanilla_huge_brown_mushroom-south-spin.png" width="260" alt="Vanilla brown mushroom, rotating"></td></tr>
+</table>
+
+### Vanilla red mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-front-right.png" width="260" alt="Vanilla red mushroom, front right"></td><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-back-left.png" width="260" alt="Vanilla red mushroom, back left"></td><td align="center"><img src="images/structures/examples-vanilla_huge_red_mushroom-south-spin.png" width="260" alt="Vanilla red mushroom, rotating"></td></tr>
+</table>

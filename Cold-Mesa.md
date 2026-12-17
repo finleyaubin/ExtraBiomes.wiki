@@ -66,9 +66,14 @@ Ever wondered what would happen to a mesa biome over the winter? well, this is i
 
 ## Biome tags
 
+- `#c:is_cold/overworld`
+- `#c:is_dry/overworld`
+- `#c:is_snowy`
+- `#c:is_sparse_vegetation/overworld`
 - `#minecraft:has_structure/mineshaft_mesa`
 - `#minecraft:has_structure/ruined_portal_mountain`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_badlands`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_cold_variant_frogs`

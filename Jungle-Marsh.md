@@ -77,12 +77,18 @@ the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swam
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_tree/jungle`
+- `#c:is_wet/overworld`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`
 - `#extrabiomes:gets_swamp_huge_mushrooms`
+- `#minecraft:has_structure/jungle_temple`
 - `#minecraft:has_structure/mineshaft`
 - `#minecraft:has_structure/ruined_portal_jungle`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_jungle`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_warm_variant_farm_animals`

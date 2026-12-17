@@ -37,7 +37,7 @@ The harpy is a flying mob that attacks by throwing razor feathers at you. Razor 
 
 ### ExtraBiomes biomes
 
-Every ExtraBiomes biome except [Volcanic Moss Tundra](Volcanic-Moss-Tundra). Group size 1, weight 50.
+Every ExtraBiomes biome. Group size 1, weight 50.
 
 ### Vanilla biomes
 

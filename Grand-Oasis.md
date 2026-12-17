@@ -126,6 +126,10 @@ See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 
+- `#c:is_desert`
+- `#c:is_dry/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_sandy`
 - `#extrabiomes:has_structure/sky_city`
 - `#minecraft:has_structure/buried_treasure`
 - `#minecraft:has_structure/mineshaft`
@@ -134,6 +138,7 @@ See [Desert Temples](Desert-Temples).
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/shipwreck_beached`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:has_structure/village_savanna`
 - `#minecraft:is_beach`
 - `#minecraft:is_hill`

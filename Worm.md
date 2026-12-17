@@ -34,7 +34,7 @@ The worm can be found throughout the overworld, but most commonly in the rain or
 
 ### ExtraBiomes biomes
 
-Every ExtraBiomes biome except [Volcanic Moss Tundra](Volcanic-Moss-Tundra). Group size 1–3, weight 25.
+Every ExtraBiomes biome. Group size 1–3, weight 25.
 
 ### Vanilla biomes
 

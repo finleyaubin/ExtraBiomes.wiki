@@ -77,6 +77,12 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_dry/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_lush`
+- `#c:is_rare`
+- `#c:is_tree/jungle`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`
 - `#minecraft:has_structure/mineshaft`
@@ -84,6 +90,7 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 - `#minecraft:has_structure/ruined_portal_jungle`
 - `#minecraft:has_structure/ruined_portal_mountain`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_badlands`
 - `#minecraft:is_jungle`
 - `#minecraft:is_overworld`

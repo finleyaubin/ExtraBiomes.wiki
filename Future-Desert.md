@@ -71,7 +71,13 @@ See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 
+- `#c:is_desert`
+- `#c:is_dry/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_sandy`
+- `#c:is_sparse_vegetation/overworld`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_warm_variant_frogs`
 

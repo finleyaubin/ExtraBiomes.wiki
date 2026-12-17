@@ -76,6 +76,11 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_dry/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_lush`
+- `#c:is_tree/jungle`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`
 - `#extrabiomes:lush_mesa`
@@ -84,6 +89,7 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 - `#minecraft:has_structure/ruined_portal_jungle`
 - `#minecraft:has_structure/ruined_portal_mountain`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_badlands`
 - `#minecraft:is_jungle`
 - `#minecraft:is_overworld`

@@ -8,6 +8,27 @@ Dead trees with basalt trunks and no leaves.
 
 **Generates in:** [Charred Forest](Charred-Forest)
 
+### Charred tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-charred-1-south-front-right.png" width="260" alt="Charred tree 1, front right"></td><td align="center"><img src="images/structures/examples-charred-1-south-back-left.png" width="260" alt="Charred tree 1, back left"></td><td align="center"><img src="images/structures/examples-charred-1-south-spin.png" width="260" alt="Charred tree 1, rotating"></td></tr>
+</table>
+
+### Charred tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-charred-2-south-front-right.png" width="260" alt="Charred tree 2, front right"></td><td align="center"><img src="images/structures/examples-charred-2-south-back-left.png" width="260" alt="Charred tree 2, back left"></td><td align="center"><img src="images/structures/examples-charred-2-south-spin.png" width="260" alt="Charred tree 2, rotating"></td></tr>
+</table>
+
+### Charred tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-charred-3-south-front-right.png" width="260" alt="Charred tree 3, front right"></td><td align="center"><img src="images/structures/examples-charred-3-south-back-left.png" width="260" alt="Charred tree 3, back left"></td><td align="center"><img src="images/structures/examples-charred-3-south-spin.png" width="260" alt="Charred tree 3, rotating"></td></tr>
+</table>
+
 ## Future trees
 
 White trees that grow in two heights.
@@ -61,11 +82,137 @@ Larches, both full grown and young, with some young spruce mixed in.
 
 **Generates in:** [Larch Forest](Larch-Forest) `Beta`
 
+### Larch 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-larch-1-south-front-right.png" width="260" alt="Larch 1, front right"></td><td align="center"><img src="images/structures/examples-larch-1-south-back-left.png" width="260" alt="Larch 1, back left"></td><td align="center"><img src="images/structures/examples-larch-1-south-spin.png" width="260" alt="Larch 1, rotating"></td></tr>
+</table>
+
+### Larch 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-larch-2-south-front-right.png" width="260" alt="Larch 2, front right"></td><td align="center"><img src="images/structures/examples-larch-2-south-back-left.png" width="260" alt="Larch 2, back left"></td><td align="center"><img src="images/structures/examples-larch-2-south-spin.png" width="260" alt="Larch 2, rotating"></td></tr>
+</table>
+
+### Larch 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-larch-3-south-front-right.png" width="260" alt="Larch 3, front right"></td><td align="center"><img src="images/structures/examples-larch-3-south-back-left.png" width="260" alt="Larch 3, back left"></td><td align="center"><img src="images/structures/examples-larch-3-south-spin.png" width="260" alt="Larch 3, rotating"></td></tr>
+</table>
+
+### Tall larch 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-tall_larch-1-south-front-right.png" width="260" alt="Tall larch 1, front right"></td><td align="center"><img src="images/structures/examples-tall_larch-1-south-back-left.png" width="260" alt="Tall larch 1, back left"></td><td align="center"><img src="images/structures/examples-tall_larch-1-south-spin.png" width="260" alt="Tall larch 1, rotating"></td></tr>
+</table>
+
+### Tall larch 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-tall_larch-2-south-front-right.png" width="260" alt="Tall larch 2, front right"></td><td align="center"><img src="images/structures/examples-tall_larch-2-south-back-left.png" width="260" alt="Tall larch 2, back left"></td><td align="center"><img src="images/structures/examples-tall_larch-2-south-spin.png" width="260" alt="Tall larch 2, rotating"></td></tr>
+</table>
+
+### Tall larch 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-tall_larch-3-south-front-right.png" width="260" alt="Tall larch 3, front right"></td><td align="center"><img src="images/structures/examples-tall_larch-3-south-back-left.png" width="260" alt="Tall larch 3, back left"></td><td align="center"><img src="images/structures/examples-tall_larch-3-south-spin.png" width="260" alt="Tall larch 3, rotating"></td></tr>
+</table>
+
+### Young larch 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_larch-1-south-front-right.png" width="260" alt="Young larch 1, front right"></td><td align="center"><img src="images/structures/examples-young_larch-1-south-back-left.png" width="260" alt="Young larch 1, back left"></td><td align="center"><img src="images/structures/examples-young_larch-1-south-spin.png" width="260" alt="Young larch 1, rotating"></td></tr>
+</table>
+
+### Young larch 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_larch-2-south-front-right.png" width="260" alt="Young larch 2, front right"></td><td align="center"><img src="images/structures/examples-young_larch-2-south-back-left.png" width="260" alt="Young larch 2, back left"></td><td align="center"><img src="images/structures/examples-young_larch-2-south-spin.png" width="260" alt="Young larch 2, rotating"></td></tr>
+</table>
+
+### Young larch 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_larch-3-south-front-right.png" width="260" alt="Young larch 3, front right"></td><td align="center"><img src="images/structures/examples-young_larch-3-south-back-left.png" width="260" alt="Young larch 3, back left"></td><td align="center"><img src="images/structures/examples-young_larch-3-south-spin.png" width="260" alt="Young larch 3, rotating"></td></tr>
+</table>
+
+### Young spruce 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_spruce-1-south-front-right.png" width="260" alt="Young spruce 1, front right"></td><td align="center"><img src="images/structures/examples-young_spruce-1-south-back-left.png" width="260" alt="Young spruce 1, back left"></td><td align="center"><img src="images/structures/examples-young_spruce-1-south-spin.png" width="260" alt="Young spruce 1, rotating"></td></tr>
+</table>
+
+### Young spruce 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_spruce-2-south-front-right.png" width="260" alt="Young spruce 2, front right"></td><td align="center"><img src="images/structures/examples-young_spruce-2-south-back-left.png" width="260" alt="Young spruce 2, back left"></td><td align="center"><img src="images/structures/examples-young_spruce-2-south-spin.png" width="260" alt="Young spruce 2, rotating"></td></tr>
+</table>
+
+### Young spruce 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-young_spruce-3-south-front-right.png" width="260" alt="Young spruce 3, front right"></td><td align="center"><img src="images/structures/examples-young_spruce-3-south-back-left.png" width="260" alt="Young spruce 3, back left"></td><td align="center"><img src="images/structures/examples-young_spruce-3-south-spin.png" width="260" alt="Young spruce 3, rotating"></td></tr>
+</table>
+
 ## Mystic trees
 
 The trees of the Mystic Forest.
 
 **Generates in:** [Mystic Forest](Mystic-Forest)
+
+### Mystic tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic-1-south-front-right.png" width="260" alt="Mystic tree 1, front right"></td><td align="center"><img src="images/structures/examples-mystic-1-south-back-left.png" width="260" alt="Mystic tree 1, back left"></td><td align="center"><img src="images/structures/examples-mystic-1-south-spin.png" width="260" alt="Mystic tree 1, rotating"></td></tr>
+</table>
+
+### Mystic tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic-2-south-front-right.png" width="260" alt="Mystic tree 2, front right"></td><td align="center"><img src="images/structures/examples-mystic-2-south-back-left.png" width="260" alt="Mystic tree 2, back left"></td><td align="center"><img src="images/structures/examples-mystic-2-south-spin.png" width="260" alt="Mystic tree 2, rotating"></td></tr>
+</table>
+
+### Mystic tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic-3-south-front-right.png" width="260" alt="Mystic tree 3, front right"></td><td align="center"><img src="images/structures/examples-mystic-3-south-back-left.png" width="260" alt="Mystic tree 3, back left"></td><td align="center"><img src="images/structures/examples-mystic-3-south-spin.png" width="260" alt="Mystic tree 3, rotating"></td></tr>
+</table>
+
+### Large mystic tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic_large-1-south-front-right.png" width="260" alt="Large mystic tree 1, front right"></td><td align="center"><img src="images/structures/examples-mystic_large-1-south-back-left.png" width="260" alt="Large mystic tree 1, back left"></td><td align="center"><img src="images/structures/examples-mystic_large-1-south-spin.png" width="260" alt="Large mystic tree 1, rotating"></td></tr>
+</table>
+
+### Large mystic tree 2
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic_large-2-south-front-right.png" width="260" alt="Large mystic tree 2, front right"></td><td align="center"><img src="images/structures/examples-mystic_large-2-south-back-left.png" width="260" alt="Large mystic tree 2, back left"></td><td align="center"><img src="images/structures/examples-mystic_large-2-south-spin.png" width="260" alt="Large mystic tree 2, rotating"></td></tr>
+</table>
+
+### Large mystic tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/examples-mystic_large-3-south-front-right.png" width="260" alt="Large mystic tree 3, front right"></td><td align="center"><img src="images/structures/examples-mystic_large-3-south-back-left.png" width="260" alt="Large mystic tree 3, back left"></td><td align="center"><img src="images/structures/examples-mystic_large-3-south-spin.png" width="260" alt="Large mystic tree 3, rotating"></td></tr>
+</table>
 
 ## Palm trees
 

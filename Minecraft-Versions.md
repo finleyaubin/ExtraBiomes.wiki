@@ -5,8 +5,8 @@ The Java mod is built separately for each Minecraft version. This is what you ge
 | Minecraft | Loaders | Latest release | Newer beta | Differences from the newest version |
 |---|---|---|---|---|
 | **26.4** | Fabric, NeoForge | None yet | 3.20.0-beta-4 | Same blocks and items |
-| **26.3** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-3 | Same blocks and items |
-| **26.2** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-3 | Same blocks and items |
+| **26.3** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-4 | Same blocks and items |
+| **26.2** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-4 | Same blocks and items |
 | **26.1.2** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-3 | Same blocks and items |
 | **1.21.11** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-3 | Same blocks and items |
 | **1.21.10** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-3 | Same blocks and items |

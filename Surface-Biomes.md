@@ -29,7 +29,7 @@ Biomes that generate at the surface of the Overworld.
 | [The Netherlands](The-Netherlands) | 0.5 | 0.5 | Yes | [Harpy](Harpy), [Worm](Worm) |
 | [The Netherlands Mutated](The-Netherlands-Mutated) | 0.5 | 0.5 | Yes | [Harpy](Harpy), [Worm](Worm) |
 | [Tropical Island](Tropical-Island) | 1 | 0.9 | Yes | [Harpy](Harpy), [Jellyfish](Jellyfish), [Puckoo](Puckoo), [Worm](Worm) |
-| [Volcanic Moss Tundra](Volcanic-Moss-Tundra) | 0.2 | 0.85 | Yes | – |
+| [Volcanic Moss Tundra](Volcanic-Moss-Tundra) | 0.2 | 0.85 | Yes | [Harpy](Harpy), [Worm](Worm) |
 
 ## In this section
 

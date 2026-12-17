@@ -77,10 +77,17 @@ Larch Forest is a cool forest of larch trees that generates on some of the mount
 
 ## Biome tags
 
+- `#c:is_cold/overworld`
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_tree/coniferous`
 - `#extrabiomes:gets_boulders`
+- `#minecraft:has_structure/abandoned_camp_taiga`
 - `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/pillager_outpost`
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trail_ruins`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_forest`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_cold_variant_frogs`

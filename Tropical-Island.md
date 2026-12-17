@@ -109,13 +109,18 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 
 ## Biome tags
 
+- `#c:is_aquatic`
+- `#c:is_hot/overworld`
+- `#c:is_wet/overworld`
 - `#minecraft:has_structure/buried_treasure`
 - `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/ocean_ruin_warm`
 - `#minecraft:has_structure/ruined_portal_ocean`
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/shipwreck`
 - `#minecraft:has_structure/shipwreck_beached`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_beach`
 - `#minecraft:is_ocean`
 - `#minecraft:is_overworld`

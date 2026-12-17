@@ -55,7 +55,7 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 
 - Right-click to throw it. A feather thrown by a player drops as an item where it lands or hits, so it can be picked up again.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> Diamond Razor Feather
 
@@ -84,7 +84,7 @@ Crafting or cooking:
 
 - Right-click to throw it. A feather thrown by a player drops as an item where it lands or hits, so it can be picked up again.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> Netherite Razor Feather
 

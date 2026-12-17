@@ -30,7 +30,7 @@ Food and drink added by ExtraBiomes. Nutrition is in hunger points (2 points = o
 - Eat it.
 - Repairs the Frog Helmet.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-cooked_frogs_legs.png" width="48" alt="Cooked Frogs Legs" title="Cooked Frogs Legs"> Cooked Frogs Legs
 - <img src="images/icons/extrabiomes-frog_helmet.png" width="48" alt="Frog Helmet" title="Frog Helmet"> Frog Helmet
@@ -87,7 +87,7 @@ Crafting or cooking:
 
 - Eat it.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"> Cooked Piranha
 

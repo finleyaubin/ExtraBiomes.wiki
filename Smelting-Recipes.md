@@ -1,4 +1,4 @@
-[Recipes](Recipes) › Cooking Recipes
+[Recipes](Recipes) › Smelting Recipes
 
 22 recipes. Generated from the mod's files (Java Edition).
 

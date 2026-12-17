@@ -68,9 +68,16 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_lush`
+- `#c:is_magical`
+- `#c:is_wet/overworld`
 - `#extrabiomes:gets_swamp_huge_mushrooms`
 - `#extrabiomes:mystic_forest`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/swamp_hut`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_overworld`
 
 ---

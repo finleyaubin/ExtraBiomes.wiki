@@ -68,11 +68,17 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 ## Biome tags
 
+- `#c:is_dead`
+- `#c:is_dry/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_sparse_vegetation/overworld`
+- `#c:is_spooky`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`
 - `#minecraft:has_structure/mineshaft`
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_forest`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_warm_variant_frogs`

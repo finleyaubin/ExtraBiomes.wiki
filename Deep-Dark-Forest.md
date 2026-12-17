@@ -66,6 +66,11 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 
 ## Biome tags
 
+- `#c:is_cold/overworld`
+- `#c:is_dark_forest`
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_spooky`
+- `#c:is_tree/coniferous`
 - `#extrabiomes:deep_dark`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`

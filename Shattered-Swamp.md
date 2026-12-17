@@ -74,10 +74,16 @@ The shattered swamp is a variant of the swamp, with terrain generation similar t
 
 ## Biome tags
 
+- `#c:is_rare`
 - `#c:is_swamp`
+- `#c:is_temperate/overworld`
+- `#c:is_wet/overworld`
 - `#extrabiomes:gets_swamp_huge_mushrooms`
 - `#extrabiomes:is_wetland`
+- `#minecraft:has_structure/abandoned_camp_swamp`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/swamp_hut`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_overworld`
 
 ---

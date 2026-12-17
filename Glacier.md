@@ -51,15 +51,16 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
-| [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| Creeper | 4 | 100 | 16.3% |
+| Skeleton | 4 | 100 | 16.3% |
+| Slime | 4 | 100 | 16.3% |
+| Spider | 4 | 100 | 16.3% |
+| Zombie | 4 | 95 | 15.4% |
+| Frostbite | 4 | 50 | 8.1% |
+| [Harpy](Harpy) | 1 | 50 | 8.1% |
+| Enderman | 1–4 | 10 | 1.6% |
+| Witch | 1 | 5 | 0.8% |
+| Zombie Villager | 1 | 5 | 0.8% |
 
 ### Underground water creature
 
@@ -78,15 +79,23 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 - [Glacier ponds and pools](Water-and-Lava#glacier-ponds-and-pools)
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 - [Ice-encased chests](Ice-and-Snow#ice-encased-chests)
+- [Icicles and ice crystals](Ice-and-Snow#icicles-and-ice-crystals)
 - [Meltwater streams](Water-and-Lava#meltwater-streams)
 - [Moraines](Rocks-and-Pillars#moraines)
 - [Snow drifts](Ice-and-Snow#snow-drifts)
 
 ## Biome tags
 
+- `#c:is_cold/overworld`
+- `#c:is_icy`
+- `#c:is_snowy`
+- `#c:is_sparse_vegetation/overworld`
+- `#minecraft:has_structure/igloo`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_cold_variant_frogs`
+- `#minecraft:spawns_cold_variants_underground`
 - `#minecraft:spawns_snow_foxes`
 - `#minecraft:spawns_white_rabbits`
 

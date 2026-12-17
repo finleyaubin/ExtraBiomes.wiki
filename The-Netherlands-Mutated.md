@@ -71,7 +71,14 @@ See [Windmill](Windmill).
 
 ## Biome tags
 
+- `#c:is_floral`
+- `#c:is_plains`
+- `#c:is_rare`
+- `#c:is_sparse_vegetation/overworld`
+- `#c:is_temperate/overworld`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
+- `#minecraft:has_structure/village_plains`
 - `#minecraft:is_overworld`
 
 ---

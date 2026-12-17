@@ -75,11 +75,15 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 ## Biome tags
 
+- `#c:is_aquatic`
+- `#c:is_temperate/overworld`
 - `#extrabiomes:spawns_jellyfish`
 - `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/ocean_ruin_warm`
 - `#minecraft:has_structure/ruined_portal_ocean`
 - `#minecraft:has_structure/shipwreck`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_ocean`
 - `#minecraft:is_overworld`
 - `#minecraft:required_ocean_monument_surrounding`

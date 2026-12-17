@@ -73,11 +73,17 @@ See [Windmill](Windmill).
 
 ## Biome tags
 
+- `#c:is_plains`
+- `#c:is_sparse_vegetation/overworld`
+- `#c:is_temperate/overworld`
+- `#c:is_wet/overworld`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:is_wetland`
 - `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/pillager_outpost`
 - `#minecraft:has_structure/ruined_portal_standard`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:has_structure/village_plains`
 - `#minecraft:is_overworld`
 - `#minecraft:is_river`

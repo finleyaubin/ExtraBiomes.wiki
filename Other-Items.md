@@ -27,7 +27,7 @@ Everything else.
 - Right-click a block to place the worm back into the world, or the top of a composter to put it inside.
 - Two worms inside a composter that has compost in it will breed, using one level of compost per new worm.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"> Bait
 
@@ -72,7 +72,7 @@ Crafting or cooking:
 
 - Hold right-click and release to throw it. Sneak and right-click a block to place it on the ground.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/minecraft-cobblestone.png" width="48" alt="Cobblestone" title="Cobblestone"> Cobblestone
 
@@ -101,6 +101,6 @@ Crafting or cooking:
 
 - Hold right-click and release to throw it. Sneak and right-click a block to place it on the ground.
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/minecraft-mossy_cobblestone.png" width="48" alt="Mossy Cobblestone" title="Mossy Cobblestone"> Mossy Cobblestone

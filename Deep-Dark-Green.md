@@ -56,9 +56,15 @@ This is a sub-biome to the deep dark, where the deep dark is competing with the 
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_lush`
+- `#c:is_spooky`
+- `#c:is_temperate/overworld`
+- `#c:is_tree/jungle`
 - `#extrabiomes:deep_dark`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_stick_piles`
+- `#minecraft:has_structure/ancient_city`
 - `#minecraft:has_structure/mineshaft`
 - `#minecraft:has_structure/ruined_portal_jungle`
 - `#minecraft:has_structure/stronghold`

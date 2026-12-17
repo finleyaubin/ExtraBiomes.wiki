@@ -78,12 +78,20 @@ the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of
 
 ## Biome tags
 
+- `#c:is_dense_vegetation/overworld`
+- `#c:is_hot/overworld`
+- `#c:is_magical`
+- `#c:is_rare`
+- `#c:is_tree/jungle`
+- `#c:is_wet/overworld`
 - `#extrabiomes:gets_boulders`
 - `#extrabiomes:gets_mushroom_island_features`
 - `#extrabiomes:gets_stick_piles`
+- `#minecraft:has_structure/jungle_temple`
 - `#minecraft:has_structure/mineshaft`
 - `#minecraft:has_structure/ruined_portal_jungle`
 - `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/trial_chambers`
 - `#minecraft:is_jungle`
 - `#minecraft:is_overworld`
 - `#minecraft:spawns_warm_variant_farm_animals`

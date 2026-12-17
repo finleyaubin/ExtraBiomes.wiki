@@ -37,7 +37,7 @@ A boat and a chest boat for each of the mod's boat-capable wood types. They don'
 
 ### Used for
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-mystic_chest_boat.png" width="48" alt="Mystic Chest Boat" title="Mystic Chest Boat"> Mystic Chest Boat
 
@@ -78,7 +78,7 @@ Crafting or cooking:
 
 ### Used for
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-palm_chest_boat.png" width="48" alt="Palm Chest Boat" title="Palm Chest Boat"> Palm Chest Boat
 
@@ -119,7 +119,7 @@ Crafting or cooking:
 
 ### Used for
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-sky_chest_boat.png" width="48" alt="Sky Chest Boat" title="Sky Chest Boat"> Sky Chest Boat
 
@@ -160,7 +160,7 @@ Crafting or cooking:
 
 ### Used for
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-gilded_sky_chest_boat.png" width="48" alt="Gilded Sky Chest Boat" title="Gilded Sky Chest Boat"> Gilded Sky Chest Boat
 
@@ -203,7 +203,7 @@ Crafting or cooking:
 
 ### Used for
 
-Crafting or cooking:
+Crafting or smelting:
 
 - <img src="images/icons/extrabiomes-larch_chest_boat.png" width="48" alt="Larch Chest Boat" title="Larch Chest Boat"> Larch Chest Boat
 
