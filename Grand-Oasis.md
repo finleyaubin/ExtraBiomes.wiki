@@ -1,0 +1,92 @@
+![Grand Oasis](https://github.com/user-attachments/assets/bc939897-99bf-45ba-a4a5-6fca7aeca888)
+
+The Grand Oasis is a desert variant, with streaks of red sand running through, lots of palm trees, hidden treasure, and the bones of giants.
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:grand_oasis` |
+| Temperature | 2 |
+| Downfall | 0 |
+| Precipitation | No |
+| Fog colour | `#c0d8ff` |
+| Foliage colour | `#58b028` |
+| Grass colour | `#80c040` |
+| Sky colour | `#6eb1ff` |
+| Water colour | `#20c8a0` |
+
+## Mob spawns
+
+### Ambient
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Bat | 8 | 10 | 100.0% |
+
+### Creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Worm | 1–3 | 25 | 28.4% |
+| Puckoo | 2–4 | 20 | 22.7% |
+| Sheep | 4 | 12 | 13.6% |
+| Chicken | 4 | 10 | 11.4% |
+| Pig | 4 | 10 | 11.4% |
+| Cow | 4 | 8 | 9.1% |
+| Camel | 1–2 | 3 | 3.4% |
+
+### Monster
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Creeper | 4 | 100 | 17.7% |
+| Skeleton | 4 | 100 | 17.7% |
+| Slime | 4 | 100 | 17.7% |
+| Spider | 4 | 100 | 17.7% |
+| Zombie | 4 | 95 | 16.8% |
+| Harpy | 1 | 50 | 8.8% |
+| Enderman | 1–4 | 10 | 1.8% |
+| Witch | 1 | 5 | 0.9% |
+| Zombie Villager | 1 | 5 | 0.9% |
+
+### Underground water creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Glow Squid | 4–6 | 10 | 100.0% |
+
+### Water ambient
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Jellyfish | 1 | 5 | 100.0% |
+
+## ExtraBiomes features
+
+- Grand oasis dead bush placed
+- Grand oasis palm placed
+- Huge glow mushroom underground
+- Oasis: select fossil
+- Oasis puddle scatter
+- Select mushroom underground
+
+## Biome tags
+
+- `#extrabiomes:has_structure/sky_city`
+- `#minecraft:has_structure/buried_treasure`
+- `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/pillager_outpost`
+- `#minecraft:has_structure/ruined_portal_mountain`
+- `#minecraft:has_structure/ruined_portal_standard`
+- `#minecraft:has_structure/shipwreck_beached`
+- `#minecraft:has_structure/stronghold`
+- `#minecraft:has_structure/village_savanna`
+- `#minecraft:is_beach`
+- `#minecraft:is_hill`
+- `#minecraft:is_mountain`
+- `#minecraft:is_overworld`
+- `#minecraft:spawns_warm_variant_frogs`
+
+---
+_Java Edition. Everything below the description is generated from the mod's files._

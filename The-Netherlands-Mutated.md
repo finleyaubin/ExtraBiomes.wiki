@@ -1,0 +1,82 @@
+![The Netherlands Mutated](https://github.com/user-attachments/assets/a2460a47-17e6-4c56-ad25-89808be76d00)
+
+Like the Netherlands but with wheat fields instead of tulips.
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:the_netherlands_mutated` |
+| Temperature | 0.5 |
+| Downfall | 0.5 |
+| Precipitation | Yes |
+| Fog colour | `#c0d8ff` |
+| Foliage colour | `#e3b56d` |
+| Grass colour | `#51ad07` |
+| Sky colour | `#78a7ff` |
+| Water colour | `#9eb0b0` |
+
+## Mob spawns
+
+### Ambient
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Bat | 8 | 10 | 100.0% |
+
+### Creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Worm | 1–3 | 25 | 36.2% |
+| Sheep | 4 | 12 | 17.4% |
+| Chicken | 4 | 10 | 14.5% |
+| Pig | 4 | 10 | 14.5% |
+| Cow | 4 | 8 | 11.6% |
+| Bee | 2–3 | 4 | 5.8% |
+
+### Monster
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Creeper | 4 | 100 | 17.7% |
+| Skeleton | 4 | 100 | 17.7% |
+| Slime | 4 | 100 | 17.7% |
+| Spider | 4 | 100 | 17.7% |
+| Zombie | 4 | 95 | 16.8% |
+| Harpy | 1 | 50 | 8.8% |
+| Enderman | 1–4 | 10 | 1.8% |
+| Witch | 1 | 5 | 0.9% |
+| Zombie Villager | 1 | 5 | 0.9% |
+
+### Underground water creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Glow Squid | 4–6 | 10 | 100.0% |
+
+## ExtraBiomes features
+
+- Huge glow mushroom underground
+- Netherlands basalt blobs
+- Netherlands basalt pillar
+- Netherlands blackstone blobs
+- Netherlands coal ore
+- Netherlands copper ore
+- Netherlands diamond ore
+- Netherlands emerald ore
+- Netherlands gold ore
+- Netherlands iron ore
+- Netherlands lapis ore
+- Netherlands quartz ore
+- Netherlands redstone ore
+- Netherlands wheat floor
+- Select mushroom underground
+
+## Biome tags
+
+- `#minecraft:has_structure/stronghold`
+- `#minecraft:is_overworld`
+
+---
+_Java Edition. Everything below the description is generated from the mod's files._

@@ -1,0 +1,82 @@
+![Jellyfish Fields](https://github.com/user-attachments/assets/24e1ca1e-77e0-4456-818b-085445e2c0a8)
+
+The Jellyfish Fields is a reference to the jellyfish fields in the cartoon SpongeBob. The jellyfish mob spawns here, the floor is covered with moss and there are custom corral structures and sea pickles covering the floor.
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:jellyfish_fields` |
+| Temperature | 0.5 |
+| Downfall | 0.5 |
+| Precipitation | Yes |
+| Fog colour | `#8fe0e8` |
+| Foliage colour | `#38b078` |
+| Grass colour | `#58c898` |
+| Sky colour | `#7ba4ff` |
+| Water colour | `#02b0e5` |
+
+## Mob spawns
+
+### Ambient
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Bat | 8 | 10 | 100.0% |
+
+### Creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Worm | 1–3 | 25 | 100.0% |
+
+### Monster
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Creeper | 4 | 100 | 17.7% |
+| Skeleton | 4 | 100 | 17.7% |
+| Slime | 4 | 100 | 17.7% |
+| Spider | 4 | 100 | 17.7% |
+| Zombie | 4 | 95 | 16.8% |
+| Harpy | 1 | 50 | 8.8% |
+| Enderman | 1–4 | 10 | 1.8% |
+| Witch | 1 | 5 | 0.9% |
+| Zombie Villager | 1 | 5 | 0.9% |
+
+### Underground water creature
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Glow Squid | 4–6 | 10 | 100.0% |
+
+### Water ambient
+
+| Mob | Group size | Weight | Share |
+|---|---:|---:|---:|
+| Jellyfish | 3–8 | 25 | 100.0% |
+
+## ExtraBiomes features
+
+- Huge glow mushroom underground
+- Jellycoral 1
+- Jellycoral 2
+- Jellycoral 3
+- Jellycoral 4
+- Select mushroom underground
+
+## Biome tags
+
+- `#extrabiomes:spawns_jellyfish`
+- `#minecraft:has_structure/mineshaft`
+- `#minecraft:has_structure/ruined_portal_ocean`
+- `#minecraft:has_structure/shipwreck`
+- `#minecraft:has_structure/stronghold`
+- `#minecraft:is_ocean`
+- `#minecraft:is_overworld`
+- `#minecraft:required_ocean_monument_surrounding`
+- `#minecraft:spawns_warm_variant_frogs`
+- `#minecraft:water_on_map_outlines`
+
+---
+_Java Edition. Everything below the description is generated from the mod's files._
