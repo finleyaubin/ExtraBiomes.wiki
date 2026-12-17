@@ -42,7 +42,7 @@ Crafting or smelting:
 | 03/11/2022 | Bedrock | Added: Frog's Legs were added to the Bedrock version as a raw food. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
 | 20/09/2023 | Java | Ported: Frog's Legs were added to the Java version. | [`f5c2a6ef6`](https://github.com/finleyaubin/ExtraBiomes/commit/f5c2a6ef6) |
 | 26/10/2026 | Java | Changed: Frog's Legs now give a little more saturation, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
-| 12/12/2026 | Java | Changed: Frog's Legs now count as food for wolves and as animal food, and are tagged as raw meat so cooking and food mods treat them as meat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`9c8b686e6`](https://github.com/finleyaubin/ExtraBiomes/commit/9c8b686e6) |
+| 12/12/2026 | Java | Changed: Frog's Legs now count as food for wolves and as animal food, and are tagged as raw meat so cooking and food mods treat them as meat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 
 ## Cooked Frogs Legs

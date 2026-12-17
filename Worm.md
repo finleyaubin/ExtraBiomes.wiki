@@ -91,7 +91,7 @@ See [Recipes](Recipes) for how to make them.
 | 01/10/2026 | Bedrock | Changed: The worm spawn egg got its own custom picture, matching the Java version. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
 | 03/10/2026 | Java | Added: Two worms placed in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
 | 10/10/2026 | Bedrock | Added: Two worms in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
-| 25/10/2026 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`4215c84bb`](https://github.com/finleyaubin/ExtraBiomes/commit/4215c84bb) |
+| 25/10/2026 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

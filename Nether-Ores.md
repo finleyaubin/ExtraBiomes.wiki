@@ -174,4 +174,4 @@ A dash under *Found in* means the block doesn't generate naturally.
 | 05/10/2026 | Java | Changed: <a href="Nether-Ores#ores">Nether Copper Ore</a>: Added to the common ore tags so recipes and other mods that ask for nether ores accept it. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
 | 05/10/2026 | Java | Changed: <a href="Nether-Ores#ores">Nether Emerald Ore</a>: Added to the common ore tags so recipes and other mods that ask for nether ores accept it. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
 | 05/10/2026 | Java | Changed: <a href="Nether-Ores#ores">Nether Redstone Ore</a>: Added to the common ore tags so recipes and other mods that ask for nether ores accept it. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 12/12/2026 | Java | Changed: Other mods' machines and recipes now accept these as the matching ore, such as coal or iron. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`f0fc534dd`](https://github.com/finleyaubin/ExtraBiomes/commit/f0fc534dd) |
+| 12/12/2026 | Java | Changed: Other mods' machines and recipes now accept these as the matching ore, such as coal or iron. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |

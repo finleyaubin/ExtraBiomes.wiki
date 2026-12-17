@@ -149,7 +149,7 @@ This biomes is the <a href="https://minecraft.wiki/w/Ice_Spikes">Ice Spikes</a> 
 | 08/09/2026 | Java | Added: Villages can now generate in Shattered Taiga Spikes (Java 3.10.0 beta 7). | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
 | 11/09/2026 | Bedrock | Added: Villages can now generate in Shattered Taiga Spikes (Bedrock 3.1.0 beta 3). | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 | 28/11/2026 | Java | Added: Igloos can now generate in Shattered Taiga Spikes (Java 3.20.0 beta 2). | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
-| 12/12/2026 | Java | Changed: Wolves in Shattered Taiga Spikes now have their own ashen coat instead of the plain default wolf (Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`c9017fbb4`](https://github.com/finleyaubin/ExtraBiomes/commit/c9017fbb4) |
+| 12/12/2026 | Java | Changed: Wolves in Shattered Taiga Spikes now have their own ashen coat instead of the plain default wolf (Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 | 13/12/2026 | Java | Added: Icicles and ice crystals now appear on the ground and hanging from overhangs in Shattered Taiga Spikes (Minecraft 26.4 only, Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`052ea07a5`](https://github.com/finleyaubin/ExtraBiomes/commit/052ea07a5) |
 
 ---

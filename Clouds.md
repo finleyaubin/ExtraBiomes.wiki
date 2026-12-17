@@ -43,7 +43,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 | 01/10/2026 | Java | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> slabs and stairs are added to Java, used to round off the Sky City clouds. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`15726fef5`](https://github.com/finleyaubin/ExtraBiomes/commit/15726fef5) |
 | 05/10/2026 | Java | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> can be grown in Java with a magma, water and blue ice farm that buds new cloud outward. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`50f7e7db4`](https://github.com/finleyaubin/ExtraBiomes/commit/50f7e7db4) |
 | 10/10/2026 | Bedrock | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> can be grown in Bedrock with a magma, water and blue ice farm that buds new cloud outward. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
-| 13/12/2026 | Java | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> now floats in Create Aeronautics, at half the strength of levitite. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`ce65e7964`](https://github.com/finleyaubin/ExtraBiomes/commit/ce65e7964) |
+| 13/12/2026 | Java | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> now floats in Create Aeronautics, at half the strength of levitite. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 
 ## Dense Cloud Bricks

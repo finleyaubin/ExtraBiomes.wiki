@@ -128,7 +128,7 @@ See [Desert Temples](Desert-Temples).
 | 20/10/2026 | Java | Ported: The Volcanic Moss Tundra arrived in Java Edition with the first full Java release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
 | 23/11/2026 | Java | Added: A desert temple made of black sandstone and moss was added to the biome, with its own extra chest loot. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
 | 28/11/2026 | Java | Added: Strongholds now generate in the biome. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
-| 12/12/2026 | Java | Changed: Cows, pigs and chickens now spawn in their cold coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`6b2dd4ead`](https://github.com/finleyaubin/ExtraBiomes/commit/6b2dd4ead) |
+| 12/12/2026 | Java | Changed: Cows, pigs and chickens now spawn in their cold coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

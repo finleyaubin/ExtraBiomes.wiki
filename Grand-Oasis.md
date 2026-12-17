@@ -197,7 +197,7 @@ See [Desert Temples](Desert-Temples).
 | 23/11/2026 | Java | Added: In Java 3.20.0 beta 2, a desert temple made of red sandstone, with a water pool inside, was added to the Grand Oasis. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
 | 28/11/2026 | Java | Fixed: In Java 3.20.0 beta 2, the giants' bones in the Grand Oasis generate again. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`5cd6ec843`](https://github.com/finleyaubin/ExtraBiomes/commit/5cd6ec843) |
 | 29/11/2026 | Java | Changed: In Java 3.20.0 beta 2, the Grand Oasis became slightly smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 12/12/2026 | Java | Changed: In Java 3.20.0 beta 3, cows, pigs and chickens in the Grand Oasis spawn with warm coats, and mod mobs such as the road runner from Alex's Mobs can spawn naturally there. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`f0fc534dd`](https://github.com/finleyaubin/ExtraBiomes/commit/f0fc534dd) |
+| 12/12/2026 | Java | Changed: In Java 3.20.0 beta 3, cows, pigs and chickens in the Grand Oasis spawn with warm coats, and mod mobs such as the road runner from Alex's Mobs can spawn naturally there. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._
