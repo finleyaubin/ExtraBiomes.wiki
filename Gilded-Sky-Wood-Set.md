@@ -1,5 +1,9 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › Gilded Sky Wood Set
 
+> **Java only:** Gilded Sky Button, Gilded Sky Hanging Sign, Gilded Sky Pressure Plate, Gilded Sky Shelf, Gilded Sky Sign.
+
+> **Not on Minecraft 1.21.8 or older:** Gilded Sky Shelf.
+
 A golden variant of sky wood, found in the Sky City. It has no sapling or leaves of its own. Logs and wood can be stripped with an axe.
 
 <img src="https://github.com/user-attachments/assets/91c04221-474a-4d05-bc35-f6a9d3931116" width="100%" alt="Sky and Gilded Sky wood textures">

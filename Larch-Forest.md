@@ -1,5 +1,7 @@
 [Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Larch Forest
 
+> **Java only.** This biome isn't in the Bedrock add-on.
+
 > **Beta.** This biome isn't in a full release yet (the latest is 3.10.0) and may change.
 
 <img width="100%" alt="Larch Forest" src="https://github.com/user-attachments/assets/4f81362d-56f7-42a0-a5ca-6d918fa20420">

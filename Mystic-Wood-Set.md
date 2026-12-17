@@ -1,5 +1,9 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › Mystic Wood Set
 
+> **Java only:** Mystic Button, Mystic Hanging Sign, Mystic Pressure Plate, Mystic Shelf, Mystic Sign.
+
+> **Not on Minecraft 1.21.8 or older:** Mystic Shelf.
+
 Wood from mystic trees. Mystic Saplings drop from Mystic Leaves and grow new trees. Logs and wood can be stripped with an axe.
 
 **Contents:** [Tree, logs and wood](#tree,-logs-and-wood) · [Building blocks](#building-blocks) · [Doors and redstone](#doors-and-redstone) · [Signs and shelves](#signs-and-shelves) · [Crafting](#crafting) · [Other recipes using these blocks](#other-recipes-using-these-blocks)

@@ -1,5 +1,9 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › Sky Wood Set
 
+> **Java only:** Sky Button, Sky Hanging Sign, Sky Pressure Plate, Sky Shelf, Sky Sign.
+
+> **Not on Minecraft 1.21.8 or older:** Sky Shelf.
+
 Wood from the sky trees that grow around the Sky City. Sky Saplings drop from Sky Leaves and grow new trees. Logs and wood can be stripped with an axe.
 
 <img src="https://github.com/user-attachments/assets/91c04221-474a-4d05-bc35-f6a9d3931116" width="100%" alt="Sky and Gilded Sky wood textures">

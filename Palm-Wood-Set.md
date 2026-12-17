@@ -1,5 +1,9 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › Palm Wood Set
 
+> **Java only:** Palm Button, Palm Hanging Sign, Palm Pressure Plate, Palm Shelf, Palm Sign.
+
+> **Not on Minecraft 1.21.8 or older:** Palm Shelf.
+
 Wood from palm trees. A Palm Sapling can be planted on sand and red sand as well as the usual soil. Logs and wood can be stripped with an axe.
 
 **Contents:** [Tree, logs and wood](#tree,-logs-and-wood) · [Building blocks](#building-blocks) · [Doors and redstone](#doors-and-redstone) · [Signs and shelves](#signs-and-shelves) · [Crafting](#crafting) · [Other recipes using these blocks](#other-recipes-using-these-blocks)

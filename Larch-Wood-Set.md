@@ -1,5 +1,9 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › Larch Wood Set
 
+> **Java only.** None of these are in the Bedrock add-on.
+
+> **Not on Minecraft 1.21.8 or older:** Larch Shelf.
+
 Wood from larch trees. Larch Saplings drop from Larch Leaves and grow new trees. Larch leaves change colour, from gold to green, depending on where they are in the world. Logs and wood can be stripped with an axe.
 
 <img src="https://github.com/user-attachments/assets/81343f3b-f3a7-4434-83ef-a3242b644f40" width="100%" alt="The full Larch wood set">

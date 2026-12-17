@@ -107,6 +107,15 @@
 </details>
 
 <details>
+<summary><b>Versions</b></summary>
+
+- [Overview](Versions)
+- [Java vs Bedrock](Java-vs-Bedrock)
+- [Minecraft Versions](Minecraft-Versions)
+
+</details>
+
+<details>
 <summary><b>Changelog</b></summary>
 
 - [Overview](Changelog)
