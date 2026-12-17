@@ -51,9 +51,9 @@ an example is this road runner from alex's mobs spawning natually in the grand o
 ##### Mob variants
 <img width="100%" alt="cold mobs spawned in a larch forest" src="https://github.com/user-attachments/assets/a68cf957-9931-4ff9-a4b3-06b951afba50" />
 
-- Cows, pigs and chickens can now spawn with their cold coat in the cold ExtraBiomes biomes (Glacier, the Taiga Spikes, Larch Forest and Volcanic Moss Tundra) and with their warm coat in the hot ones (the deserts, Grand Oasis, Charred Forest and the ocean and island biomes). The jungle and mesa biomes already got warm coats, so the Cold Mesas and Deep Dark Green have a mix of cold and warm.
-- rabbits now spawn in Desert Bryce, and the zombie nautilus gets its coral look in the warm ocean biomes.
-- Wolves in the ExtraBiomes taiga biomes now get their own coats instead of all being the default pale wolf: chestnut wolves in the Taiga Spikes, ashen wolves in the Shattered Taiga Spikes and snowy wolves in the Larch Forest.
+- Cows, pigs and chickens can now spawn with their cold coat in the cold ExtraBiomes biomes (Glacier, the <a href="Taiga-Spikes">Taiga Spikes</a>, <a href="Larch-Forest">Larch Forest</a> and <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>) and with their warm coat in the hot ones (the deserts, <a href="Grand-Oasis">Grand Oasis</a>, <a href="Charred-Forest">Charred Forest</a> and the ocean and island biomes). The jungle and mesa biomes already got warm coats, so the <a href="Cold-Mesa">Cold Mesas</a> and <a href="Deep-Dark-Green">Deep Dark Green</a> have a mix of cold and warm.
+- rabbits now spawn in <a href="Desert-Bryce">Desert Bryce</a>, and the zombie nautilus gets its coral look in the warm ocean biomes.
+- Wolves in the ExtraBiomes taiga biomes now get their own coats instead of all being the default pale wolf: chestnut wolves in the <a href="Taiga-Spikes">Taiga Spikes</a>, ashen wolves in the <a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a> and snowy wolves in the <a href="Larch-Forest">Larch Forest</a>.
 
 #### Fixes
 - ExtraBiomes wooden fences are tagged as wooden fences again, so they connect to vanilla wooden fences.
@@ -79,7 +79,7 @@ Each temple chest has the normal desert pyramid loot, plus 1-3 extra picks from 
 <img width="100%" alt="The Desert Bryce Temple" src="https://github.com/user-attachments/assets/5e96d710-0b3a-4993-b621-9a269adce460" />
 
 
-- The Desert Bryce temple has 4 towers as opposed to vanilla's 2, and is covered in dripstone spikes.
+- The <a href="Desert-Bryce">Desert Bryce</a> temple has 4 towers as opposed to vanilla's 2, and is covered in dripstone spikes.
 - Extra chest loot: pointed dripstone, dripstone blocks, packed mud, mud bricks, clay balls, bricks, raw copper, amethyst shards, and Archer, Miner and Prize pottery sherds.
 
 ##### Grand Oasis temple
@@ -102,32 +102,32 @@ More vanilla structures can now generate in ExtraBiomes biomes:
 <img width="100%" alt="" src="https://github.com/user-attachments/assets/d9c32f29-4e44-4efc-a0ef-60741abb37e6" />
 
 
-- **Trial Chambers:** every ExtraBiomes biome except Deep Dark Forest and Deep Dark Green.
-- **Ancient Cities:** Deep Dark Green (this is a bug fix, but I hadn't caught it as the deep dark green often spawns next to the deep dark so ancient cities can spill into the deep dark green).
-- **Swamp Huts:** Shattered Swamp and Mystic Forest.
-- **Jungle Temples:** Jungle Marsh, Jungle Pillars and Fungle Jungle.
-- **Igloos:** Taiga Spikes, Shattered Taiga Spikes and Glacier.
-- **Warm Ocean Ruins:** Jellyfish Fields and Tropical Island.
-- **Pillager Outposts:** Moorlands and Larch Forest.
-- **Abandoned Camps:** Larch Forest (taiga style) and Shattered Swamp (swamp style).
-- **Trail Ruins:** Larch Forest, as well as Deep Dark Forest which already had them.
-- **Plains Villages:** The Netherlands and The Netherlands Mutated.
-- **Strongholds:** Volcanic Moss Tundra, which was missing them before.
+- **Trial Chambers:** every ExtraBiomes biome except <a href="Deep-Dark-Forest">Deep Dark Forest</a> and <a href="Deep-Dark-Green">Deep Dark Green</a>.
+- **Ancient Cities:** <a href="Deep-Dark-Green">Deep Dark Green</a> (this is a bug fix, but I hadn't caught it as the deep dark green often spawns next to the deep dark so ancient cities can spill into the deep dark green).
+- **Swamp Huts:** <a href="Shattered-Swamp">Shattered Swamp</a> and <a href="Mystic-Forest">Mystic Forest</a>.
+- **Jungle Temples:** <a href="Jungle-Marsh">Jungle Marsh</a>, <a href="Jungle-Pillars">Jungle Pillars</a> and <a href="Fungle-Jungle">Fungle Jungle</a>.
+- **Igloos:** <a href="Taiga-Spikes">Taiga Spikes</a>, <a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a> and Glacier.
+- **<a href="https://minecraft.wiki/w/Warm_Ocean">Warm Ocean</a> Ruins:** <a href="Jellyfish-Fields">Jellyfish Fields</a> and <a href="Tropical-Island">Tropical Island</a>.
+- **Pillager Outposts:** Moorlands and <a href="Larch-Forest">Larch Forest</a>.
+- **Abandoned Camps:** <a href="Larch-Forest">Larch Forest</a> (taiga style) and <a href="Shattered-Swamp">Shattered Swamp</a> (swamp style).
+- **Trail Ruins:** <a href="Larch-Forest">Larch Forest</a>, as well as <a href="Deep-Dark-Forest">Deep Dark Forest</a> which already had them.
+- **Plains Villages:** <a href="The-Netherlands">The Netherlands</a> and <a href="The-Netherlands-Mutated">The Netherlands Mutated</a>.
+- **Strongholds:** <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>, which was missing them before.
 
 #### Biomes
 ##### Biome Placement
 Biome sizes and placement have been rebalanced. These changes only show up in newly generated chunks.
 
 - Rivers now flow through ExtraBiomes biomes instead of being painted over. Moorlands is the exception, so it stays vast.
-- Fixed some biomes generating as blocky, chunk shaped patches when contested with some vanilla biomes, most noticeably this occurred in Jellyfish Fields and Moorlands, before shown here:
+- Fixed some biomes generating as blocky, chunk shaped patches when contested with some vanilla biomes, most noticeably this occurred in <a href="Jellyfish-Fields">Jellyfish Fields</a> and Moorlands, before shown here:
 <img width="100%" alt="patchy-jellyfish-fields" src="https://github.com/user-attachments/assets/f8968977-e59f-470f-b6d0-25c23c433ec6" />
-- Fixed Lush Mesa and Mystic Forest barely generating, both are now much more common.
-- Glacier, The Netherlands, Tropical Island and Deep Dark Forest are about a quarter smaller.
-- Several biomes are bigger or easier to find, including Desert Bryce, Cold Mesa Bryce, Lush Mesa Bryce, Jungle Pillars, Shattered Swamp, Taiga Spikes, Fungle Jungle, Charred Forest, the Future Desert, Moorlands and Jellyfish Fields.
-- Grand Oasis, The Netherlands Mutated and Jungle Marsh are slightly smaller.
+- Fixed <a href="Lush-Mesa">Lush Mesa</a> and <a href="Mystic-Forest">Mystic Forest</a> barely generating, both are now much more common.
+- Glacier, <a href="The-Netherlands">The Netherlands</a>, <a href="Tropical-Island">Tropical Island</a> and <a href="Deep-Dark-Forest">Deep Dark Forest</a> are about a quarter smaller.
+- Several biomes are bigger or easier to find, including <a href="Desert-Bryce">Desert Bryce</a>, <a href="Cold-Mesa-Bryce">Cold Mesa Bryce</a>, <a href="Lush-Mesa-Bryce">Lush Mesa Bryce</a>, <a href="Jungle-Pillars">Jungle Pillars</a>, <a href="Shattered-Swamp">Shattered Swamp</a>, <a href="Taiga-Spikes">Taiga Spikes</a>, <a href="Fungle-Jungle">Fungle Jungle</a>, <a href="Charred-Forest">Charred Forest</a>, the <a href="Future-Desert">Future Desert</a>, Moorlands and <a href="Jellyfish-Fields">Jellyfish Fields</a>.
+- <a href="Grand-Oasis">Grand Oasis</a>, <a href="The-Netherlands-Mutated">The Netherlands Mutated</a> and <a href="Jungle-Marsh">Jungle Marsh</a> are slightly smaller.
 
 ##### The Future Desert
-The Future Desert has had some improvements to try make it more interesting.
+The <a href="Future-Desert">Future Desert</a> has had some improvements to try make it more interesting.
 <img width="100%" alt="The Circuit board design projected onto the floor of the future desert" src="https://github.com/user-attachments/assets/11223dd3-8997-4a0b-8913-a66fb9fa315e" />
 
 
@@ -159,22 +159,22 @@ The Future Desert has had some improvements to try make it more interesting.
 #### Fixes
 - Reduced the sky saplings growth check area as it was way too large and made it hard to farm.
 - Fixed leaves not being quicker to break with a hoe on 1.21.4 and older.
-- Grand Oasis bones generate again.
+- <a href="Grand-Oasis">Grand Oasis</a> bones generate again.
 - Fixed stone pillars, Bryce pillars and underground jungle grass reaching too far during world generation, which logged errors.
-- Fixed grass generating underwater at the edges of Lush Mesas, the floor there is now gravel.
-- Fixed podzol, mud, coarse dirt and mycelium patches generating underwater in Moorlands, Larch Forest and Fungle Jungle.
+- Fixed grass generating underwater at the edges of <a href="Lush-Mesa">Lush Mesas</a>, the floor there is now gravel.
+- Fixed podzol, mud, coarse dirt and mycelium patches generating underwater in Moorlands, <a href="Larch-Forest">Larch Forest</a> and <a href="Fungle-Jungle">Fungle Jungle</a>.
 
 ## 3.20.0-beta-1
 
 ### ExtraBiomes for Java Edition v3.20.0 Beta 1
-The first beta of the next big update! This one brings a brand new Larch Forest biome with its own wood set, shelves for all of extrabiome's wood types, a reworked Desert Bryce, Welsh translations 🏴󠁧󠁢󠁷󠁬󠁳󠁿, and some mob animation fixes to get closer to the Bedrock version :)
+The first beta of the next big update! This one brings a brand new <a href="Larch-Forest">Larch Forest</a> biome with its own wood set, shelves for all of extrabiome's wood types, a reworked <a href="Desert-Bryce">Desert Bryce</a>, Welsh translations 🏴󠁧󠁢󠁷󠁬󠁳󠁿, and some mob animation fixes to get closer to the Bedrock version :)
 ### Changes
 
 #### World Generation
 ##### Larch Forest
 <img width="100%" alt="Larch Forest" src="https://github.com/user-attachments/assets/4f81362d-56f7-42a0-a5ca-6d918fa20420" />
 
-- New biome: the **Larch Forest**. It generates in the frozen TerraBlender region, on the same cold climate as vanilla Groves, but without being frozen.
+- New biome: the **<a href="Larch-Forest">Larch Forest</a>**. It generates in the frozen TerraBlender region, on the same cold climate as vanilla Groves, but without being frozen.
 - Larch trees have their own custom shape: a pointed spire on top, branches that widen as you go down, and drooping tips. There are tall and young variants too.
 - Larch leaves change colour depending on where they are. The biome's temperature decides whether they're gold or green, and their position in the world picks the exact shade, so a forest blends from one colour into the other.
 - The forest mixes larches with spruce and pine, opens up into meadow clearings, and is scattered with young conifers, dry grass, mossy rocks, snow patches and patches of podzol and coarse dirt.
@@ -183,7 +183,7 @@ The first beta of the next big update! This one brings a brand new Larch Forest 
 ##### Desert Bryce
 <img width="100%" alt="Desert Bryce" src="https://github.com/user-attachments/assets/6e75e1ad-5828-4bab-a946-150c39155acd" />
 
-- Desert Bryce has been reworked. The pillars are now smooth sandstone with occasional bands of sandstone, dripstone and white terracotta, a sand cap on top, and they're taller.
+- <a href="Desert-Bryce">Desert Bryce</a> has been reworked. The pillars are now smooth sandstone with occasional bands of sandstone, dripstone and white terracotta, a sand cap on top, and they're taller.
 - The biome now has the vanilla desert mobs, desert music and a dusty fog.
 - The ground has patches of packed mud and exposed sandstone, and pointed dripstone spikes grow out of the packed mud.
 
@@ -239,4 +239,4 @@ The first beta of the next big update! This one brings a brand new Larch Forest 
 
 #### Regression Tests
 - The treefrog swim gametest now checks that the frog paddles to the bank without leaping off the water.
-- Fixed the glacier gametest so it still finds the glacier now that Larch Forests can push it onto a mountaintop.
+- Fixed the glacier gametest so it still finds the glacier now that <a href="Larch-Forest">Larch Forests</a> can push it onto a mountaintop.

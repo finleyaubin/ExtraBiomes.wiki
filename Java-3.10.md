@@ -12,7 +12,7 @@ this changelog is a brief overview of the whole java mod :)
 - Minecraft 1.20.1, 1.20.2, 1.20.4, 1.20.6, 1.21.1, 1.21.3, 1.21.4, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2 or 26.3.
 - Fabric (every version), NeoForge (1.20.2 and up) or Forge (1.20.1 and 1.20.2).
 - Required mods: [TerraBlender](https://modrinth.com/mod/terrablender), [Architectury API](https://modrinth.com/mod/architectury-api) and [GeckoLib](https://modrinth.com/mod/geckolib), plus [Fabric API](https://modrinth.com/mod/fabric-api) on Fabric.
-- Optional: [Create](https://modrinth.com/mod/create), which gives The Netherlands' windmill moving parts.
+- Optional: [Create](https://modrinth.com/mod/create), which gives <a href="The-Netherlands">The Netherlands</a>' windmill moving parts.
 
 #### Biomes
 26 new overworld biomes.
@@ -20,45 +20,45 @@ this changelog is a brief overview of the whole java mod :)
 ##### Highlights
 <img width="100%" alt="Floating Jungle" src="https://github.com/user-attachments/assets/f7444b19-aa3d-4de9-b55b-48d787fe475e" />
 
-- **Floating Jungle:** a jungle on the world's tallest peaks, with sky islands hanging 28 to 60 blocks above them. Islands have vines, roots and waterfalls trailing from their undersides, and some are joined by giant log canopy bridges. The rarest archipelago has an overgrown ruin around a chest of loot, and one rare island carries a vanilla jungle temple. Colossal jungle trees, 100 to 130 blocks tall, rise from the peaks.
+- **<a href="Floating-Jungle">Floating Jungle</a>:** a jungle on the world's tallest peaks, with sky islands hanging 28 to 60 blocks above them. Islands have vines, roots and waterfalls trailing from their undersides, and some are joined by giant log canopy bridges. The rarest archipelago has an overgrown ruin around a chest of loot, and one rare island carries a vanilla jungle temple. Colossal jungle trees, 100 to 130 blocks tall, rise from the peaks.
 - **Glacier:** an enormous block of ice stretching down to bedrock.
   - Underground, the caves are geothermal. They have basalt-lined lava pools, lavafalls, glowing magma veins, deep blue ice, snow and basalt pillars, meltwater pools and frozen lakes. Chests are sealed inside blocks of ice, and snow golems spawn deep down.
   - On the surface there are crevasses with snow bridges, and meltwater streams ending in plunge pools, some with geysers of potent sulfur (26.2 and up). Streams can sink into shafts that bore down through the ice into large chambers. The water is a clear pale blue.
   - It rains instead of snows, so surface water doesn't freeze.
-- **The Netherlands:** tulip fields, wheat fields and windmills on the surface, with a mini Nether underneath. The netherrack runs down to bedrock, with basalt, blackstone and its own nether ores. **The Netherlands Mutated** swaps the tulips for wheat fields.
+- **<a href="The-Netherlands">The Netherlands</a>:** tulip fields, wheat fields and windmills on the surface, with a mini Nether underneath. The netherrack runs down to bedrock, with basalt, blackstone and its own nether ores. **<a href="The-Netherlands-Mutated">The Netherlands Mutated</a>** swaps the tulips for wheat fields.
 - **Sky City (structure):** a floating city above the mountains, see [Structures](#structures).
 
 ##### Surface biomes
 <img width="100%" alt="Jungal Pillars" src="https://github.com/user-attachments/assets/2cc2b2f7-82bb-46de-b193-0e9303086b26" />
-- **Charred Forest** A burnt forest biome with petrified trees, some smoke and fire, plus a thick smokey fog in the air.
-- **Cold Mesa:** a mesa in a cooler climate, with the underground mesa generating beneath it. **Cold Mesa Plateau** is its eroded mountain form, and **Cold Mesa Bryce** adds Bryce pillars.
-- **Deep Dark Forest:** a forest corrupted by sculk.
-- **Desert Bryce:** a desert with towering Bryce pillars.
-- **Fungle Jungle:** a jungle that has met a mushroom island, with mycelium, new mushrooms and hoppleshrooms.
-- **Future Desert:** a very rare desert of white concrete "sand" and little futuristic trees.
-- **Grand Oasis:** a desert with streaks of red sand, lots of palm trees, hidden treasure and the bones of giants.
-- **Jellyfish Fields:** a mossy sea floor with custom coral structures and sea pickles, home to jellyfish.
-- **Jungle Marsh** A swampy jungle biome.
-- **Jungle Pillars:** a jungle with huge stone pillars covered in vegetation and weathered with moss, vines and varied stone.
-- **Lush Mesa:** a mesa humid enough for jungle to spread over its lower sections. **Lush Mesa Bryce** adds Bryce pillars.
+- **<a href="Charred-Forest">Charred Forest</a>** A burnt forest biome with petrified trees, some smoke and fire, plus a thick smokey fog in the air.
+- **<a href="Cold-Mesa">Cold Mesa</a>:** a mesa in a cooler climate, with the underground mesa generating beneath it. **<a href="Cold-Mesa-Plateau">Cold Mesa Plateau</a>** is its eroded mountain form, and **<a href="Cold-Mesa-Bryce">Cold Mesa Bryce</a>** adds Bryce pillars.
+- **<a href="Deep-Dark-Forest">Deep Dark Forest</a>:** a forest corrupted by sculk.
+- **<a href="Desert-Bryce">Desert Bryce</a>:** a desert with towering Bryce pillars.
+- **<a href="Fungle-Jungle">Fungle Jungle</a>:** a jungle that has met a mushroom island, with mycelium, new mushrooms and hoppleshrooms.
+- **<a href="Future-Desert">Future Desert</a>:** a very rare desert of white concrete "sand" and little futuristic trees.
+- **<a href="Grand-Oasis">Grand Oasis</a>:** a desert with streaks of red sand, lots of palm trees, hidden treasure and the bones of giants.
+- **<a href="Jellyfish-Fields">Jellyfish Fields</a>:** a mossy sea floor with custom coral structures and sea pickles, home to jellyfish.
+- **<a href="Jungle-Marsh">Jungle Marsh</a>** A swampy jungle biome.
+- **<a href="Jungle-Pillars">Jungle Pillars</a>:** a jungle with huge stone pillars covered in vegetation and weathered with moss, vines and varied stone.
+- **<a href="Lush-Mesa">Lush Mesa</a>:** a mesa humid enough for jungle to spread over its lower sections. **<a href="Lush-Mesa-Bryce">Lush Mesa Bryce</a>** adds Bryce pillars.
 - **Moorlands:** hilly lowlands of long grass, mud and podzol dotted with lakes, with plenty of wildlife.
-- **Mystic Forest:** a fantasy swamp with purple-hued mystic trees, glowing leaves, purple fog and glowing goo on the floor.
-- **Shattered Swamp:** a swamp with stone and tuff pillars, moss patches and bamboo.
-- **Taiga Spikes:** ice spikes with everything a snowy taiga has. **Shattered Taiga Spikes** has extreme height differences.
-- **Tropical Island:** sandy islands in warm oceans with palm trees, moss carpets, melons and coral.
-- **Volcanic Moss Tundra:** an Iceland-inspired landscape of black sand, black sandstone and blackstone rocks, with lava rivers between basalt walls and moss that grows thicker with height.
+- **<a href="Mystic-Forest">Mystic Forest</a>:** a fantasy swamp with purple-hued mystic trees, glowing leaves, purple fog and glowing goo on the floor.
+- **<a href="Shattered-Swamp">Shattered Swamp</a>:** a swamp with stone and tuff pillars, moss patches and bamboo.
+- **<a href="Taiga-Spikes">Taiga Spikes</a>:** ice spikes with everything a snowy taiga has. **<a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a>** has extreme height differences.
+- **<a href="Tropical-Island">Tropical Island</a>:** sandy islands in warm oceans with palm trees, moss carpets, melons and coral.
+- **<a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>:** an Iceland-inspired landscape of black sand, black sandstone and blackstone rocks, with lava rivers between basalt walls and moss that grows thicker with height.
 
 ##### Underground
 <img width="100%" alt="Glacial Caves at lava level" src="https://github.com/user-attachments/assets/1db2ae89-0cd4-4393-9578-3dab3a70295e" />
 
 - **Underground glacier** this came before the vanilla ice caves were announced lol, I have since tried to revamp it to add some verity compared too the vanilla ice caves with some new fetures loot and sound effects :).
-- **Deep Dark Green:** the deep dark competing with the underground jungle.
+- **<a href="Deep-Dark-Green">Deep Dark Green</a>:** the deep dark competing with the underground jungle.
 - Underground jungles, underground lush mesa, underground mesa and the fungal and fungle jungle.
 - The overhauled vanilla Mushroom Island, with many new mushroom types.
 
 ##### Biome placement
 - Biomes are placed using TerraBlender. The config has biome weights for the primary, secondary, rare and frozen regions.
-- Villages can generate in Moorlands, Grand Oasis, Deep Dark Forest and the Taiga Spikes biomes.
+- Villages can generate in Moorlands, <a href="Grand-Oasis">Grand Oasis</a>, <a href="Deep-Dark-Forest">Deep Dark Forest</a> and the <a href="Taiga-Spikes">Taiga Spikes</a> biomes.
 
 #### Structures
 ##### Sky City
@@ -73,8 +73,8 @@ this changelog is a brief overview of the whole java mod :)
 ##### Others
 <img width="100%" alt="Snow Drifts and spire" src="https://github.com/user-attachments/assets/2df5ecc2-0ae1-48c7-a9ae-49b9e28d9981" />
 
-- **Windmills** in The Netherlands. They have moving parts when Create is installed.
-- **Snow drifts** in Glacier, Cold Mesa and Taiga Spikes, there are a fair few different variations and rare 40-block and 150-block tall spiral snow and ioce spires. The tallest has a reward chest at its summit.
+- **Windmills** in <a href="The-Netherlands">The Netherlands</a>. They have moving parts when Create is installed.
+- **Snow drifts** in Glacier, <a href="Cold-Mesa">Cold Mesa</a> and <a href="Taiga-Spikes">Taiga Spikes</a>, there are a fair few different variations and rare 40-block and 150-block tall spiral snow and ioce spires. The tallest has a reward chest at its summit.
 - Jellycoral structures, Bryce pillars, boulders, stick piles, huge mushrooms, palm groves and oasis fossils.
 
 #### Mobs
@@ -82,7 +82,7 @@ this changelog is a brief overview of the whole java mod :)
 
 - **Puckoo:** a chicken, koi and duck hybrid that likes eating the moss off pebbles. Tame it with a <a href="Other-Items#mossy-pebble">Mossy Pebble</a> or by riding it. It can be saddled, and spawns on beaches.
 - **Giant Tortoise** Inspired by the giant tortoises from terraria, a hostile mob that drops scutes.
-- **Jellyfish:** found in Jellyfish Fields, and washes up on beaches and milked for jellyfish jam.
+- **Jellyfish:** found in <a href="Jellyfish-Fields">Jellyfish Fields</a>, and washes up on beaches and milked for jellyfish jam.
 - **Piranha:** comes in small, normal and large sizes. they are lured away with bait, they spawn in jungle and swamp water, a single one does little damage, but they can spawn in large groups which is where they get scary and there is a config option to make them less aggressive.
 - **Treefrog** spawns in swamps jungles and drops frogs legs which can bee food or turned into a frog helmet.
 - **Hoppleshroom:** found in mushroom biomes.
@@ -95,7 +95,7 @@ this changelog is a brief overview of the whole java mod :)
 - **Wood sets:** Mystic, Sky, Gilded Sky and Palm, each with a full set of blocks, stripped logs, doors, signs, hanging signs and boats.
 - **<a href="Clouds#dense-cloud">Dense Cloud</a>:** a translucent cloud block with brick, slab and stair variants. It gives a floaty slow fall, and can be farmed (see below).
 - **Nether ores:** coal, copper, emerald, iron, lapis and redstone, found in The underground Netherlands.
-- **<a href="Other-Blocks#grass-stone">Grass Stone</a>:** forms the sea floor of Jellyfish Fields can be crafted with grass and stone.
+- **<a href="Other-Blocks#grass-stone">Grass Stone</a>:** forms the sea floor of <a href="Jellyfish-Fields">Jellyfish Fields</a> can be crafted with grass and stone.
 - **Pebbles and <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>:** hold right-click and release to throw, like a bow, can be placed on the ground with a shift click and then stacked, and also mossy pebbles are used to breed puckoos.
 - <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a>, huge colored mushrooms, Goo, and Bait for luring piranhas.
 - **Gear and food:** <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a> (diamond and netherite) and <a href="Food#cooked-piranha">Cooked Piranha</a>.
@@ -111,14 +111,14 @@ Build a column with magma at the bottom, water on top of it, and a blue ice bloc
 
 #### Recipes and Advancements
 - Recipes for Pebbles, <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a>, <a href="Food#cooked-piranha">Cooked Piranha</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a>, <a href="Other-Blocks#grass-stone">Grass Stone</a>, the <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the <a href="Clouds#dense-cloud">Dense Cloud</a> variants.
-- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, luring a piranha with bait, visiting The Netherlands and mining its diamond ore, and a challenge for visiting every biome the mod adds.
+- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, luring a piranha with bait, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore, and a challenge for visiting every biome the mod adds.
 
 #### Visuals and sound
 - LabPBR normal and specular maps are included for shader packs. Heightmaps and a few blocks still need tweaking.
 - The Glacier has an ambient ice cracking and groaning sound (sources in credits.md).
 
 #### Compatibility
-- **Create:** The Netherlands' windmill generates as a working Create variant.
+- **Create:** <a href="The-Netherlands">The Netherlands</a>' windmill generates as a working Create variant.
 - Tested against a grid of popular worldgen mods, and our features avoid vanilla's shared feature lists so they don't cause feature order cycle crashes. If you do find one, please open a GitHub issue with the mod and versions.
 - Spawns are driven by biome tags, so third-party swamp, mushroom and similar biomes pick up our mobs automatically.
 
@@ -160,12 +160,12 @@ A small beta update this time with a couple of bug fixes :)
 
 - several biomes generate to be closer to the Bedrock version:
   - Moorlands are far more common: they now generate in temperate and dry lowlands from cool to warm climates, and moved to a full-weight region.
-  - The Netherlands is about seven times more common: it and The Netherlands Mutated swapped terrain bands, so the tulip version now takes the larger share.
-  - Jungle Marsh is wider. Fungle Jungle and Taiga Spikes cover more terrain, and Jellyfish Fields now also appear in warm oceans.
-  - Glaciers and Volcanic Moss Tundras are now vast, spread-out biomes: each one is much bigger, but they turn up less often.
-  - Floating Jungle and Charred Forest were almost impossible to find. Both now have much wider ranges.
-  - Mystic Forest is less common, and Deep Dark Green is rarer underground.
-  - The default biome weights are doubled (primary 40, secondary 40, rare 20), so ExtraBiomes biomes cover a larger share of the world. Glacier and Volcanic Moss Tundra have their own new "Frozen Biome Weight" option (default 20). Existing config files keep their old values until edited or deleted.
+  - <a href="The-Netherlands">The Netherlands</a> is about seven times more common: it and <a href="The-Netherlands-Mutated">The Netherlands Mutated</a> swapped terrain bands, so the tulip version now takes the larger share.
+  - <a href="Jungle-Marsh">Jungle Marsh</a> is wider. <a href="Fungle-Jungle">Fungle Jungle</a> and <a href="Taiga-Spikes">Taiga Spikes</a> cover more terrain, and <a href="Jellyfish-Fields">Jellyfish Fields</a> now also appear in warm oceans.
+  - Glaciers and <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundras</a> are now vast, spread-out biomes: each one is much bigger, but they turn up less often.
+  - <a href="Floating-Jungle">Floating Jungle</a> and <a href="Charred-Forest">Charred Forest</a> were almost impossible to find. Both now have much wider ranges.
+  - <a href="Mystic-Forest">Mystic Forest</a> is less common, and <a href="Deep-Dark-Green">Deep Dark Green</a> is rarer underground.
+  - The default biome weights are doubled (primary 40, secondary 40, rare 20), so ExtraBiomes biomes cover a larger share of the world. Glacier and <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a> have their own new "Frozen Biome Weight" option (default 20). Existing config files keep their old values until edited or deleted.
 
 ##### Sky City
 <img width="100%" alt="Cloud Condenser" src="https://github.com/user-attachments/assets/92845848-ad37-4cf1-a0c6-96de3db49604" />
@@ -223,7 +223,7 @@ An example worm farm using this setup can be shown here:
 ##### The Netherlands
 <img width="100%" alt="the netherlands" src="https://github.com/user-attachments/assets/af2d570b-8fc2-4f17-ad34-2fd0a1dc5e7e" />
 
-- The Netherlands tulips are planted in neat colour stripes like Bedrock, instead of being scattered at random.
+- <a href="The-Netherlands">The Netherlands</a> tulips are planted in neat colour stripes like Bedrock, instead of being scattered at random.
 #### Items
 ##### Pebbles
 - Throwing a pebble now has a 0.8 second charge-up: hold right-click and release, like a bow. Releasing early does nothing and keeps the pebble. This replaces the old half-second throw cooldown.
@@ -234,12 +234,12 @@ An example worm farm using this setup can be shown here:
 <img width="100%" alt="20261004_013125" src="https://github.com/user-attachments/assets/ea6c21ca-36ee-4a53-85d1-6907151d3e59" />
 
 - The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> and the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> can now be crafted, using the same recipes as Bedrock.
-- Palm trees, and the log-supported leaves of the Floating Jungle giant trees, now decay when their logs are removed. Their leaves were being generated as permanent.
+- Palm trees, and the log-supported leaves of the <a href="Floating-Jungle">Floating Jungle</a> giant trees, now decay when their logs are removed. Their leaves were being generated as permanent.
 - Huge mushroom blocks now render like vanilla ones: faces that used to touch another mushroom block show the pore texture once the neighbour is gone, instead of the cap texture.
-- Jellyfish now actually spawn in Jellyfish Fields. They shared a spawn cap of 5 with squid and dolphins; they now use the same, much larger, cap as piranhas. They stay rare on beaches, where only about one in fifty spawn attempts succeeds.
+- Jellyfish now actually spawn in <a href="Jellyfish-Fields">Jellyfish Fields</a>. They shared a spawn cap of 5 with squid and dolphins; they now use the same, much larger, cap as piranhas. They stay rare on beaches, where only about one in fifty spawn attempts succeeds.
 - The mod menu entry has its icon and links to the project page and issue tracker.
 - Fixed a rare world generation crash ("Requested chunk unavailable during world generation") caused by Glacier water pools and ponds placed in the last columns of a chunk.
-- Removed the "missing BiomeFilter" errors from the log for the Moorlands, Netherlands, Glacier and Volcanic Moss Tundra features.
+- Removed the "missing BiomeFilter" errors from the log for the Moorlands, Netherlands, Glacier and <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a> features.
 
 ## 3.10.0-beta-9
 
@@ -247,10 +247,10 @@ An example worm farm using this setup can be shown here:
 ### Changes
 #### World Generation
 - Moorlands now grow short and tall dry grass instead of dead bushes, with denser double tall grass on versions that support it.
-- Deep Dark Forest and other biomes' fog distances now match Bedrock on the versions that support it, and the deepdark forest is now limited too the surface and ~30 blocks above to stop the caves below being full of sculk.
+- <a href="Deep-Dark-Forest">Deep Dark Forest</a> and other biomes' fog distances now match Bedrock on the versions that support it, and the deepdark forest is now limited too the surface and ~30 blocks above to stop the caves below being full of sculk.
 - Fixed a crash caused by feature ordering conflicts multiple other popular world gen mods across different versions as Identified by https://github.com/finleyaubin/ExtraBiomes/tree/compat-grid.
 ##### Floating Jungle
-The Floating Jungle Has had a massive overhaul!
+The <a href="Floating-Jungle">Floating Jungle</a> Has had a massive overhaul!
 <img width="100%" alt="Floating Jungle" src="https://github.com/user-attachments/assets/f7444b19-aa3d-4de9-b55b-48d787fe475e" />
 
 - Sky islands now hang 28 to 60 blocks above the mountain peaks: grass and moss tops over stone cones, with jungle trees, vines and roots trailing from their undersides and flat-bottomed wisps of dense cloud drifting below. Some have a waterfall spilling off the rim.
@@ -324,14 +324,14 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 #### World Generation
 <img width="100%" alt="Snow Drifts and spire" src="https://github.com/user-attachments/assets/2df5ecc2-0ae1-48c7-a9ae-49b9e28d9981" />
 
-- Added 10 new snow drifts to Glacier, Cold Mesa and Taiga Spikes biomes: a cornice ridge, a sastrugi field, a crescent dune, a moraine drift with boulders, a giant swirl, a twisting spire, a breaking wave, a spiral cone, and rare 40-block and 150-block tall spires.
+- Added 10 new snow drifts to Glacier, <a href="Cold-Mesa">Cold Mesa</a> and <a href="Taiga-Spikes">Taiga Spikes</a> biomes: a cornice ridge, a sastrugi field, a crescent dune, a moraine drift with boulders, a giant swirl, a twisting spire, a breaking wave, a spiral cone, and rare 40-block and 150-block tall spires.
 - Snow drifts now include powder snow, blue ice, and glacial gravel, andesite and calcite deposits.
 - The 150-block spire has a reward chest at its summit.
-- The Netherlands and its wheat-field variant are now netherrack all the way down to bedrock, with caves and ravines carving through it.
-- The Netherlands underground now has patches of basalt and blackstone, plus basalt pillars hanging from cave ceilings.
-- Fixed grass generating on cave floors in The Netherlands, and dirt on its ocean floors (now netherrack, matching Bedrock).
+- <a href="The-Netherlands">The Netherlands</a> and its wheat-field variant are now netherrack all the way down to bedrock, with caves and ravines carving through it.
+- <a href="The-Netherlands">The Netherlands</a> underground now has patches of basalt and blackstone, plus basalt pillars hanging from cave ceilings.
+- Fixed grass generating on cave floors in <a href="The-Netherlands">The Netherlands</a>, and dirt on its ocean floors (now netherrack, matching Bedrock).
 - Netherlands ores now generate all the way down to bedrock instead of stopping around y=0.
-- Fixed grass generating on cave floors under Jellyfish Fields.
+- Fixed grass generating on cave floors under <a href="Jellyfish-Fields">Jellyfish Fields</a>.
 
 #### Items
 <img width="100%" alt="New Spawn Eggs" src="https://github.com/user-attachments/assets/4fdd19cd-5ef6-4c2e-8634-d5ee4591d886" />
@@ -341,8 +341,8 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 #### Blocks
 <img width="100%" alt="2026-09-25_23 18 23" src="https://github.com/user-attachments/assets/06187c41-fe6f-445b-9d72-ba881425b33a" />
 
-- Added Nether Coal, Copper, Emerald, Iron, Lapis and Redstone Ores (ported from Bedrock), which replace the vanilla stone ores in The Netherlands.
-- Added <a href="Other-Blocks#grass-stone">Grass Stone</a> (ported from Bedrock, including its rare Easter egg top texture). It now forms the sea floor of Jellyfish Fields wherever there is no moss. Craftable with short grass over stone.
+- Added Nether Coal, Copper, Emerald, Iron, Lapis and Redstone Ores (ported from Bedrock), which replace the vanilla stone ores in <a href="The-Netherlands">The Netherlands</a>.
+- Added <a href="Other-Blocks#grass-stone">Grass Stone</a> (ported from Bedrock, including its rare Easter egg top texture). It now forms the sea floor of <a href="Jellyfish-Fields">Jellyfish Fields</a> wherever there is no moss. Craftable with short grass over stone.
 - Custom wood signs (Mystic, Sky, Palm, Gilded Sky): fixed break particles showing the missing-texture sprite instead of the sign's plank texture.
 
 #### Visuals
@@ -375,7 +375,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 ##### Jungle Pillars 
 <img width="100%" alt="Jungal Pillars" src="https://github.com/user-attachments/assets/2cc2b2f7-82bb-46de-b193-0e9303086b26" />
 
-- Jungle Pillars: added a bDubs-inspired weathering pass - noise-clustered stone variants (deepslate/tuff at the base, shading up through mossy/cracked stone to clean andesite/diorite near the crest), plus vines and grass/moss patches (with the occasional sapling, bamboo, azalea, or fern) grown live on whichever faces of the placed structure actually turned out exposed. The raw pillar shapes themselves are untouched.
+- <a href="Jungle-Pillars">Jungle Pillars</a>: added a bDubs-inspired weathering pass - noise-clustered stone variants (deepslate/tuff at the base, shading up through mossy/cracked stone to clean andesite/diorite near the crest), plus vines and grass/moss patches (with the occasional sapling, bamboo, azalea, or fern) grown live on whichever faces of the placed structure actually turned out exposed. The raw pillar shapes themselves are untouched.
 
 #### Loot
 - Sky City chests: reworked the common/rare/epic loot tables so a full chest can't roll all nuggets - junk and gear now come from separate pools, and rare/epic chests can pull the razor feather line's diamond/netherite tiers, golden apples, enchanted books, and totems instead of just golden armor.
@@ -384,8 +384,8 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 <img width="100%" alt="Grand Oasis Vilage" src="https://github.com/user-attachments/assets/9bf2bb59-7621-40c6-a0dc-29029bf7e4fa" />
 
 
-- Villages: vanilla village structure sets can now spawn in ExtraBiomes biomes with matching terrain - Moorlands (plains), Deep Dark Forest/Taiga Spikes/Shattered Taiga Spikes (taiga), Grand Oasis (savanna).
-- Mushrooms: fixed several bugs preventing small mushrooms from spawning underground and on mycelium floors (a standalone underground scatter had no placement modifiers at all, and the floor-conversion feature couldn't act on grass or on already-mycelium ground). The mod's 9 existing colored small mushroom blocks are now actually used in world generation instead of always falling back to vanilla red/brown. Vanilla Mushroom Fields (and any other mushroom-tagged biome, modded included) now gets the same small mushroom variety as Fungle Jungle.
+- Villages: vanilla village structure sets can now spawn in ExtraBiomes biomes with matching terrain - Moorlands (plains), <a href="Deep-Dark-Forest">Deep Dark Forest</a>/<a href="Taiga-Spikes">Taiga Spikes</a>/<a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a> (taiga), <a href="Grand-Oasis">Grand Oasis</a> (savanna).
+- Mushrooms: fixed several bugs preventing small mushrooms from spawning underground and on mycelium floors (a standalone underground scatter had no placement modifiers at all, and the floor-conversion feature couldn't act on grass or on already-mycelium ground). The mod's 9 existing colored small mushroom blocks are now actually used in world generation instead of always falling back to vanilla red/brown. Vanilla <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> (and any other mushroom-tagged biome, modded included) now gets the same small mushroom variety as <a href="Fungle-Jungle">Fungle Jungle</a>.
 
 #### Mobs
 - Puckoo: doubled beach spawn weight - noticeably more common along the shore.
@@ -394,8 +394,8 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 
 #### Compatibility
 - Boulders/stick piles: no longer added to every third-party mod's forest/jungle/plains biome via the broad vanilla tags - a large enough modpack could hit a "Feature order cycle found" world-load crash once another mod's biome happened to share one of these features (seen with Ars Elemental and Biomes We've Gone). Now added only to vanilla's and this mod's own biomes via a curated list.
-- Mystic Forest: no longer shares its flowers, grass, or mushroom patches with vanilla's versions of those features, for the same cross-mod crash reason above.
-- Fixed a crash placing structures (huge mushrooms, Jungle Pillars, glacier snow drifts, etc.) whenever Ars Nouveau was installed alongside this mod.
+- <a href="Mystic-Forest">Mystic Forest</a>: no longer shares its flowers, grass, or mushroom patches with vanilla's versions of those features, for the same cross-mod crash reason above.
+- Fixed a crash placing structures (huge mushrooms, <a href="Jungle-Pillars">Jungle Pillars</a>, glacier snow drifts, etc.) whenever Ars Nouveau was installed alongside this mod.
 
 #### Beta status
 Still a beta release - the Java port remains newer and less battle-tested than the Bedrock addon, so please keep reporting anything that looks wrong on the GitHub issue tracker.
@@ -410,11 +410,11 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 
 - added boats, with new textures created by my brother Alex for the gilded sky boat
 #### Biomes
-- Mystic Forest: added the swamp-tagged vegetation, huge mushrooms, forest flowers, and tall grass that Bedrock's biome tags implied but the Java port was missing.
-- The Netherlands Mutated: fixed farmland tilling onto ocean floors below sea level - it's now restricted to dry land.
-- Jellyfish Fields: jellycoral no longer carpets the entire sea floor - scatter density greatly reduced.
-- Grand Oasis: thinned out overcrowded palm trees, made surface fossils more common, and added a light dead bush scatter.
-- Volcanic Moss Tundra: the lava river now renders as a continuous, wider channel instead of scattered specks; basalt pillars no longer overlap into lava/magma; the high-elevation moss floor no longer carves through magma banks; moss density now ramps smoothly with elevation instead of cutting off abruptly at a fixed height.
+- <a href="Mystic-Forest">Mystic Forest</a>: added the swamp-tagged vegetation, huge mushrooms, forest flowers, and tall grass that Bedrock's biome tags implied but the Java port was missing.
+- <a href="The-Netherlands-Mutated">The Netherlands Mutated</a>: fixed farmland tilling onto ocean floors below sea level - it's now restricted to dry land.
+- <a href="Jellyfish-Fields">Jellyfish Fields</a>: jellycoral no longer carpets the entire sea floor - scatter density greatly reduced.
+- <a href="Grand-Oasis">Grand Oasis</a>: thinned out overcrowded palm trees, made surface fossils more common, and added a light dead bush scatter.
+- <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>: the lava river now renders as a continuous, wider channel instead of scattered specks; basalt pillars no longer overlap into lava/magma; the high-elevation moss floor no longer carves through magma banks; moss density now ramps smoothly with elevation instead of cutting off abruptly at a fixed height.
 
 #### Compatibility
 - Fixed Create-compat windmill structures: kinetic blocks (belts, etc.) downstream of the Windmill Bearing were frozen in place after worldgen and never started spinning.
@@ -447,13 +447,13 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 <img width="100%" alt="2026-08-28_13 21 16" src="https://github.com/user-attachments/assets/19b20f5b-b189-424e-9dc2-2a771a34220c" />
 
 - Reworked Bryce Pillars generation for sturdier, better-shaped spires.
-- Jungle Pillars' stone spires are now sunk into the ground instead of sitting on top of it.
-- The Netherlands' wheat fields and hydration are now painted deterministically across the whole floor of each chunk column instead of scattering probabilistically, fixing wheat and buried ponds that were sparse or often failed to place at all; vanilla springs and default grass/flowers no longer pollute the farmland biomes' floor.
+- <a href="Jungle-Pillars">Jungle Pillars</a>' stone spires are now sunk into the ground instead of sitting on top of it.
+- <a href="The-Netherlands">The Netherlands</a>' wheat fields and hydration are now painted deterministically across the whole floor of each chunk column instead of scattering probabilistically, fixing wheat and buried ponds that were sparse or often failed to place at all; vanilla springs and default grass/flowers no longer pollute the farmland biomes' floor.
 - Dropped the Netherlands canal feature.
 - Enlarged Sky City to match its Bedrock counterpart's size (its jigsaw recursion depth was capped well below Bedrock's).
 - Fixed Sky City's fountains never actually holding water - their water column relied on a Bedrock-only mechanic that does nothing on Java, so the water just sat inert.
 - Rebalanced Sky City's structure piece pool to favor multi-exit pieces (cross, roundabout, fountain) over corridors/dead-ends, so each generated instance branches wider and has more total footprint.
-- Fixed Charred Forest using a partial depth range instead of the full range every other rare-overworld-region biome uses.
+- Fixed <a href="Charred-Forest">Charred Forest</a> using a partial depth range instead of the full range every other rare-overworld-region biome uses.
 - Jellycoral structures now check that enough of their placement footprint is actually underwater before generating, since their templates no longer bundle their own water fill.
 
 #### Mobs
@@ -472,7 +472,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 #### Compatibility
 <img width="100%" alt="2026-08-28_13 19 38" src="https://github.com/user-attachments/assets/20f1a5fb-2511-4305-b7dc-e4613c04aab5" />
 
-- Added a Create mod compatibility windmill: when Create is installed, The Netherlands' windmill generates as a functional Create-powered variant instead of the plain decorative structure.
+- Added a Create mod compatibility windmill: when Create is installed, <a href="The-Netherlands">The Netherlands</a>' windmill generates as a functional Create-powered variant instead of the plain decorative structure.
 
 #### Items & Blocks
 - Improved Mystic tree generation.
@@ -486,20 +486,20 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 ### Changes
 
 #### Biomes
-- Fixed Floating Jungle spawning over flat terrain instead of mountain peaks - its erosion band never actually matched vanilla's real Peaks/Slopes range.
-- Fixed a game-crashing "Feature order cycle" that could occur between vanilla Dark Forest and Jungle Marsh once both shared stick pile generation; Dark Forest no longer generates stick piles (every other forest biome still does).
-- Rebalanced huge mushroom colors against vanilla's red/brown so modded colors actually show up in Mushroom Fields/Dark Forest instead of reading as barely-there.
+- Fixed <a href="Floating-Jungle">Floating Jungle</a> spawning over flat terrain instead of mountain peaks - its erosion band never actually matched vanilla's real Peaks/Slopes range.
+- Fixed a game-crashing "Feature order cycle" that could occur between vanilla <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a> and <a href="Jungle-Marsh">Jungle Marsh</a> once both shared stick pile generation; <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a> no longer generates stick piles (every other forest biome still does).
+- Rebalanced huge mushroom colors against vanilla's red/brown so modded colors actually show up in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a>/<a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a> instead of reading as barely-there.
 - Split the primary TerraBlender region in two and rebalanced region weights, spreading this mod's ~17 biomes across two regions instead of one to fix biome-adjacency generation quirks and rare-biome weighting.
 - Fixed the mesa "regular vanilla ore" fix from the last release never actually taking effect - it was written to the wrong (1.21+-style) tag path for this version of Minecraft.
 - Made <a href="Clouds#dense-cloud">Dense Cloud</a> (and its brick/slab/stairs variants) properly translucent to light instead of fully opaque.
 - Stick piles no longer intersect trees/terrain they land inside of, or float over ledges and gaps - placement now checks the whole footprint's floor, not just one sampled point.
 - Raised stick pile placement by one block so it no longer sits sunk into the ground.
 - Fixed the stick pile item icon rendering with no inventory/GUI framing, and made it mineable with an axe.
-- Grand Oasis's palm groves and Oasis puddle placement no longer float above or bury under uneven sand.
+- <a href="Grand-Oasis">Grand Oasis</a>'s palm groves and Oasis puddle placement no longer float above or bury under uneven sand.
 - Oasis surface fossils are now more common (1-in-10 instead of 1-in-48).
 - The windmill structure no longer floats over uneven terrain.
-- Jungle Pillars now caps its stone spires with grass so jungle trees and vegetation can actually grow on top of them, not just on the ground between them.
-- Floating Jungle now generates jungle trees, which were missing entirely.
+- <a href="Jungle-Pillars">Jungle Pillars</a> now caps its stone spires with grass so jungle trees and vegetation can actually grow on top of them, not just on the ground between them.
+- <a href="Floating-Jungle">Floating Jungle</a> now generates jungle trees, which were missing entirely.
 
 #### Mobs
 - Fixed piranhas not actually swimming to chase bait - their move-toward call was never picked up by their smooth-swimming AI, so they'd just stare at it instead of closing the distance.
@@ -560,7 +560,7 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> can now be crafted by dyeing a batch of sand black.
 
 #### Achievements
-- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, visiting The Netherlands and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
+- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
 
 #### Fixed
 - Declared Fabric API and Architectury API as required runtime dependencies, so launchers correctly prompt for them instead of players hitting an unexplained crash.

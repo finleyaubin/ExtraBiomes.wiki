@@ -2,7 +2,7 @@
 
 ![Lush Mesa](https://github.com/user-attachments/assets/e69bc456-c199-4618-b1a4-d91b3f5596fc)
 
-When a mesa becomes humid enough to support a jungle biome, a jungle can start to spread over the mesa to form a lush mesa, In this biome, there is a lower section where a jungle spawns, however at higher levels, it is still too dry for a jungle to spread.
+When a [mesa](https://minecraft.wiki/w/Badlands) becomes humid enough to support a [jungle](https://minecraft.wiki/w/Jungle) biome, a jungle can start to spread over the mesa to form a lush mesa, In this biome, there is a lower section where a jungle spawns, however at higher levels, it is still too dry for a jungle to spread.
 
 ## Overview
 
@@ -12,11 +12,11 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 | Temperature | 2 |
 | Downfall | 0.7 |
 | Precipitation | Yes |
-| Fog colour | `#f8e6b4` |
-| Foliage colour | `#58b028` |
-| Grass colour | `#78c040` |
-| Sky colour | `#6eb1ff` |
-| Water colour | `#1b9ed8` |
+| Fog colour | <img src="images/colors/f8e6b4.png" width="12" height="12" alt=""> `#f8e6b4` |
+| Foliage colour | <img src="images/colors/58b028.png" width="12" height="12" alt=""> `#58b028` |
+| Grass colour | <img src="images/colors/78c040.png" width="12" height="12" alt=""> `#78c040` |
+| Sky colour | <img src="images/colors/6eb1ff.png" width="12" height="12" alt=""> `#6eb1ff` |
+| Water colour | <img src="images/colors/1b9ed8.png" width="12" height="12" alt=""> `#1b9ed8` |
 
 ## Mob spawns
 
@@ -24,7 +24,7 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
@@ -32,31 +32,31 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 |---|---:|---:|---:|
 | [Tree Frog](Tree-Frog) | 2–3 | 25 | 27.8% |
 | [Worm](Worm) | 1–3 | 25 | 27.8% |
-| Sheep | 4 | 12 | 13.3% |
-| Chicken | 4 | 10 | 11.1% |
-| Pig | 4 | 10 | 11.1% |
-| Cow | 4 | 8 | 8.9% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 13.3% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 11.1% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 11.1% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 8.9% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.2% |
-| Skeleton | 4 | 100 | 17.2% |
-| Slime | 4 | 100 | 17.2% |
-| Spider | 4 | 100 | 17.2% |
-| Zombie | 4 | 95 | 16.4% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.2% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.2% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.2% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.2% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.4% |
 | [Harpy](Harpy) | 1 | 50 | 8.6% |
 | [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
-| Enderman | 1–4 | 10 | 1.7% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.7% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ### Water ambient
 
@@ -74,27 +74,68 @@ When a mesa becomes humid enough to support a jungle biome, a jungle can start t
 - [Lush grass](Plants-and-Ground-Cover#lush-grass)
 - [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Brown mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Firefly bushes](https://minecraft.wiki/w/Firefly_Bush)
+- [Flowers](https://minecraft.wiki/w/Flower)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Grass](https://minecraft.wiki/w/Short_Grass)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Jungle trees](https://minecraft.wiki/w/Jungle_Tree)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Melons](https://minecraft.wiki/w/Melon)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Pumpkins](https://minecraft.wiki/w/Pumpkin)
+- [Red mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Sugar cane](https://minecraft.wiki/w/Sugar_Cane)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Vines](https://minecraft.wiki/w/Vines)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Biome tags
 
-- `#c:is_dense_vegetation/overworld`
-- `#c:is_dry/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_lush`
-- `#c:is_tree/jungle`
-- `#extrabiomes:gets_boulders`
-- `#extrabiomes:gets_stick_piles`
-- `#extrabiomes:lush_mesa`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/mineshaft_mesa`
-- `#minecraft:has_structure/ruined_portal_jungle`
-- `#minecraft:has_structure/ruined_portal_mountain`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_badlands`
-- `#minecraft:is_jungle`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_warm_variant_farm_animals`
-- `#minecraft:spawns_warm_variant_frogs`
+- [`#c:is_dense_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dry/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_lush`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_tree/jungle`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:gets_boulders`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_stick_piles`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:lush_mesa`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/mineshaft_mesa`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ruined_portal_jungle`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/ruined_portal_mountain`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_badlands`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_jungle`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

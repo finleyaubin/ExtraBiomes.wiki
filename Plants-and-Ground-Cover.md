@@ -102,7 +102,7 @@ Lily pads on moorland water.
 
 ## Moss and bushes
 
-Moss carpet, tall grass and small jungle bushes on the Tropical Island.
+Moss carpet, tall grass and small jungle bushes on the <a href="Tropical-Island">Tropical Island</a>.
 
 **Generates in:** [Tropical Island](Tropical-Island)
 
@@ -115,7 +115,7 @@ Moss carpet, tall grass and small jungle bushes on the Tropical Island.
 
 ## Island grass
 
-Grass cover on the Tropical Island.
+Grass cover on the <a href="Tropical-Island">Tropical Island</a>.
 
 **Generates in:** [Tropical Island](Tropical-Island)
 
@@ -141,7 +141,7 @@ Melons growing wild.
 
 ## Bamboo
 
-Bamboo growing through the Shattered Swamp.
+Bamboo growing through the <a href="Shattered-Swamp">Shattered Swamp</a>.
 
 **Generates in:** [Shattered Swamp](Shattered-Swamp)
 
@@ -154,7 +154,7 @@ Bamboo growing through the Shattered Swamp.
 
 ## Mycelium floor
 
-Mycelium covering the ground of the Fungle Jungle.
+Mycelium covering the ground of the <a href="Fungle-Jungle">Fungle Jungle</a>.
 
 **Generates in:** [Fungle Jungle](Fungle-Jungle)
 
@@ -167,7 +167,7 @@ Mycelium covering the ground of the Fungle Jungle.
 
 ## Mystic plants
 
-The flowers, grass and small mushrooms of the Mystic Forest.
+The flowers, grass and small mushrooms of the <a href="Mystic-Forest">Mystic Forest</a>.
 
 **Generates in:** [Mystic Forest](Mystic-Forest)
 

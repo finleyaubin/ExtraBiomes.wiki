@@ -163,7 +163,7 @@ Volcanoes rising out of the tundra, in two variants.
 
 ## Burning ground
 
-Basalt, magma, open fires and smoking campfires across the Charred Forest floor.
+Basalt, magma, open fires and smoking campfires across the <a href="Charred-Forest">Charred Forest</a> floor.
 
 **Generates in:** [Charred Forest](Charred-Forest)
 
@@ -176,7 +176,7 @@ Basalt, magma, open fires and smoking campfires across the Charred Forest floor.
 
 ## Goo
 
-Surface water in the Mystic Forest is replaced with goo, down to 16 blocks deep.
+Surface water in the <a href="Mystic-Forest">Mystic Forest</a> is replaced with goo, down to 16 blocks deep.
 
 **Generates in:** [Mystic Forest](Mystic-Forest)
 

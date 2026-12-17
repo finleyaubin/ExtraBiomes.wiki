@@ -2,7 +2,7 @@
 
 ![Tropical Island](https://github.com/user-attachments/assets/0adcf10e-aff7-4e7e-b168-02d5f6839b96)
 
-The tropical island biomes can be found in warm oceans. They are sandy islands covered with grass and vegetation like moss carpets and melons, as well as palm trees which are a custom tree type that can be found here and they are surrounded by coral.
+The tropical island biomes can be found in [warm oceans](https://minecraft.wiki/w/Warm_Ocean). They are sandy islands covered with grass and vegetation like moss carpets and melons, as well as palm trees which are a custom tree type that can be found here and they are surrounded by coral.
 
 ## Overview
 
@@ -12,11 +12,11 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 | Temperature | 1 |
 | Downfall | 0.9 |
 | Precipitation | Yes |
-| Fog colour | `#c0d8ff` |
-| Foliage colour | `#40b020` |
-| Grass colour | `#60c840` |
-| Sky colour | `#7ba4ff` |
-| Water colour | `#28c8e0` |
+| Fog colour | <img src="images/colors/c0d8ff.png" width="12" height="12" alt=""> `#c0d8ff` |
+| Foliage colour | <img src="images/colors/40b020.png" width="12" height="12" alt=""> `#40b020` |
+| Grass colour | <img src="images/colors/60c840.png" width="12" height="12" alt=""> `#60c840` |
+| Sky colour | <img src="images/colors/7ba4ff.png" width="12" height="12" alt=""> `#7ba4ff` |
+| Water colour | <img src="images/colors/28c8e0.png" width="12" height="12" alt=""> `#28c8e0` |
 
 ## Mob spawns
 
@@ -24,7 +24,7 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
@@ -32,48 +32,48 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 26.3% |
 | [Puckoo](Puckoo) | 2–4 | 20 | 21.1% |
-| Sheep | 4 | 12 | 12.6% |
-| Chicken | 4 | 10 | 10.5% |
-| Pig | 4 | 10 | 10.5% |
-| Cow | 4 | 8 | 8.4% |
-| Parrot | 1–2 | 5 | 5.3% |
-| Turtle | 2–3 | 5 | 5.3% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 12.6% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 10.5% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 10.5% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 8.4% |
+| [Parrot](https://minecraft.wiki/w/Parrot) | 1–2 | 5 | 5.3% |
+| [Turtle](https://minecraft.wiki/w/Turtle) | 2–3 | 5 | 5.3% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.5% |
-| Skeleton | 4 | 100 | 17.5% |
-| Slime | 4 | 100 | 17.5% |
-| Spider | 4 | 100 | 17.5% |
-| Zombie | 4 | 95 | 16.7% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.5% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.5% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.5% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.5% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.7% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Drowned | 1 | 5 | 0.9% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Drowned](https://minecraft.wiki/w/Drowned) | 1 | 5 | 0.9% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ### Water ambient
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tropical Fish | 8 | 25 | 55.6% |
-| <a href="https://minecraft.wiki/w/Pufferfish">Pufferfish</a> | 1–3 | 15 | 33.3% |
+| [Tropical Fish](https://minecraft.wiki/w/Tropical_Fish) | 8 | 25 | 55.6% |
+| [Pufferfish](https://minecraft.wiki/w/Pufferfish) | 1–3 | 15 | 33.3% |
 | [Jellyfish](Jellyfish) | 1 | 5 | 11.1% |
 
 ### Water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Squid | 4 | 10 | 83.3% |
-| Dolphin | 1–2 | 2 | 16.7% |
+| [Squid](https://minecraft.wiki/w/Squid) | 4 | 10 | 83.3% |
+| [Dolphin](https://minecraft.wiki/w/Dolphin) | 1–2 | 2 | 16.7% |
 
 ## ExtraBiomes features
 
@@ -83,6 +83,44 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 - [Melons](Plants-and-Ground-Cover#melons)
 - [Moss and bushes](Plants-and-Ground-Cover#moss-and-bushes)
 - [Palm trees](Trees#palm-trees)
+
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Coral reefs](https://minecraft.wiki/w/Coral_Reef)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Flowers](https://minecraft.wiki/w/Flower)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Sea pickles](https://minecraft.wiki/w/Sea_Pickle)
+- [Seagrass](https://minecraft.wiki/w/Seagrass)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Buried treasure](https://minecraft.wiki/w/Buried_Treasure)
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ocean ruins](https://minecraft.wiki/w/Ocean_Ruins)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Shipwreck](https://minecraft.wiki/w/Shipwreck)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
 
 ## Structures
 
@@ -109,24 +147,24 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 
 ## Biome tags
 
-- `#c:is_aquatic`
-- `#c:is_hot/overworld`
-- `#c:is_wet/overworld`
-- `#minecraft:has_structure/buried_treasure`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/ocean_ruin_warm`
-- `#minecraft:has_structure/ruined_portal_ocean`
-- `#minecraft:has_structure/ruined_portal_standard`
-- `#minecraft:has_structure/shipwreck`
-- `#minecraft:has_structure/shipwreck_beached`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_beach`
-- `#minecraft:is_ocean`
-- `#minecraft:is_overworld`
-- `#minecraft:required_ocean_monument_surrounding`
-- `#minecraft:spawns_warm_variant_frogs`
-- `#minecraft:water_on_map_outlines`
+- [`#c:is_aquatic`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_wet/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#minecraft:has_structure/buried_treasure`](https://minecraft.wiki/w/Buried_Treasure)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ocean_ruin_warm`](https://minecraft.wiki/w/Ocean_Ruins)
+- [`#minecraft:has_structure/ruined_portal_ocean`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/ruined_portal_standard`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/shipwreck`](https://minecraft.wiki/w/Shipwreck)
+- [`#minecraft:has_structure/shipwreck_beached`](https://minecraft.wiki/w/Shipwreck)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_beach`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_ocean`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:required_ocean_monument_surrounding`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:water_on_map_outlines`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

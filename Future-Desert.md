@@ -2,7 +2,7 @@
 
 ![Future Desert](https://github.com/user-attachments/assets/d9f4b5ce-053e-4932-a324-9dc07f16891b)
 
-The futuristic desert is a very rare custom desert biome with white concrete being used as sand with little futuristic trees, This biome was the first biome added before I was even planning to make it into what ExtraBiomes is today.
+The futuristic desert is a very rare custom [desert](https://minecraft.wiki/w/Desert) biome with white concrete being used as sand with little futuristic trees, This biome was the first biome added before I was even planning to make it into what ExtraBiomes is today.
 
 <img width="100%" alt="The circuit board design on the floor of the Future Desert" src="https://github.com/user-attachments/assets/11223dd3-8997-4a0b-8913-a66fb9fa315e">
 
@@ -14,11 +14,11 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 | Temperature | 2 |
 | Downfall | 0 |
 | Precipitation | No |
-| Fog colour | `#c0d8ff` |
-| Foliage colour | `#8898a8` |
-| Grass colour | `#b8c0c8` |
-| Sky colour | `#6eb1ff` |
-| Water colour | `#0858e0` |
+| Fog colour | <img src="images/colors/c0d8ff.png" width="12" height="12" alt=""> `#c0d8ff` |
+| Foliage colour | <img src="images/colors/8898a8.png" width="12" height="12" alt=""> `#8898a8` |
+| Grass colour | <img src="images/colors/b8c0c8.png" width="12" height="12" alt=""> `#b8c0c8` |
+| Sky colour | <img src="images/colors/6eb1ff.png" width="12" height="12" alt=""> `#6eb1ff` |
+| Water colour | <img src="images/colors/0858e0.png" width="12" height="12" alt=""> `#0858e0` |
 
 ## Mob spawns
 
@@ -26,37 +26,37 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 38.5% |
-| Sheep | 4 | 12 | 18.5% |
-| Chicken | 4 | 10 | 15.4% |
-| Pig | 4 | 10 | 15.4% |
-| Cow | 4 | 8 | 12.3% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 18.5% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 15.4% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 15.4% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 12.3% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -65,21 +65,52 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 - [Future trees](Trees#future-trees)
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Dead bushes](https://minecraft.wiki/w/Dead_Bush)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Dry grass](https://minecraft.wiki/w/Dry_Grass)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Structures
 
 See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 
-- `#c:is_desert`
-- `#c:is_dry/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_sandy`
-- `#c:is_sparse_vegetation/overworld`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_warm_variant_frogs`
+- [`#c:is_desert`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dry/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_sandy`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_sparse_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

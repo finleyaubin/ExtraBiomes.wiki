@@ -2,7 +2,7 @@
 
 ![Jungle Pillars](https://github.com/user-attachments/assets/2dfcdfb4-b3ab-4067-a173-7663a088f583)
 
-This biome is a jungle with gigantic pillars of stone shooting up through the skyline
+This biome is a [jungle](https://minecraft.wiki/w/Jungle) with gigantic pillars of stone shooting up through the skyline
 
 ## Overview
 
@@ -12,11 +12,11 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 | Temperature | 0.95 |
 | Downfall | 0.9 |
 | Precipitation | Yes |
-| Fog colour | `#c0d8ff` |
-| Foliage colour | `#30bb0b` |
-| Grass colour | `#59c93c` |
-| Sky colour | `#77a8ff` |
-| Water colour | `#3f76e4` |
+| Fog colour | <img src="images/colors/c0d8ff.png" width="12" height="12" alt=""> `#c0d8ff` |
+| Foliage colour | <img src="images/colors/30bb0b.png" width="12" height="12" alt=""> `#30bb0b` |
+| Grass colour | <img src="images/colors/59c93c.png" width="12" height="12" alt=""> `#59c93c` |
+| Sky colour | <img src="images/colors/77a8ff.png" width="12" height="12" alt=""> `#77a8ff` |
+| Water colour | <img src="images/colors/3f76e4.png" width="12" height="12" alt=""> `#3f76e4` |
 
 ## Mob spawns
 
@@ -24,7 +24,7 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
@@ -32,31 +32,31 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 |---|---:|---:|---:|
 | [Tree Frog](Tree-Frog) | 2–3 | 25 | 27.8% |
 | [Worm](Worm) | 1–3 | 25 | 27.8% |
-| Sheep | 4 | 12 | 13.3% |
-| Chicken | 4 | 10 | 11.1% |
-| Pig | 4 | 10 | 11.1% |
-| Cow | 4 | 8 | 8.9% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 13.3% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 11.1% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 11.1% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 8.9% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.2% |
-| Skeleton | 4 | 100 | 17.2% |
-| Slime | 4 | 100 | 17.2% |
-| Spider | 4 | 100 | 17.2% |
-| Zombie | 4 | 95 | 16.4% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.2% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.2% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.2% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.2% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.4% |
 | [Harpy](Harpy) | 1 | 50 | 8.6% |
 | [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
-| Enderman | 1–4 | 10 | 1.7% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.7% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ### Water ambient
 
@@ -75,6 +75,40 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 - [Stick piles](Plants-and-Ground-Cover#stick-piles)
 - [Stone pillars](Rocks-and-Pillars#stone-pillars)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Grass](https://minecraft.wiki/w/Short_Grass)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Jungle trees](https://minecraft.wiki/w/Jungle_Tree)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Jungle temple](https://minecraft.wiki/w/Jungle_Pyramid)
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Structures
 
 ### Stone Pillar
@@ -86,21 +120,21 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 ## Biome tags
 
-- `#c:is_dense_vegetation/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_tree/jungle`
-- `#c:is_wet/overworld`
-- `#extrabiomes:gets_boulders`
-- `#extrabiomes:gets_stick_piles`
-- `#minecraft:has_structure/jungle_temple`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/ruined_portal_jungle`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_jungle`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_warm_variant_farm_animals`
-- `#minecraft:spawns_warm_variant_frogs`
+- [`#c:is_dense_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_tree/jungle`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_wet/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:gets_boulders`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_stick_piles`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/jungle_temple`](https://minecraft.wiki/w/Jungle_Pyramid)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ruined_portal_jungle`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_jungle`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

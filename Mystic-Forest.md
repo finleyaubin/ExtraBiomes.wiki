@@ -2,7 +2,7 @@
 
 ![Mystic Forest](https://github.com/user-attachments/assets/2671bb52-9708-4bf4-be85-c76f6f331285)
 
-The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawns there which is a custom wood type with a purple hue, and the leaves glow, there is also a purple fog in the biome, and there is a glowing purple goo on the floor.
+The Mystic Forest is a fantasy-style [swamp](https://minecraft.wiki/w/Swamp) biome, with a mystic tree which spawns there which is a custom wood type with a purple hue, and the leaves glow, there is also a purple fog in the biome, and there is a glowing purple goo on the floor.
 
 ## Overview
 
@@ -12,11 +12,11 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 | Temperature | 0.95 |
 | Downfall | 0.9 |
 | Precipitation | Yes |
-| Fog colour | `#4a3c2d` |
-| Foliage colour | `#9040c8` |
-| Grass colour | `#8050e0` |
-| Sky colour | `#77a8ff` |
-| Water colour | `#ff63ff` |
+| Fog colour | <img src="images/colors/4a3c2d.png" width="12" height="12" alt=""> `#4a3c2d` |
+| Foliage colour | <img src="images/colors/9040c8.png" width="12" height="12" alt=""> `#9040c8` |
+| Grass colour | <img src="images/colors/8050e0.png" width="12" height="12" alt=""> `#8050e0` |
+| Sky colour | <img src="images/colors/77a8ff.png" width="12" height="12" alt=""> `#77a8ff` |
+| Water colour | <img src="images/colors/ff63ff.png" width="12" height="12" alt=""> `#ff63ff` |
 
 ## Mob spawns
 
@@ -24,38 +24,38 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 35.7% |
-| Sheep | 4 | 12 | 17.1% |
-| Chicken | 4 | 10 | 14.3% |
-| Pig | 4 | 10 | 14.3% |
-| Cow | 4 | 8 | 11.4% |
-| Frog | 4 | 5 | 7.1% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 17.1% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 14.3% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 14.3% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 11.4% |
+| [Frog](https://minecraft.wiki/w/Frog) | 4 | 5 | 7.1% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -66,19 +66,59 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 - [Mystic trees](Trees#mystic-trees)
 - [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Brown mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Dead bushes](https://minecraft.wiki/w/Dead_Bush)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Firefly bushes](https://minecraft.wiki/w/Firefly_Bush)
+- [Flowers](https://minecraft.wiki/w/Flower)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Grass](https://minecraft.wiki/w/Short_Grass)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Lily pads](https://minecraft.wiki/w/Lily_Pad)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Pumpkins](https://minecraft.wiki/w/Pumpkin)
+- [Red mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Sugar cane](https://minecraft.wiki/w/Sugar_Cane)
+- [Swamp oak trees](https://minecraft.wiki/w/Oak)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Swamp hut](https://minecraft.wiki/w/Swamp_Hut)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Biome tags
 
-- `#c:is_dense_vegetation/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_lush`
-- `#c:is_magical`
-- `#c:is_wet/overworld`
-- `#extrabiomes:gets_swamp_huge_mushrooms`
-- `#extrabiomes:mystic_forest`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/swamp_hut`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_overworld`
+- [`#c:is_dense_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_lush`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_magical`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_wet/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:gets_swamp_huge_mushrooms`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:mystic_forest`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/swamp_hut`](https://minecraft.wiki/w/Swamp_Hut)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

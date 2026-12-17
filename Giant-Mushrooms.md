@@ -93,7 +93,7 @@ Huge glowing mushrooms that light up caves.
 
 ## Fungle Jungle mushrooms
 
-Huge mushrooms growing on the surface of the Fungle Jungle.
+Huge mushrooms growing on the surface of the <a href="Fungle-Jungle">Fungle Jungle</a>.
 
 **Generates in:** [Fungle Jungle](Fungle-Jungle)
 

@@ -12,11 +12,11 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 | Temperature | 0.5 |
 | Downfall | 0.5 |
 | Precipitation | Yes |
-| Fog colour | `#8fe0e8` |
-| Foliage colour | `#38b078` |
-| Grass colour | `#58c898` |
-| Sky colour | `#7ba4ff` |
-| Water colour | `#02b0e5` |
+| Fog colour | <img src="images/colors/8fe0e8.png" width="12" height="12" alt=""> `#8fe0e8` |
+| Foliage colour | <img src="images/colors/38b078.png" width="12" height="12" alt=""> `#38b078` |
+| Grass colour | <img src="images/colors/58c898.png" width="12" height="12" alt=""> `#58c898` |
+| Sky colour | <img src="images/colors/7ba4ff.png" width="12" height="12" alt=""> `#7ba4ff` |
+| Water colour | <img src="images/colors/02b0e5.png" width="12" height="12" alt=""> `#02b0e5` |
 
 ## Mob spawns
 
@@ -24,7 +24,7 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
@@ -36,21 +36,21 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ### Water ambient
 
@@ -64,6 +64,39 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 - [Jellycoral](Landmarks#jellycoral)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ocean ruins](https://minecraft.wiki/w/Ocean_Ruins)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Shipwreck](https://minecraft.wiki/w/Shipwreck)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Structures
 
 ### Jellycoral
@@ -75,20 +108,20 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 ## Biome tags
 
-- `#c:is_aquatic`
-- `#c:is_temperate/overworld`
-- `#extrabiomes:spawns_jellyfish`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/ocean_ruin_warm`
-- `#minecraft:has_structure/ruined_portal_ocean`
-- `#minecraft:has_structure/shipwreck`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_ocean`
-- `#minecraft:is_overworld`
-- `#minecraft:required_ocean_monument_surrounding`
-- `#minecraft:spawns_warm_variant_frogs`
-- `#minecraft:water_on_map_outlines`
+- [`#c:is_aquatic`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_temperate/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:spawns_jellyfish`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ocean_ruin_warm`](https://minecraft.wiki/w/Ocean_Ruins)
+- [`#minecraft:has_structure/ruined_portal_ocean`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/shipwreck`](https://minecraft.wiki/w/Shipwreck)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_ocean`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:required_ocean_monument_surrounding`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:water_on_map_outlines`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

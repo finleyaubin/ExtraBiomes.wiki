@@ -12,11 +12,11 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 | Temperature | 0.3 |
 | Downfall | 0.8 |
 | Precipitation | Yes |
-| Fog colour | `#000000` |
-| Foliage colour | `#1bb210` |
-| Grass colour | `#59c93c` |
-| Sky colour | `#78a7ff` |
-| Water colour | `#3f76e4` |
+| Fog colour | <img src="images/colors/000000.png" width="12" height="12" alt=""> `#000000` |
+| Foliage colour | <img src="images/colors/1bb210.png" width="12" height="12" alt=""> `#1bb210` |
+| Grass colour | <img src="images/colors/59c93c.png" width="12" height="12" alt=""> `#59c93c` |
+| Sky colour | <img src="images/colors/78a7ff.png" width="12" height="12" alt=""> `#78a7ff` |
+| Water colour | <img src="images/colors/3f76e4.png" width="12" height="12" alt=""> `#3f76e4` |
 
 ## Mob spawns
 
@@ -24,37 +24,37 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 38.5% |
-| Sheep | 4 | 12 | 18.5% |
-| Chicken | 4 | 10 | 15.4% |
-| Pig | 4 | 10 | 15.4% |
-| Cow | 4 | 8 | 12.3% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 18.5% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 15.4% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 15.4% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 12.3% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -64,25 +64,73 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 - [Stick piles](Plants-and-Ground-Cover#stick-piles)
 - [Swamp mushrooms](Giant-Mushrooms#swamp-mushrooms)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Brown mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Clay patches](https://minecraft.wiki/w/Clay)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Dark forest trees and huge mushrooms](https://minecraft.wiki/w/Dark_Forest)
+- [Dead bushes](https://minecraft.wiki/w/Dead_Bush)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Firefly bushes](https://minecraft.wiki/w/Firefly_Bush)
+- [Flowers](https://minecraft.wiki/w/Flower)
+- [Giant spruce trees](https://minecraft.wiki/w/Spruce)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Grass](https://minecraft.wiki/w/Short_Grass)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Gravel patches](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Mossy boulders](https://minecraft.wiki/w/Mossy_Cobblestone)
+- [Pumpkins](https://minecraft.wiki/w/Pumpkin)
+- [Red mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Sand patches](https://minecraft.wiki/w/Sand)
+- [Sculk](https://minecraft.wiki/w/Sculk)
+- [Sculk veins](https://minecraft.wiki/w/Sculk_Vein)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Sugar cane](https://minecraft.wiki/w/Sugar_Cane)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trail ruins](https://minecraft.wiki/w/Trail_Ruins)
+- [Village](https://minecraft.wiki/w/Village)
+
 ## Biome tags
 
-- `#c:is_cold/overworld`
-- `#c:is_dark_forest`
-- `#c:is_dense_vegetation/overworld`
-- `#c:is_spooky`
-- `#c:is_tree/coniferous`
-- `#extrabiomes:deep_dark`
-- `#extrabiomes:gets_boulders`
-- `#extrabiomes:gets_stick_piles`
-- `#extrabiomes:gets_swamp_huge_mushrooms`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/ruined_portal_standard`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trail_ruins`
-- `#minecraft:has_structure/village_taiga`
-- `#minecraft:is_forest`
-- `#minecraft:is_overworld`
-- `#minecraft:is_taiga`
+- [`#c:is_cold/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dark_forest`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dense_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_spooky`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_tree/coniferous`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:deep_dark`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_boulders`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_stick_piles`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_swamp_huge_mushrooms`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ruined_portal_standard`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trail_ruins`](https://minecraft.wiki/w/Trail_Ruins)
+- [`#minecraft:has_structure/village_taiga`](https://minecraft.wiki/w/Village)
+- [`#minecraft:is_forest`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_taiga`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

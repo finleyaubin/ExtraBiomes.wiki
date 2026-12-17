@@ -175,7 +175,7 @@ Coral formations in four variants.
 
 ## Circuit boards
 
-Copper traces set into the white dunes of the Future Desert, connecting raised microchips. The chip cores can be redstone, gold, honey, glowstone, sea lanterns or slime.
+Copper traces set into the white dunes of the <a href="Future-Desert">Future Desert</a>, connecting raised microchips. The chip cores can be redstone, gold, honey, glowstone, sea lanterns or slime.
 
 **Generates in:** [Future Desert](Future-Desert)
 

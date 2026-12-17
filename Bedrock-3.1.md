@@ -37,7 +37,7 @@ Bedrock port of the Java Glacier overhaul.
 
 ##### Snow Drifts
 - Added the full set of Java's snow drifts: cornice ridges, sastrugi fields, crescent dunes, giant swirls, twisting spires, breaking waves, spiral cones and the 40 and 150 block tall spires.
-- They generate in the Glacier, Cold Mesa and Taiga Spikes at Java's rarity.
+- They generate in the Glacier, <a href="Cold-Mesa">Cold Mesa</a> and <a href="Taiga-Spikes">Taiga Spikes</a> at Java's rarity.
 - Added the snow spire summit loot table.
 
 ##### Floating Jungle
@@ -72,7 +72,7 @@ Bedrock port of the Java Glacier overhaul.
 ##### Villages
 <img width="100%" alt="villages" src="https://github.com/user-attachments/assets/b3924b81-a619-4e55-95bc-052b5c0cc468" />
 
-- Villages can now spawn in Moorlands, Grand Oasis, Deep Dark Forest, Taiga Spikes and Shattered Taiga Spikes.
+- Villages can now spawn in Moorlands, <a href="Grand-Oasis">Grand Oasis</a>, <a href="Deep-Dark-Forest">Deep Dark Forest</a>, <a href="Taiga-Spikes">Taiga Spikes</a> and <a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a>.
 
 ##### Jungle Pillars
 - Jungle pillars get weathered variants (baked offline, since Bedrock has no processor hook for this), matching Java's look.
@@ -169,7 +169,7 @@ Bedrock port of the Java Glacier overhaul.
 
 ##### Snow Drifts
 - Added the full set of Java's snow drifts: cornice ridges, sastrugi fields, crescent dunes, giant swirls, twisting spires, breaking waves, spiral cones and the 40 and 150 block tall spires.
-- They generate in the Glacier, Cold Mesa and Taiga Spikes at Java's rarity.
+- They generate in the Glacier, <a href="Cold-Mesa">Cold Mesa</a> and <a href="Taiga-Spikes">Taiga Spikes</a> at Java's rarity.
 - Added the snow spire summit loot table.
 
 ##### Floating Jungle
@@ -252,7 +252,7 @@ Bedrock port of the Java Glacier overhaul.
 ##### villages
 <img width="100%" alt="villages" src="https://github.com/user-attachments/assets/b3924b81-a619-4e55-95bc-052b5c0cc468" />
 
-- Villages: added the ability for villages to spawn inMoorlands, Grand Oasis, Deep Dark Forest, Taiga Spikes and Shattered Taiga Spikes.
+- Villages: added the ability for villages to spawn inMoorlands, <a href="Grand-Oasis">Grand Oasis</a>, <a href="Deep-Dark-Forest">Deep Dark Forest</a>, <a href="Taiga-Spikes">Taiga Spikes</a> and <a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a>.
 ##### Sky City
 <img width="100%" alt="statue" src="https://github.com/user-attachments/assets/d17bf20c-ea41-4df9-a662-bfd26d1f0810" />
 

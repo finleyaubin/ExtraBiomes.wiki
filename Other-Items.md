@@ -25,7 +25,6 @@ Everything else.
 ### Used for
 
 - Right-click a block to place the worm back into the world, or the top of a composter to put it inside.
-- Two worms inside a composter that has compost in it will breed, using one level of compost per new worm.
 
 Crafting or smelting:
 
@@ -58,8 +57,8 @@ Crafting or smelting:
 ### How to get it
 
 - A [Puckoo](Puckoo) eating a mossy pebble pile drops one for each stage it eats.
-- Archaeology at desert temples in Volcanic Moss Tundra
-- Desert temple chests in Volcanic Moss Tundra
+- Archaeology at desert temples in <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>
+- Desert temple chests in <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>
 - Dropped when breaking <a href="Other-Blocks#pebble-pile">Pebble Pile</a>
 
 <table>
@@ -87,8 +86,8 @@ Crafting or smelting:
 
 ### How to get it
 
-- Archaeology at desert temples in Volcanic Moss Tundra
-- Desert temple chests in Volcanic Moss Tundra
+- Archaeology at desert temples in <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>
+- Desert temple chests in <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>
 - Dropped when breaking <a href="Other-Blocks#mossy-pebble-pile">Mossy Pebble Pile</a>
 
 <table>

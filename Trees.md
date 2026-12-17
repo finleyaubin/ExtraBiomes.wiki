@@ -168,7 +168,7 @@ Larches, both full grown and young, with some young spruce mixed in.
 
 ## Mystic trees
 
-The trees of the Mystic Forest.
+The trees of the <a href="Mystic-Forest">Mystic Forest</a>.
 
 **Generates in:** [Mystic Forest](Mystic-Forest)
 
@@ -250,7 +250,7 @@ Palm trees, in several shapes.
 
 ## Tropical island trees
 
-Jungle trees that grow on the grassy parts of a Tropical Island: trees with cocoa, mega jungle trees and fallen logs.
+Jungle trees that grow on the grassy parts of a <a href="Tropical-Island">Tropical Island</a>: trees with cocoa, mega jungle trees and fallen logs.
 
 **Generates in:** [Tropical Island](Tropical-Island)
 

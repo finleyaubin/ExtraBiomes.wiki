@@ -52,7 +52,7 @@ Patches of stone, andesite, diorite, granite, calcite, tuff, cobblestone, mossy 
 
 ## Bryce pillars
 
-Tall, narrow hoodoos like those in Bryce Canyon. They are sandstone in Desert Bryce, banded terracotta in the Bryce mesas, stone in Jungle Pillars and stone and tuff in the shattered biomes.
+Tall, narrow hoodoos like those in Bryce Canyon. They are sandstone in <a href="Desert-Bryce">Desert Bryce</a>, banded terracotta in the Bryce mesas, stone in <a href="Jungle-Pillars">Jungle Pillars</a> and stone and tuff in the shattered biomes.
 
 **Generates in:** [Cold Mesa Bryce](Cold-Mesa-Bryce), [Desert Bryce](Desert-Bryce), [Jungle Pillars](Jungle-Pillars), [Lush Mesa Bryce](Lush-Mesa-Bryce), [Shattered Swamp](Shattered-Swamp), [Shattered Taiga Spikes](Shattered-Taiga-Spikes)
 
@@ -119,7 +119,7 @@ Short and tall dripstone spikes that rise from packed mud.
 
 ## Glacial erratics
 
-Lone boulders left behind by ice. Andesite on the Glacier, and granite, diorite or andesite in the Larch Forest.
+Lone boulders left behind by ice. Andesite on the Glacier, and granite, diorite or andesite in the <a href="Larch-Forest">Larch Forest</a>.
 
 **Generates in:** [Glacier](Glacier), [Larch Forest](Larch-Forest) `Beta`
 

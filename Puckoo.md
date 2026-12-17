@@ -54,8 +54,8 @@ The Puckoo is a chicken, koi and duck hybrid that likes eating the moss off pebb
 
 | Biome | Group size | Weight | Through tag |
 |---|---:|---:|---|
-| Beach | 2–4 | 20 | `#minecraft:is_beach` |
-| Snowy Beach | 2–4 | 20 | `#minecraft:is_beach` |
+| <a href="https://minecraft.wiki/w/Beach">Beach</a> | 2–4 | 20 | `#minecraft:is_beach` |
+| <a href="https://minecraft.wiki/w/Snowy_Beach">Snowy Beach</a> | 2–4 | 20 | `#minecraft:is_beach` |
 
 Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
 

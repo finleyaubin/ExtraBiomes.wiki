@@ -2,7 +2,7 @@
 
 ![Grand Oasis](https://github.com/user-attachments/assets/bc939897-99bf-45ba-a4a5-6fca7aeca888)
 
-The Grand Oasis is a desert variant, with streaks of red sand running through, lots of palm trees, hidden treasure, and the bones of giants.
+The Grand Oasis is a [desert](https://minecraft.wiki/w/Desert) variant, with streaks of red sand running through, lots of palm trees, hidden treasure, and the bones of giants.
 
 ## Overview
 
@@ -12,11 +12,11 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 | Temperature | 2 |
 | Downfall | 0 |
 | Precipitation | No |
-| Fog colour | `#c0d8ff` |
-| Foliage colour | `#58b028` |
-| Grass colour | `#80c040` |
-| Sky colour | `#6eb1ff` |
-| Water colour | `#20c8a0` |
+| Fog colour | <img src="images/colors/c0d8ff.png" width="12" height="12" alt=""> `#c0d8ff` |
+| Foliage colour | <img src="images/colors/58b028.png" width="12" height="12" alt=""> `#58b028` |
+| Grass colour | <img src="images/colors/80c040.png" width="12" height="12" alt=""> `#80c040` |
+| Sky colour | <img src="images/colors/6eb1ff.png" width="12" height="12" alt=""> `#6eb1ff` |
+| Water colour | <img src="images/colors/20c8a0.png" width="12" height="12" alt=""> `#20c8a0` |
 
 ## Mob spawns
 
@@ -24,7 +24,7 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
@@ -32,31 +32,31 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 28.4% |
 | [Puckoo](Puckoo) | 2–4 | 20 | 22.7% |
-| Sheep | 4 | 12 | 13.6% |
-| Chicken | 4 | 10 | 11.4% |
-| Pig | 4 | 10 | 11.4% |
-| Cow | 4 | 8 | 9.1% |
-| Camel | 1–2 | 3 | 3.4% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 13.6% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 11.4% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 11.4% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 9.1% |
+| [Camel](https://minecraft.wiki/w/Camel) | 1–2 | 3 | 3.4% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ### Water ambient
 
@@ -72,6 +72,43 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 - [Oasis puddles](Water-and-Lava#oasis-puddles)
 - [Palm trees](Trees#palm-trees)
+
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Dead bushes](https://minecraft.wiki/w/Dead_Bush)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Dry grass](https://minecraft.wiki/w/Dry_Grass)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Buried treasure](https://minecraft.wiki/w/Buried_Treasure)
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Pillager outpost](https://minecraft.wiki/w/Pillager_Outpost)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Shipwreck](https://minecraft.wiki/w/Shipwreck)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+- [Village](https://minecraft.wiki/w/Village)
 
 ## Structures
 
@@ -126,25 +163,25 @@ See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 
-- `#c:is_desert`
-- `#c:is_dry/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_sandy`
-- `#extrabiomes:has_structure/sky_city`
-- `#minecraft:has_structure/buried_treasure`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/pillager_outpost`
-- `#minecraft:has_structure/ruined_portal_mountain`
-- `#minecraft:has_structure/ruined_portal_standard`
-- `#minecraft:has_structure/shipwreck_beached`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:has_structure/village_savanna`
-- `#minecraft:is_beach`
-- `#minecraft:is_hill`
-- `#minecraft:is_mountain`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_warm_variant_frogs`
+- [`#c:is_desert`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dry/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_sandy`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:has_structure/sky_city`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/buried_treasure`](https://minecraft.wiki/w/Buried_Treasure)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/pillager_outpost`](https://minecraft.wiki/w/Pillager_Outpost)
+- [`#minecraft:has_structure/ruined_portal_mountain`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/ruined_portal_standard`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/shipwreck_beached`](https://minecraft.wiki/w/Shipwreck)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:has_structure/village_savanna`](https://minecraft.wiki/w/Village)
+- [`#minecraft:is_beach`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_hill`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_mountain`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

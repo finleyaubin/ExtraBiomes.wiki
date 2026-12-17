@@ -8,8 +8,8 @@ This is a massive release: the entire Bedrock add-on has been rebuilt for the **
 Every biome, block, wood type, and structure has been migrated to Mojang's modern world generation and item/block format. Expect world generation to feel similar overall, but with far more stable biomes, working wood sets, and a Sky City that no longer desyncs from its clouds.
 
 ##### New Biomes
-- **Deep Dark Green** — a Deep Dark sub-biome carrying the jungle tag, enabling Ancient City / underground jungle combos.
-- **The Grand Oasis** - A desert biome with red sand stypes on the ground and palm trees.
+- **<a href="Deep-Dark-Green">Deep Dark Green</a>** — a <a href="https://minecraft.wiki/w/Deep_Dark">Deep Dark</a> sub-biome carrying the jungle tag, enabling Ancient City / underground jungle combos.
+- **The <a href="Grand-Oasis">Grand Oasis</a>** - A desert biome with red sand stypes on the ground and palm trees.
 
 ##### Sky City — Full Rework
 - Replaced the old noise-based floating island system with a **jigsaw structure set**, as oposed too the old noise based generation sustem.
@@ -22,15 +22,15 @@ Every biome, block, wood type, and structure has been migrated to Mojang's moder
 ##### World Generation
 - All 24+ biomes migrated to the new format and generating correctly again.
 - removed the  old Desert Hills.
-- Floating Jungles and cold mesa plateau's now spawns on mountain peaks.
+- <a href="Floating-Jungle">Floating Jungles</a> and cold mesa plateau's now spawns on mountain peaks.
 - Moorlands now generates dry grass, tall grass, and mud.
-- Ice spikes hardcoded as structures to generate in Taiga Spikes biomes.
+- Ice spikes hardcoded as structures to generate in <a href="Taiga-Spikes">Taiga Spikes</a> biomes.
 - Refreshed visuals added missing client-side biome colors across the board.
 - Fixed Netherlands ore distributions, grass, and colors; fixed boulder/stick-pile/oasis-puddle placement scatter.
 
 ##### New Blocks / Items
 - Completed **Gilded Sky wood set** (stripped variants, full plank chain, fence gate recipe).
-- **The Netherlands gold ore** is now a real block with its own texture/identifier/loot table; fixed nether ore mining speeds.
+- **<a href="The-Netherlands">The Netherlands</a> gold ore** is now a real block with its own texture/identifier/loot table; fixed nether ore mining speeds.
 - All textures namespaced `extrabiomes_` to avoid cross-addon collisions.
 - Palm, Mystic, and Sky wood sets reworked and functional, including waterlogging.
 - Palm saplings have a custom model and grow correctly; palm/mushroom blocks break on water contact.
@@ -120,7 +120,7 @@ new tags now automatically upload too curseforge.
 
 #### Biomes
 
-- Added client-side biome colours for every biome, including the Moorlands and Shattered Swamp
+- Added client-side biome colours for every biome, including the Moorlands and <a href="Shattered-Swamp">Shattered Swamp</a>
 
 #### Codebase & Misc
 
@@ -158,13 +158,13 @@ Now that I have a working prototype for modern Minecraft Bedrock, I would like s
 - <a href="Clouds#dense-cloud">Dense Clouds</a> and their variants now break a player's fall.
 - Removed all river biomes as river transformations no longer work :(
 - removed variants of biomes that were just height changes, and either consolidated them into single biomes, had them replace things like mountains, or removed them.
-- Redesigned the Shattered Swamp:<img width="100%" alt="Screenshot_20251019_103906" src="https://github.com/user-attachments/assets/b78f75cd-1b9a-4cab-8316-c5a6e800ba11" />
+- Redesigned the <a href="Shattered-Swamp">Shattered Swamp</a>:<img width="100%" alt="Screenshot_20251019_103906" src="https://github.com/user-attachments/assets/b78f75cd-1b9a-4cab-8316-c5a6e800ba11" />
 - added dry grass and mud too the moorlands: <img width="100%" alt="Screenshot_20251019_105954" src="https://github.com/user-attachments/assets/fd7e470a-454c-415c-8537-9b8cd6f10689" />
--  Shattered Taiga Spikes now use structures for the ice spikes, as vanilla Ice spikes no longer seem to generate in custom biomes. Also added a super tall variant <img width="100%" alt="Screenshot_20251019_132748" src="https://github.com/user-attachments/assets/e3557f54-7f9b-439a-ace3-ef5dea2d46e3" />
+-  <a href="Shattered-Taiga-Spikes">Shattered Taiga Spikes</a> now use structures for the ice spikes, as vanilla Ice spikes no longer seem to generate in custom biomes. Also added a super tall variant <img width="100%" alt="Screenshot_20251019_132748" src="https://github.com/user-attachments/assets/e3557f54-7f9b-439a-ace3-ef5dea2d46e3" />
 - The Floating jungle will now generate on warm mountain peaks around the world, as opposed to before, where it was a very tall flat biome that would create a cliff face in jungles.
 - Unfortunately, due to the new world gen changes, the Netherlands can no longer be completely flat, and hills will generate, and the netherack generation below only goes down a few blocks now  :( <img width="100%" alt="Screenshot_20251019_133802" src="https://github.com/user-attachments/assets/eb7311e8-4054-40d9-8e5d-79f64b40afc0" />
 - Simmarly the mutated variant of the Netherlands also is not completely flat, which introduces blocky generation hills which may need addressing <img width="100%" alt="Screenshot_20251019_134336" src="https://github.com/user-attachments/assets/01d9f80f-eecc-40aa-963e-b37b0424f6bb" />
-- added A new biome, the Grand Oasis  <img width="100%" alt="Screenshot_20251019_134912" src="https://github.com/user-attachments/assets/efb0a0b4-82e4-43e1-a73c-52fd8d378771" />
+- added A new biome, the <a href="Grand-Oasis">Grand Oasis</a>  <img width="100%" alt="Screenshot_20251019_134912" src="https://github.com/user-attachments/assets/efb0a0b4-82e4-43e1-a73c-52fd8d378771" />
 - Added a new palm tree shape, and made a new palm leaves texture <img width="100%" alt="Screenshot_20251019_135144" src="https://github.com/user-attachments/assets/96bb0223-acbf-44ae-9649-f0fa1a2f70ea" />
 - Renamed Hopping Spore to Hoppleshroom
 

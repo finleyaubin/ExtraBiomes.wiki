@@ -1,6 +1,6 @@
 [Blocks](Blocks) › Other Blocks
 
-Blocks that don't belong to a larger set. Pebble piles are placed with the Pebble and <a href="Other-Items#mossy-pebble">Mossy Pebble</a> items; adding more of the same item to a pile grows it, up to three. Goo is a fluid that replaces surface water in the Mystic Forest and is carried in a Bucket of Goo.
+Blocks that don't belong to a larger set. Pebble piles are placed with the Pebble and <a href="Other-Items#mossy-pebble">Mossy Pebble</a> items; adding more of the same item to a pile grows it, up to three. Goo is a fluid that replaces surface water in the <a href="Mystic-Forest">Mystic Forest</a> and is carried in a Bucket of Goo.
 
 **Contents:** [Goo](#goo) · [Grass Stone](#grass-stone) · [Mossy Pebble Pile](#mossy-pebble-pile) · [Pebble Pile](#pebble-pile) · [Stick Pile](#stick-pile)
 

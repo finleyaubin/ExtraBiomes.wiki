@@ -48,9 +48,9 @@ None.
 
 | Biome | Group size | Weight | Through tag |
 |---|---:|---:|---|
-| Crimson Forest | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
-| Mushroom Fields | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
-| Warped Forest | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
+| <a href="https://minecraft.wiki/w/Crimson_Forest">Crimson Forest</a> | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
+| <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
+| <a href="https://minecraft.wiki/w/Warped_Forest">Warped Forest</a> | 1–5 | 35 | `#extrabiomes:spawns_hoppleshroom` |
 
 Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
 

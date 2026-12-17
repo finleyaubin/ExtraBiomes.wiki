@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/e95fa1db-a385-4aa9-8685-3cbee10705ab" width="100%" alt="Jellyfish">
 
-Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They come in 2 colours, pink and purple. Getting near one can cause it to sting you, and you can catch it in a <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, or click it with a glass bottle to get a bottle of jellyfish jam.
+Jellyfish spawn in <a href="Jellyfish-Fields">Jellyfish Fields</a>, and less commonly wash up on [beaches](https://minecraft.wiki/w/Beach). They come in 2 colours, pink and purple. Getting near one can cause it to sting you, and you can catch it in a <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, or click it with a glass bottle to get a bottle of jellyfish jam.
 
 ## Behaviour
 
@@ -52,8 +52,8 @@ Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They 
 
 | Biome | Group size | Weight | Through tag |
 |---|---:|---:|---|
-| Beach | 1 | 5 | `#minecraft:is_beach` |
-| Snowy Beach | 1 | 5 | `#minecraft:is_beach` |
+| <a href="https://minecraft.wiki/w/Beach">Beach</a> | 1 | 5 | `#minecraft:is_beach` |
+| <a href="https://minecraft.wiki/w/Snowy_Beach">Snowy Beach</a> | 1 | 5 | `#minecraft:is_beach` |
 
 Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
 

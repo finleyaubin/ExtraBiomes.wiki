@@ -6,10 +6,10 @@ Four variants of the desert temple, each generating in its own biome.
 
 | Temple | Biome | Frequency |
 |---|---|---|
-| Desert Bryce Temple | [Desert Bryce](Desert-Bryce) | One attempt per 32×32 chunks, at least 8 chunks apart |
-| Future Desert Temple | [Future Desert](Future-Desert) | One attempt per 32×32 chunks, at least 8 chunks apart |
-| Grand Oasis Temple | [Grand Oasis](Grand-Oasis) | One attempt per 32×32 chunks, at least 8 chunks apart |
-| Volcanic Moss Tundra Temple | [Volcanic Moss Tundra](Volcanic-Moss-Tundra) | One attempt per 32×32 chunks, at least 8 chunks apart |
+| <a href="Desert-Bryce">Desert Bryce</a> Temple | [Desert Bryce](Desert-Bryce) | One attempt per 32×32 chunks, at least 8 chunks apart |
+| <a href="Future-Desert">Future Desert</a> Temple | [Future Desert](Future-Desert) | One attempt per 32×32 chunks, at least 8 chunks apart |
+| <a href="Grand-Oasis">Grand Oasis</a> Temple | [Grand Oasis](Grand-Oasis) | One attempt per 32×32 chunks, at least 8 chunks apart |
+| <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a> Temple | [Volcanic Moss Tundra](Volcanic-Moss-Tundra) | One attempt per 32×32 chunks, at least 8 chunks apart |
 
 ## Desert Bryce Temple
 

@@ -12,11 +12,11 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 | Temperature | 2 |
 | Downfall | 0.5 |
 | Precipitation | No |
-| Fog colour | `#685f70` |
-| Foliage colour | `#3a2e14` |
-| Grass colour | `#5a3e1e` |
-| Sky colour | `#6eb1ff` |
-| Water colour | `#3f76e4` |
+| Fog colour | <img src="images/colors/685f70.png" width="12" height="12" alt=""> `#685f70` |
+| Foliage colour | <img src="images/colors/3a2e14.png" width="12" height="12" alt=""> `#3a2e14` |
+| Grass colour | <img src="images/colors/5a3e1e.png" width="12" height="12" alt=""> `#5a3e1e` |
+| Sky colour | <img src="images/colors/6eb1ff.png" width="12" height="12" alt=""> `#6eb1ff` |
+| Water colour | <img src="images/colors/3f76e4.png" width="12" height="12" alt=""> `#3f76e4` |
 
 ## Mob spawns
 
@@ -24,38 +24,38 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 35.7% |
-| Sheep | 4 | 12 | 17.1% |
-| Chicken | 4 | 10 | 14.3% |
-| Pig | 4 | 10 | 14.3% |
-| Cow | 4 | 8 | 11.4% |
-| Bat | 4 | 5 | 7.1% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 17.1% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 14.3% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 14.3% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 11.4% |
+| [Bat](https://minecraft.wiki/w/Bat) | 4 | 5 | 7.1% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 17.7% |
-| Skeleton | 4 | 100 | 17.7% |
-| Slime | 4 | 100 | 17.7% |
-| Spider | 4 | 100 | 17.7% |
-| Zombie | 4 | 95 | 16.8% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.7% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.7% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.7% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.7% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.8% |
 | [Harpy](Harpy) | 1 | 50 | 8.8% |
-| Enderman | 1–4 | 10 | 1.8% |
-| Witch | 1 | 5 | 0.9% |
-| Zombie Villager | 1 | 5 | 0.9% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.8% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -66,22 +66,62 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 - [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
 - [Stick piles](Plants-and-Ground-Cover#stick-piles)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Birch and oak trees](https://minecraft.wiki/w/Tree)
+- [Brown mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Clay patches](https://minecraft.wiki/w/Clay)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Flowers](https://minecraft.wiki/w/Flower)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Grass](https://minecraft.wiki/w/Short_Grass)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Gravel patches](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Mossy boulders](https://minecraft.wiki/w/Mossy_Cobblestone)
+- [Red mushrooms](https://minecraft.wiki/w/Mushroom)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Sand patches](https://minecraft.wiki/w/Sand)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
+- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Biome tags
 
-- `#c:is_dead`
-- `#c:is_dry/overworld`
-- `#c:is_hot/overworld`
-- `#c:is_sparse_vegetation/overworld`
-- `#c:is_spooky`
-- `#extrabiomes:gets_boulders`
-- `#extrabiomes:gets_stick_piles`
-- `#minecraft:has_structure/mineshaft`
-- `#minecraft:has_structure/ruined_portal_standard`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_forest`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_warm_variant_frogs`
+- [`#c:is_dead`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_dry/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_hot/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_sparse_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_spooky`](https://wiki.fabricmc.net/community:common_tags)
+- [`#extrabiomes:gets_boulders`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:gets_stick_piles`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
+- [`#minecraft:has_structure/ruined_portal_standard`](https://minecraft.wiki/w/Ruined_Portal)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_forest`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

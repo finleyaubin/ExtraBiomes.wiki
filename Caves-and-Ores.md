@@ -37,7 +37,7 @@ Snow pillars rising from cave floors and basalt pillars hanging from cave ceilin
 
 ## Netherrack underground
 
-The ground under The Netherlands is netherrack. These add blobs of basalt and blackstone to it, and basalt pillars in its caves.
+The ground under <a href="The-Netherlands">The Netherlands</a> is netherrack. These add blobs of basalt and blackstone to it, and basalt pillars in its caves.
 
 **Generates in:** [The Netherlands](The-Netherlands), [The Netherlands Mutated](The-Netherlands-Mutated)
 
@@ -50,7 +50,7 @@ The ground under The Netherlands is netherrack. These add blobs of basalt and bl
 
 ## Netherrack ores
 
-Coal, copper, diamond, emerald, gold, iron, lapis, quartz and redstone ore, all generating in the netherrack under The Netherlands.
+Coal, copper, diamond, emerald, gold, iron, lapis, quartz and redstone ore, all generating in the netherrack under <a href="The-Netherlands">The Netherlands</a>.
 
 **Generates in:** [The Netherlands](The-Netherlands), [The Netherlands Mutated](The-Netherlands-Mutated)
 

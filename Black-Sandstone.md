@@ -1,6 +1,6 @@
 [Blocks](Blocks) › <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a>
 
-<a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> falls like regular sand. It covers the surface of the Volcanic Moss Tundra, with <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> underneath, and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> comes in the same kinds of variants as vanilla sandstone.
+<a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> falls like regular sand. It covers the surface of the <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>, with <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> underneath, and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> comes in the same kinds of variants as vanilla sandstone.
 
 **Contents:** [Sand and full blocks](#sand-and-full-blocks) · [Slabs, stairs and walls](#slabs,-stairs-and-walls) · [Crafting](#crafting) · [Other recipes using these blocks](#other-recipes-using-these-blocks)
 

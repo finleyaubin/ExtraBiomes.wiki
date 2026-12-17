@@ -2,7 +2,7 @@
 
 ![Glacier](https://github.com/user-attachments/assets/00ea95fb-e94e-4706-946e-1d13ae3be8b2)
 
-The glacier is an extremely deep block of ice stretching from the top of the glacier which is the height of your average hill all the way down to bedrock, with the lower layers containing Ice Caves where Lapis has a higher chance of spawning.
+The glacier is an extremely deep block of ice stretching from the top of the glacier which is the height of your average hill all the way down to bedrock, with the lower layers containing <a href="https://minecraft.wiki/w/Ice_Caves">Ice Caves</a> where Lapis has a higher chance of spawning.
 
 ### On the surface
 
@@ -22,11 +22,11 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 | Temperature | 0.3 |
 | Downfall | 1 |
 | Precipitation | Yes |
-| Fog colour | `#c0d8ff` |
-| Foliage colour | `#60a0b0` |
-| Grass colour | `#80b0c0` |
-| Sky colour | `#7fa1ff` |
-| Water colour | `#9ee6ff` |
+| Fog colour | <img src="images/colors/c0d8ff.png" width="12" height="12" alt=""> `#c0d8ff` |
+| Foliage colour | <img src="images/colors/60a0b0.png" width="12" height="12" alt=""> `#60a0b0` |
+| Grass colour | <img src="images/colors/80b0c0.png" width="12" height="12" alt=""> `#80b0c0` |
+| Sky colour | <img src="images/colors/7fa1ff.png" width="12" height="12" alt=""> `#7fa1ff` |
+| Water colour | <img src="images/colors/9ee6ff.png" width="12" height="12" alt=""> `#9ee6ff` |
 
 ## Mob spawns
 
@@ -34,39 +34,39 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Bat | 8 | 10 | 100.0% |
+| [Bat](https://minecraft.wiki/w/Bat) | 8 | 10 | 100.0% |
 
 ### Creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
 | [Worm](Worm) | 1–3 | 25 | 37.9% |
-| Sheep | 4 | 12 | 18.2% |
-| Chicken | 4 | 10 | 15.2% |
-| Pig | 4 | 10 | 15.2% |
-| Cow | 4 | 8 | 12.1% |
-| Polar Bear | 1–2 | 1 | 1.5% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 18.2% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 15.2% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 15.2% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 12.1% |
+| [Polar Bear](https://minecraft.wiki/w/Polar_Bear) | 1–2 | 1 | 1.5% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Creeper | 4 | 100 | 16.3% |
-| Skeleton | 4 | 100 | 16.3% |
-| Slime | 4 | 100 | 16.3% |
-| Spider | 4 | 100 | 16.3% |
-| Zombie | 4 | 95 | 15.4% |
-| Frostbite | 4 | 50 | 8.1% |
+| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 16.3% |
+| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 16.3% |
+| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 16.3% |
+| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 16.3% |
+| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 15.4% |
+| [Frostbite](https://minecraft.wiki/w/Frostbite) | 4 | 50 | 8.1% |
 | [Harpy](Harpy) | 1 | 50 | 8.1% |
-| Enderman | 1–4 | 10 | 1.6% |
-| Witch | 1 | 5 | 0.8% |
-| Zombie Villager | 1 | 5 | 0.8% |
+| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.6% |
+| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.8% |
+| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.8% |
 
 ### Underground water creature
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Glow Squid | 4–6 | 10 | 100.0% |
+| [Glow Squid](https://minecraft.wiki/w/Glow_Squid) | 4–6 | 10 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -84,20 +84,51 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 - [Moraines](Rocks-and-Pillars#moraines)
 - [Snow drifts](Ice-and-Snow#snow-drifts)
 
+## Vanilla features
+
+- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
+- [Andesite](https://minecraft.wiki/w/Andesite)
+- [Blue ice](https://minecraft.wiki/w/Blue_Ice)
+- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
+- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
+- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
+- [Diorite](https://minecraft.wiki/w/Diorite)
+- [Dirt](https://minecraft.wiki/w/Dirt)
+- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
+- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
+- [Granite](https://minecraft.wiki/w/Granite)
+- [Gravel](https://minecraft.wiki/w/Gravel)
+- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
+- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
+- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
+- [Lava springs](https://minecraft.wiki/w/Spring)
+- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
+- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
+- [Snow and ice cover](https://minecraft.wiki/w/Snow)
+- [Tuff](https://minecraft.wiki/w/Tuff)
+- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
+- [Water springs](https://minecraft.wiki/w/Spring)
+
+## Vanilla structures
+
+- [Igloo](https://minecraft.wiki/w/Igloo)
+- [Stronghold](https://minecraft.wiki/w/Stronghold)
+- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+
 ## Biome tags
 
-- `#c:is_cold/overworld`
-- `#c:is_icy`
-- `#c:is_snowy`
-- `#c:is_sparse_vegetation/overworld`
-- `#minecraft:has_structure/igloo`
-- `#minecraft:has_structure/stronghold`
-- `#minecraft:has_structure/trial_chambers`
-- `#minecraft:is_overworld`
-- `#minecraft:spawns_cold_variant_frogs`
-- `#minecraft:spawns_cold_variants_underground`
-- `#minecraft:spawns_snow_foxes`
-- `#minecraft:spawns_white_rabbits`
+- [`#c:is_cold/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_icy`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_snowy`](https://wiki.fabricmc.net/community:common_tags)
+- [`#c:is_sparse_vegetation/overworld`](https://wiki.fabricmc.net/community:common_tags)
+- [`#minecraft:has_structure/igloo`](https://minecraft.wiki/w/Igloo)
+- [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
+- [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
+- [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variants_underground`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_snow_foxes`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

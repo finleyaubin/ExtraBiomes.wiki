@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/e34a1293-ae86-485e-900b-a15aaeed3ab7" width="100%" alt="Giant Tortoise">
 
-The giant tortoise is a very tough mob to encounter, especially in the early game, so be careful when in the jungles. It attacks by charging into you, using its sharp shell to do damage.
+The giant tortoise is a very tough mob to encounter, especially in the early game, so be careful when in the [jungles](https://minecraft.wiki/w/Jungle). It attacks by charging into you, using its sharp shell to do damage.
 
 ## Behaviour
 
@@ -52,9 +52,9 @@ The giant tortoise is a very tough mob to encounter, especially in the early gam
 
 | Biome | Group size | Weight | Through tag |
 |---|---:|---:|---|
-| Bamboo Jungle | 1–2 | 15 | `#minecraft:is_jungle` |
-| Jungle | 1–2 | 15 | `#minecraft:is_jungle` |
-| Sparse Jungle | 1–2 | 15 | `#minecraft:is_jungle` |
+| <a href="https://minecraft.wiki/w/Bamboo_Jungle">Bamboo Jungle</a> | 1–2 | 15 | `#minecraft:is_jungle` |
+| <a href="https://minecraft.wiki/w/Jungle">Jungle</a> | 1–2 | 15 | `#minecraft:is_jungle` |
+| <a href="https://minecraft.wiki/w/Sparse_Jungle">Sparse Jungle</a> | 1–2 | 15 | `#minecraft:is_jungle` |
 
 Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
 
