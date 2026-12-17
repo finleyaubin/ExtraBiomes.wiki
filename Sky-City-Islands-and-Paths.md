@@ -113,17 +113,3 @@ The islands, paths and decorations that make up a [Sky City](Sky-City).
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/structures/sky_city-paths-roundabout-south-front-right.png" width="260" alt="Sky City Roundabout, front right"></td><td align="center"><img src="images/structures/sky_city-paths-roundabout-south-back-left.png" width="260" alt="Sky City Roundabout, back left"></td><td align="center"><img src="images/structures/sky_city-paths-roundabout-south-spin.png" width="260" alt="Sky City Roundabout, rotating"></td></tr>
 </table>
-
-## Sky Door (closed)
-
-<table>
-<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/sky_city-sky_door_close-south-front-right.png" width="260" alt="Sky Door (closed), front right"></td><td align="center"><img src="images/structures/sky_city-sky_door_close-south-back-left.png" width="260" alt="Sky Door (closed), back left"></td><td align="center"><img src="images/structures/sky_city-sky_door_close-south-spin.png" width="260" alt="Sky Door (closed), rotating"></td></tr>
-</table>
-
-## Sky Door (open)
-
-<table>
-<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
-<tr><td align="center"><img src="images/structures/sky_city-sky_door_open-south-front-right.png" width="260" alt="Sky Door (open), front right"></td><td align="center"><img src="images/structures/sky_city-sky_door_open-south-back-left.png" width="260" alt="Sky Door (open), back left"></td><td align="center"><img src="images/structures/sky_city-sky_door_open-south-spin.png" width="260" alt="Sky Door (open), rotating"></td></tr>
-</table>
