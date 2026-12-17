@@ -118,5 +118,18 @@ These frozen mountain biomes were once mesa plateau's but as glacial erosion wor
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Cold Mesa Plateau was first added to the Bedrock addon as a frozen mountain biome. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2025-10-10 | Bedrock | Fixed: Cold Mesa Plateau was made to generate in the world again. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 2025-10-10 | Bedrock | Changed: Its ground changed from sand to red sand, and it now takes over part of the ice plains and snowy slopes. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 2026-07-09 | Bedrock | Changed: Cold Mesa Plateau now spawns on mountain peaks (Bedrock 3.0.0). | [Bedrock 3.0.0](Bedrock-3.0#300) |
+| 2026-07-19 | Java | Ported: Cold Mesa Plateau was first set up in the Java edition as an unfinished version. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 2026-07-21 | Java | Changed: Its fog changed to a pale icy blue. | [`44ac56c6d`](https://github.com/finleyaubin/ExtraBiomes/commit/44ac56c6d) |
+| 2026-08-09 | Java | Changed: Its sky colour was changed to match vanilla's sky colours. | [`af367bb49`](https://github.com/finleyaubin/ExtraBiomes/commit/af367bb49) |
+| 2026-10-20 | Java | Ported: Cold Mesa Plateau arrived in the Java edition in version 3.10.0 as the eroded mountain form of the <a href="Cold-Mesa">Cold Mesa</a>. | [Java 3.10.0](Java-3.10#3100) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

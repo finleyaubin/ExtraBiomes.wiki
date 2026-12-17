@@ -136,5 +136,21 @@ The taiga spikes biome is a variation of the [ice spikes](https://minecraft.wiki
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The Taiga Spikes biome was added to the Bedrock version as a snowy taiga with tall ice spikes. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2024-04-22 | Java | Ported: Taiga Spikes was started for the Java version, with ice spikes in a snowy taiga. | [`d9abd0faf`](https://github.com/finleyaubin/ExtraBiomes/commit/d9abd0faf) |
+| 2025-10-18 | Bedrock | Changed: The ice spikes in Taiga Spikes are now built from fixed structures, because the vanilla ice spike feature no longer generates in custom biomes. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`09e4e388f`](https://github.com/finleyaubin/ExtraBiomes/commit/09e4e388f) |
+| 2026-09-08 | Java | Added: Villages can now generate in Taiga Spikes. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-11 | Bedrock | Added: Villages can now spawn in Taiga Spikes on Bedrock too. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 2026-09-21 | Java | Added: Ten new snow drifts, including tall spires, now generate in Taiga Spikes. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) · [`ea34b82fb`](https://github.com/finleyaubin/ExtraBiomes/commit/ea34b82fb) |
+| 2026-09-30 | Bedrock | Added: Snow drifts now generate in Taiga Spikes on Bedrock, at the same rarity as Java. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`8702096e5`](https://github.com/finleyaubin/ExtraBiomes/commit/8702096e5) |
+| 2026-10-05 | Java | Changed: Taiga Spikes covers more terrain, so it turns up more widely. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-11-29 | Java | Added: Igloos can now generate in Taiga Spikes. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 2026-12-12 | Java | Added: Cows, pigs and chickens here now spawn with a cold coat, and wolves are chestnut-coloured. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`c9017fbb4`](https://github.com/finleyaubin/ExtraBiomes/commit/c9017fbb4) |
+| 2026-12-13 | Java | Added: Taiga Spikes gained icicles that hang from overhangs, short icicles on the surface and ice crystals scattered across the ground (Minecraft 26.4 only). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`052ea07a5`](https://github.com/finleyaubin/ExtraBiomes/commit/052ea07a5) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

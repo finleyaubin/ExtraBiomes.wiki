@@ -136,5 +136,19 @@ This biome is a [jungle](https://minecraft.wiki/w/Jungle) with gigantic pillars 
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Jungle Pillars first appeared in the Bedrock version as a jungle with towering stone pillars. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2025-09-02 | Bedrock | Fixed: Jungle Pillars generated in Bedrock worlds again, using the newer world generation system. | [`5bbe7655e`](https://github.com/finleyaubin/ExtraBiomes/commit/5bbe7655e) |
+| 2026-07-19 | Java | Ported: Jungle Pillars was ported to the Java version of the mod. | [Java 3.10.0](Java-3.10#3100) · [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 2026-08-20 | Java | Fixed: Jungle Pillars was rarely found in new worlds because the <a href="Fungle-Jungle">Fungle Jungle</a> biome was taking up its space; it now generates reliably. | [`b1212a914`](https://github.com/finleyaubin/ExtraBiomes/commit/b1212a914) |
+| 2026-08-28 | Java | Changed: The stone pillars are capped with grass, so jungle trees and plants can grow on top of them. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 2026-08-28 | Java | Changed: The stone pillars are sunk into the ground instead of sitting on top of it. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 2026-09-08 | Java | Added: The pillars gained weathering: mixed stone colours, moss, vines, grass patches and the occasional sapling, bamboo, azalea or fern growing on their exposed faces. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`3722afd8a`](https://github.com/finleyaubin/ExtraBiomes/commit/3722afd8a) |
+| 2026-09-11 | Bedrock | Added: The pillars gained the same weathered look as the Java version. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 2026-11-29 | Java | Changed: Jungle Pillars is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

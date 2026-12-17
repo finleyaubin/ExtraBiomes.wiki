@@ -121,3 +121,17 @@ A windmill. If the Create mod is installed, a variant with a working Create wind
 | [Moorlands](Moorlands) | One attempt per 32×32 chunks, at least 8 chunks apart |
 
 Windmills keep their distance from villages.
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Windmills were added to <a href="The-Netherlands">The Netherlands</a> in the Bedrock edition. | [`975e8cd4b`](https://github.com/finleyaubin/ExtraBiomes/commit/975e8cd4b) |
+| 2026-07-09 | Bedrock | Fixed: Fixed a Bedrock bug where the windmill had a duplicate internal identifier. | [Bedrock 3.0.0](Bedrock-3.0#300) |
+| 2026-07-24 | Java | Ported: The windmill was brought over to the Java edition in <a href="The-Netherlands">The Netherlands</a>. | [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
+| 2026-07-28 | Java | Changed: The Java windmill was updated. | [`01e15eba6`](https://github.com/finleyaubin/ExtraBiomes/commit/01e15eba6) |
+| 2026-08-23 | Java | Fixed: Windmills no longer float over uneven ground; they now sit on the terrain. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-27 | Java | Added: With Create installed, <a href="The-Netherlands">The Netherlands</a> generates a working Create-powered windmill instead of the plain one. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`e28d8721d`](https://github.com/finleyaubin/ExtraBiomes/commit/e28d8721d) |
+| 2026-08-29 | Java | Fixed: Fixed windmills being missing their chest loot. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`043f1ef48`](https://github.com/finleyaubin/ExtraBiomes/commit/043f1ef48) |
+| 2026-09-01 | Java | Fixed: In the Create version, belts and other moving parts downstream of the windmill's bearing now spin instead of staying frozen. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`424de4396`](https://github.com/finleyaubin/ExtraBiomes/commit/424de4396) |
+| 2026-10-20 | Java | Added: Windmills in <a href="The-Netherlands">The Netherlands</a> reached Java players in the 3.10.0 release, with moving parts when Create is installed. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |

@@ -338,3 +338,19 @@ ExtraBiomes has no crafting recipe for the <a href="Sky-Wood-Set#signs-and-shelv
 </table>
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#signs-and-shelves">Sky Shelf</a></sub>
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Sky Leaves first appeared in the Bedrock addon, along with the rest of the Sky wood set. | [`0d9596f98`](https://github.com/finleyaubin/ExtraBiomes/commit/0d9596f98) |
+| 2023-10-08 | Java | Ported: <a href="Sky-Wood-Set#tree-logs-and-wood">Sky Log</a>, <a href="Sky-Wood-Set#building-blocks">Sky Planks</a> and <a href="Sky-Wood-Set#doors-and-redstone">Sky Door</a> first came to the Java mod with the rest of the Sky wood set. | [`19f330810`](https://github.com/finleyaubin/ExtraBiomes/commit/19f330810) |
+| 2025-09-16 | Bedrock | Changed: <a href="Sky-Wood-Set#tree-logs-and-wood">Sky Wood</a> was reworked to the new Bedrock block format and now works fully, including waterlogging. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`0d019b98a`](https://github.com/finleyaubin/ExtraBiomes/commit/0d019b98a) |
+| 2026-09-02 | Java | Added: <a href="Boats#sky-boat">Sky Boat</a> and <a href="Boats#sky-chest-boat">Sky Chest Boat</a> were added to the Java mod. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 2026-10-01 | Bedrock | Changed: Sky Leaves on the satellite clouds now decay when their trunk is cut. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`7b39f5cb5`](https://github.com/finleyaubin/ExtraBiomes/commit/7b39f5cb5) |
+| 2026-10-01 | Java | Changed: Sky Leaves now decay naturally when their trunk is cut, and Sky trees grow on more flat clouds. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`30e8cc87f`](https://github.com/finleyaubin/ExtraBiomes/commit/30e8cc87f) |
+| 2026-10-20 | Java | Added: <a href="Sky-Wood-Set#signs-and-shelves">Sky Sign</a> and <a href="Sky-Wood-Set#signs-and-shelves">Sky Hanging Sign</a> are now part of the full Sky wood set in ExtraBiomes 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+| 2026-10-28 | Java | Added: <a href="Sky-Wood-Set#signs-and-shelves">Sky Shelf</a> was added to the Java mod and works like a vanilla shelf. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`30a82b99b`](https://github.com/finleyaubin/ExtraBiomes/commit/30a82b99b) |
+| 2026-10-28 | Java | Changed: <a href="Sky-Wood-Set#doors-and-redstone">Sky Door</a> and the other Sky wood textures have more contrast, so the grain stands out better. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`a670979fb`](https://github.com/finleyaubin/ExtraBiomes/commit/a670979fb) |
+| 2026-11-17 | Java | Removed: <a href="Sky-Wood-Set#signs-and-shelves">Sky Shelf</a> was removed from the Java 1.21.1 build, because that version has no shelves. | [`634bee12d`](https://github.com/finleyaubin/ExtraBiomes/commit/634bee12d) |
+| 2026-11-28 | Java | Changed: <a href="Sky-Wood-Set#tree-logs-and-wood">Sky Sapling</a>'s growth check now covers a smaller area, so it is easier to farm. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`603330699`](https://github.com/finleyaubin/ExtraBiomes/commit/603330699) |

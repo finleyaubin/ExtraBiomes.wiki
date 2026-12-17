@@ -74,5 +74,19 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 
 See [Recipes](Recipes) for how to make them.
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Tree Frogs were added to the Bedrock version, hopping around and dropping frog's legs when they are killed. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2026-07-30 | Java | Ported: Tree Frogs were brought over to the Java version of the mod. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 2026-08-22 | Java | Added: Tree Frogs appeared in the first beta of the Java 3.10 release, each with its own spawn egg. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) |
+| 2026-08-22 | Java | Fixed: Tree Frogs stopped losing health every time they landed from a hop; long falls still hurt them. | [`0b56236b1`](https://github.com/finleyaubin/ExtraBiomes/commit/0b56236b1) |
+| 2026-08-24 | Java | Fixed: Tree Frog hopping was fixed in the 3.10 beta 3 update after play testing. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 2026-08-28 | Java | Changed: Tree Frogs now spawn in whichever biomes are tagged as swamp or jungle, so biomes from other mods with those tags get them too. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 2026-09-23 | Bedrock | Changed: The Tree Frog spawn egg got its own picture in the Bedrock version. | [`1e094fd80`](https://github.com/finleyaubin/ExtraBiomes/commit/1e094fd80) |
+| 2026-11-15 | Java | Changed: Tree Frogs swim with a breaststroke in the 3.20.0 beta 1 update, surging forward with each kick instead of leaping off the water's surface. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`226d44335`](https://github.com/finleyaubin/ExtraBiomes/commit/226d44335) |
+| 2026-11-15 | Java | Changed: Tree Frogs can now hop out of water in the 3.20.0 beta 1 update, instead of just bobbing in place. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`00b4fa2f1`](https://github.com/finleyaubin/ExtraBiomes/commit/00b4fa2f1) |
+
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

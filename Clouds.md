@@ -29,6 +29,23 @@ A dash under *Found in* means the block doesn't generate naturally.
 <tr><td><a href="Clouds#dense-cloud"><img src="images/icons/extrabiomes-dense_cloud_stairs.png" width="48" alt="Dense Cloud Stairs" title="Dense Cloud Stairs"></a></td><td><b><a href="Clouds#dense-cloud">Dense Cloud Stairs</a></b><br><sub><code>extrabiomes:dense_cloud_stairs</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Clouds#dense-cloud">Dense Cloud Stairs</a></td><td>No</td></tr>
 </table>
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> is added to the Bedrock version as a block that is mined from Sky Cities. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2023-09-04 | Java | Ported: <a href="Clouds#dense-cloud">Dense Cloud</a> arrives in the Java version of the mod. | [`063bc8bb6`](https://github.com/finleyaubin/ExtraBiomes/commit/063bc8bb6) |
+| 2025-09-01 | Bedrock | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> now breaks a player's fall, giving a soft landing with a brief slow-falling effect. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`07441ea82`](https://github.com/finleyaubin/ExtraBiomes/commit/07441ea82) |
+| 2026-07-09 | Bedrock | Fixed: Fixed an error at the top or bottom of the world caused by the slow-falling effect of <a href="Clouds#dense-cloud">Dense Cloud</a>. | [Bedrock 3.0.0-beta-4](Bedrock-3.0#300-beta-4) · [`5f8643fc5`](https://github.com/finleyaubin/ExtraBiomes/commit/5f8643fc5) |
+| 2026-08-24 | Java | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> is now translucent to light instead of blocking it fully. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`57cc6a696`](https://github.com/finleyaubin/ExtraBiomes/commit/57cc6a696) |
+| 2026-09-30 | Bedrock | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> is now slightly translucent and matches <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a>. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`d497355e7`](https://github.com/finleyaubin/ExtraBiomes/commit/d497355e7) |
+| 2026-10-01 | Bedrock | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> slabs and stairs are added, used to round off the Sky City clouds. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`161eac0fe`](https://github.com/finleyaubin/ExtraBiomes/commit/161eac0fe) |
+| 2026-10-01 | Java | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> slabs and stairs are added to Java, used to round off the Sky City clouds. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`15726fef5`](https://github.com/finleyaubin/ExtraBiomes/commit/15726fef5) |
+| 2026-10-05 | Java | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> can be grown in Java with a magma, water and blue ice farm that buds new cloud outward. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`50f7e7db4`](https://github.com/finleyaubin/ExtraBiomes/commit/50f7e7db4) |
+| 2026-10-10 | Bedrock | Added: <a href="Clouds#dense-cloud">Dense Cloud</a> can be grown in Bedrock with a magma, water and blue ice farm that buds new cloud outward. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
+| 2026-12-13 | Java | Changed: <a href="Clouds#dense-cloud">Dense Cloud</a> now floats in Create Aeronautics, at half the strength of levitite. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`ce65e7964`](https://github.com/finleyaubin/ExtraBiomes/commit/ce65e7964) |
+
+
 ## Dense Cloud Bricks
 
 <table>
@@ -37,6 +54,16 @@ A dash under *Found in* means the block doesn't generate naturally.
 <tr><td><a href="Clouds#dense-cloud-bricks"><img src="images/icons/extrabiomes-dense_cloud_brick_slab.png" width="48" alt="Dense Cloud Brick Slab" title="Dense Cloud Brick Slab"></a></td><td><b><a href="Clouds#dense-cloud-bricks">Dense Cloud Brick Slab</a></b><br><sub><code>extrabiomes:dense_cloud_brick_slab</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick Slab</a> (2 from a double slab)</td><td>No</td></tr>
 <tr><td><a href="Clouds#dense-cloud-bricks"><img src="images/icons/extrabiomes-dense_cloud_brick_stairs.png" width="48" alt="Dense Cloud Brick Stairs" title="Dense Cloud Brick Stairs"></a></td><td><b><a href="Clouds#dense-cloud-bricks">Dense Cloud Brick Stairs</a></b><br><sub><code>extrabiomes:dense_cloud_brick_stairs</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick Stairs</a></td><td>No</td></tr>
 </table>
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2023-09-11 | Java | Ported: <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> arrives in the Java version of the mod. | [`91a045687`](https://github.com/finleyaubin/ExtraBiomes/commit/91a045687) |
+| 2025-10-03 | Bedrock | Fixed: Fixed <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> slabs and stairs. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`afed28ea6`](https://github.com/finleyaubin/ExtraBiomes/commit/afed28ea6) |
+| 2026-08-24 | Java | Changed: <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> and its slabs and stairs are now translucent to light instead of blocking it fully. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`57cc6a696`](https://github.com/finleyaubin/ExtraBiomes/commit/57cc6a696) |
+| 2026-09-30 | Bedrock | Changed: <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> and its slabs and stairs are now slightly translucent and match <a href="Clouds#dense-cloud">Dense Cloud</a>. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`d497355e7`](https://github.com/finleyaubin/ExtraBiomes/commit/d497355e7) |
+
 
 ## Crafting
 

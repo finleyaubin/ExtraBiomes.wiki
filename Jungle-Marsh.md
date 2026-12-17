@@ -135,5 +135,21 @@ the jungle marsh is a swamp-like biome found inside [jungles](https://minecraft.
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Jungle Marsh was added to the Bedrock edition as a swampy biome found inside jungles. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2023-06-14 | Bedrock | Changed: Jungle Marsh was updated to work with Minecraft 1.20 on Bedrock. | [`977b049ae`](https://github.com/finleyaubin/ExtraBiomes/commit/977b049ae) |
+| 2025-10-10 | Bedrock | Changed: Jungle Marsh was rebuilt on the newer biome setup used by the Bedrock version of the mod. | [`304606dd5`](https://github.com/finleyaubin/ExtraBiomes/commit/304606dd5) |
+| 2026-07-05 | Bedrock | Changed: Farm animals and frogs that spawn in Jungle Marsh now use the warm-climate looks, like vanilla jungles. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 2026-07-19 | Java | Ported: Jungle Marsh was brought over to the Java edition as an early version that still needed its features and tuning. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 2026-08-23 | Java | Fixed: Fixed a game-crashing problem that could happen when Jungle Marsh and vanilla <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a> generated together. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`bff125362`](https://github.com/finleyaubin/ExtraBiomes/commit/bff125362) |
+| 2026-10-05 | Java | Changed: Jungle Marsh now covers more terrain, so it is wider. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-10-08 | Java | Changed: Jungle Marsh was moved back into the rarer group of biomes, so it turns up less often. | [`60891589e`](https://github.com/finleyaubin/ExtraBiomes/commit/60891589e) |
+| 2026-10-20 | Java | Added: Jungle Marsh was included in the Java 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) |
+| 2026-11-29 | Java | Added: Jungle temples can now generate in Jungle Marsh. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
+| 2026-11-30 | Java | Changed: Jungle Marsh is a little smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`58ad2b712`](https://github.com/finleyaubin/ExtraBiomes/commit/58ad2b712) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

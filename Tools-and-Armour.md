@@ -37,6 +37,17 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 - Wearing it gives a player Water Breathing II and Jump Boost II.
 - It can also be worn by wolves, which get the same two effects.
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2026-08-05 | Java | Ported: Wolves can wear <a href="Tools-and-Armour#frog-helmet">Frog Helmets</a> in the Java edition too. | [`0dff2840b`](https://github.com/finleyaubin/ExtraBiomes/commit/0dff2840b) |
+| 2026-08-26 | Java | Changed: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> now wears out with use instead of lasting forever. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`42954d4af`](https://github.com/finleyaubin/ExtraBiomes/commit/42954d4af) |
+| 2026-10-03 | Java | Changed: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> can now be crafted in the Java edition, using the same recipe as Bedrock. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) · [`a36d888cc`](https://github.com/finleyaubin/ExtraBiomes/commit/a36d888cc) |
+| 2026-10-20 | Java | Ported: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
+
 ## Razor Feather
 
 <a href="Tools-and-Armour#razor-feather"><img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"></a>
@@ -58,6 +69,16 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 Crafting or smelting:
 
 - <a href="Tools-and-Armour#diamond-razor-feather"><img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"></a> <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a>
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Tools-and-Armour#razor-feather">Razor Feather</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-28 | Bedrock | Fixed: Fixed the <a href="Tools-and-Armour#razor-feather">Razor Feather</a> item in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`5b38ee3c0`](https://github.com/finleyaubin/ExtraBiomes/commit/5b38ee3c0) |
+| 2026-08-23 | Java | Added: <a href="Tools-and-Armour#razor-feather">Razor Feathers</a> can be crafted in the Java edition. | [`8cd0b021b`](https://github.com/finleyaubin/ExtraBiomes/commit/8cd0b021b) |
+| 2026-10-20 | Java | Ported: The <a href="Tools-and-Armour#razor-feather">Razor Feather</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
 
 ## Diamond Razor Feather
 
@@ -88,6 +109,17 @@ Crafting or smelting:
 
 - <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a> <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a>
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-28 | Bedrock | Fixed: Fixed the <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> item in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`5b38ee3c0`](https://github.com/finleyaubin/ExtraBiomes/commit/5b38ee3c0) |
+| 2026-08-28 | Java | Added: The <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> can be crafted in the Java edition from three <a href="Tools-and-Armour#razor-feather">Razor Feathers</a> and a Diamond. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`2566f3564`](https://github.com/finleyaubin/ExtraBiomes/commit/2566f3564) |
+| 2026-09-08 | Java | Changed: Rare and epic Sky City chests can now contain <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feathers</a>. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-10-20 | Java | Ported: The <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feather</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
+
 ## Netherite Razor Feather
 
 <a href="Tools-and-Armour#netherite-razor-feather"><img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"></a>
@@ -114,6 +146,17 @@ Crafting or smelting:
 - Right-click to throw it. A feather thrown by a player drops as an item where it lands or hits, so it can be picked up again.
 - The item is fire resistant.
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-28 | Bedrock | Fixed: Fixed the <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> item in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`5b38ee3c0`](https://github.com/finleyaubin/ExtraBiomes/commit/5b38ee3c0) |
+| 2026-08-28 | Java | Added: The <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> can be crafted in the Java edition from eight <a href="Tools-and-Armour#diamond-razor-feather">Diamond Razor Feathers</a> and a <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`2566f3564`](https://github.com/finleyaubin/ExtraBiomes/commit/2566f3564) |
+| 2026-09-08 | Java | Changed: Rare and epic Sky City chests can now contain <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feathers</a>. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-10-20 | Java | Ported: The <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feather</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
+
 ## Bait
 
 <a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a>
@@ -137,6 +180,18 @@ Crafting or smelting:
 
 - Right-click to throw it. Once it lands (or settles on the surface of water) it acts as a decoy for [Piranha](Piranha)s, losing durability as it's bitten or hit.
 - Sneak and right-click a landed bait with an empty hand to pick it back up with its remaining durability.
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Bait was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-23 | Bedrock | Fixed: Fixed thrown Bait in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`0a5301dfb`](https://github.com/finleyaubin/ExtraBiomes/commit/0a5301dfb) |
+| 2026-08-26 | Java | Changed: Landed Bait can be picked up and thrown again, keeping whatever health it had left. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`cf702e545`](https://github.com/finleyaubin/ExtraBiomes/commit/cf702e545) |
+| 2026-08-28 | Java | Changed: Thrown Bait now falls properly and floats at the water's surface, and landed Bait can be attacked, so it works as a decoy for Piranhas. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 2026-09-12 | Bedrock | Changed: Bait now lasts much longer, with 300 health instead of 90, and its damage bar matches what is left. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`f15ef36c6`](https://github.com/finleyaubin/ExtraBiomes/commit/f15ef36c6) |
+| 2026-10-20 | Java | Ported: Bait came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
 
 ## Jellyfishing Net
 
@@ -163,6 +218,16 @@ Crafting or smelting:
 
 - Right-click a [Jellyfish](Jellyfish) to catch it.
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-27 | Bedrock | Fixed: Fixed the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`38b0e0696`](https://github.com/finleyaubin/ExtraBiomes/commit/38b0e0696) |
+| 2026-10-03 | Java | Changed: The <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> can now be crafted in the Java edition, using the same recipe as Bedrock. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) · [`a36d888cc`](https://github.com/finleyaubin/ExtraBiomes/commit/a36d888cc) |
+| 2026-10-20 | Java | Ported: The <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+
+
 ## Jellyfish In A Jellyfishing Net
 
 <a href="Tools-and-Armour#jellyfish-in-a-jellyfishing-net"><img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"></a>
@@ -179,3 +244,12 @@ Crafting or smelting:
 ### Used for
 
 - Right-click a block to release the jellyfish. You get the empty net back.
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: A Jellyfish caught in a <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> was added to the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2025-10-27 | Bedrock | Fixed: Fixed catching and releasing Jellyfish with the net in the Bedrock edition. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`38b0e0696`](https://github.com/finleyaubin/ExtraBiomes/commit/38b0e0696) |
+| 2026-10-20 | Java | Ported: Catching Jellyfish in a <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+

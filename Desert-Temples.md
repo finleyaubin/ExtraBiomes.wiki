@@ -105,6 +105,13 @@ Four variants of the desert temple, each generating in its own biome.
 
 <img width="100%" alt="The Desert Bryce Temple in game" src="https://github.com/user-attachments/assets/5e96d710-0b3a-4993-b621-9a269adce460">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-23 | Java | Added: Added with 4 towers instead of vanilla's 2, covered in dripstone spikes. Its chests hold pointed dripstone, dripstone blocks, mud bricks, clay balls, raw copper, amethyst shards and pottery sherds. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+
+
 ## Future Desert Temple
 
 <table>
@@ -206,6 +213,13 @@ Four variants of the desert temple, each generating in its own biome.
 
 <img width="100%" alt="The Future Desert Temple in game" src="https://github.com/user-attachments/assets/0c5d120c-84ec-4dcb-9421-c8631486a003">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-23 | Java | Added: Added with a quartz and light grey look, lit with sea lanterns. Its chests hold redstone, repeaters, comparators, glowstone dust, copper ingots, clocks, spyglasses, ender pearls and rarely netherite scrap. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+
+
 ## Grand Oasis Temple
 
 <table>
@@ -300,6 +314,13 @@ Four variants of the desert temple, each generating in its own biome.
 </details>
 
 <img width="100%" alt="The Grand Oasis Temple in game" src="https://github.com/user-attachments/assets/fde6b914-ce63-4ed8-8359-86c3fe0a6aa0">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-23 | Java | Added: Added as a red sandstone temple with a water pool at the back inside. Its chests hold palm saplings, melon seeds, sugar cane, cactus, lily pads, sea pickles, pufferfish, lapis lazuli, nautilus shells and rarely a <a href="https://minecraft.wiki/w/Heart_of_the_Sea">Heart of the Sea</a>. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+
 
 ## Volcanic Moss Tundra Temple
 
@@ -397,3 +418,17 @@ Four variants of the desert temple, each generating in its own biome.
 </details>
 
 <img width="100%" alt="The Volcanic Moss Tundra Temple in game" src="https://github.com/user-attachments/assets/d89b432f-4e2d-4917-b81f-e28501427d54">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-23 | Java | Added: Added as a black sandstone temple with moss and a moss carpet on the floor inside. Its chests hold blackstone, obsidian, flint, coal, magma cream, blaze powder, fire charges, moss blocks, pebbles, mossy pebbles and rarely netherite scrap. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-23 | Java | Added: Four desert temples were added, one for each desert-like biome: <a href="Desert-Bryce">Desert Bryce</a>, <a href="Future-Desert">Future Desert</a>, <a href="Grand-Oasis">Grand Oasis</a> and <a href="Volcanic-Moss-Tundra">Volcanic Moss Tundra</a>. Each has its own extra chest loot on top of the normal desert pyramid loot. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+| 2026-11-30 | Java | Ported: The desert temples were carried back to older Java versions, from 1.20.1 up to 26.2, in the same update. | [`aec71fe3a`](https://github.com/finleyaubin/ExtraBiomes/commit/aec71fe3a) |

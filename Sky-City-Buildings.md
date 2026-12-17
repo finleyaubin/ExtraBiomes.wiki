@@ -179,3 +179,15 @@ The five buildings that generate in a [Sky City](Sky-City).
 | <a href="https://minecraft.wiki/w/Golden_Sword"><img src="https://raw.githubusercontent.com/YozakuraStudios/MCBVanillaResourcePack/d3107c994d7acb0a26d32f09d163356ae7fe3a45/textures/items/gold_sword.png" width="16" alt="" title="Golden Sword"></a> <a href="https://minecraft.wiki/w/Golden_Sword">Golden Sword</a> | 1 | 12.5% |
 
 </details>
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-05-15 | Bedrock | Added: Sky City House, Sky Chalet, Sky City Tower 1 and Sky City Tower 2 were added to Bedrock Edition as part of the reworked Sky City. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`1a9ffd902`](https://github.com/finleyaubin/ExtraBiomes/commit/1a9ffd902) |
+| 2026-07-22 | Java | Ported: Sky City House, Sky Chalet, Sky City Tower 1 and Sky City Tower 2 were ported to Java Edition. | [`cc15d51f4`](https://github.com/finleyaubin/ExtraBiomes/commit/cc15d51f4) |
+| 2026-08-29 | Java | Fixed: Several Sky City buildings were missing their chest loot, and now their chests are filled. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) |
+| 2026-09-08 | Java | Changed: Sky City chests were reworked so that a chest can no longer fill up with only gold nuggets, and rare and epic chests can now hold diamond and netherite razor feathers, golden apples, enchanted books and totems. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-08 | Java | Fixed: On Java Edition, stairs and trapdoors in the Sky City houses and towers were fixed. | [`a4f4bd8f7`](https://github.com/finleyaubin/ExtraBiomes/commit/a4f4bd8f7) |
+| 2026-10-05 | Java | Added: The Cloud Condenser was added to Java Edition as a new Sky City building, with a magma-heated water tank, blue ice above it, and a lectern book that explains the <a href="Clouds#dense-cloud">Dense Cloud</a> farm. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`52fb50c9c`](https://github.com/finleyaubin/ExtraBiomes/commit/52fb50c9c) |
+| 2026-10-10 | Bedrock | Added: The Cloud Condenser was added to Bedrock Edition as a new Sky City building, matching the Java version. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |

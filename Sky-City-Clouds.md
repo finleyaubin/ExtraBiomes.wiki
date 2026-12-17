@@ -526,3 +526,18 @@ The cloud formations that a [Sky City](Sky-City) is built on and surrounded by.
 <tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
 <tr><td align="center"><img src="images/structures/sky_city-clouds-tower_2_2-south-front-right.png" width="260" alt="Sky City Cloud 75, front right"></td><td align="center"><img src="images/structures/sky_city-clouds-tower_2_2-south-back-left.png" width="260" alt="Sky City Cloud 75, back left"></td><td align="center"><img src="images/structures/sky_city-clouds-tower_2_2-south-spin.png" width="260" alt="Sky City Cloud 75, rotating"></td></tr>
 </table>
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-07-02 | Bedrock | Added: Every Sky City piece now comes with cloud formations attached, with three cloud variants per piece. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`a62c0e35f`](https://github.com/finleyaubin/ExtraBiomes/commit/a62c0e35f) |
+| 2026-07-02 | Bedrock | Changed: The old separate cloud islands were removed, so the city and its clouds can no longer drift out of sync. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`a62c0e35f`](https://github.com/finleyaubin/ExtraBiomes/commit/a62c0e35f) |
+| 2026-07-02 | Bedrock | Changed: The clouds were made bushier. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`28854696e`](https://github.com/finleyaubin/ExtraBiomes/commit/28854696e) |
+| 2026-07-03 | Bedrock | Changed: The clouds now line up along the city's paths, and new path shapes were added. | [`b2a82ea39`](https://github.com/finleyaubin/ExtraBiomes/commit/b2a82ea39) |
+| 2026-08-28 | Java | Ported: The floating Sky City and its clouds were ported to Java. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) |
+| 2026-10-01 | Bedrock | Changed: The clouds were rebuilt to be soft, lumpy and spread out, with rounded undersides and smaller cloudlets beside them (3.1.0 beta 4). | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`d36c39b1e`](https://github.com/finleyaubin/ExtraBiomes/commit/d36c39b1e) |
+| 2026-10-01 | Bedrock | Added: New cloud types were added: cumulus, streak, mammatus and tower clouds, low cloud banks and rain-streak clouds, with fuzzy edges, hanging threads and springs on the island sides (3.1.0 beta 4). | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`c5184dd7b`](https://github.com/finleyaubin/ExtraBiomes/commit/c5184dd7b) |
+| 2026-10-01 | Java | Changed: The clouds under the Sky City were redone to look more natural, with rounded lobes under the streets and larger clouds off to one side (3.10.0 beta 9). | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`914472319`](https://github.com/finleyaubin/ExtraBiomes/commit/914472319) |
+| 2026-10-01 | Java | Changed: Sky trees now grow on some of the flat cloud between the paths and on the small cloudlets (3.10.0 beta 9). | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`8b9923673`](https://github.com/finleyaubin/ExtraBiomes/commit/8b9923673) |
+| 2026-10-01 | Java | Added: Cloud edges became fuzzier, some clouds hang thin threads, and rain streaks and long low cloud banks were added (3.10.0 beta 9). | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`a38d1a841`](https://github.com/finleyaubin/ExtraBiomes/commit/a38d1a841) |

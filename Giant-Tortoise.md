@@ -70,5 +70,19 @@ Spawns are assigned by biome tag, so biomes from other mods in the same tags get
 |:---:|---|---|
 | <img src="images/icons/extrabiomes-giant_tortoise_spawn_egg.png" width="48" alt="Giant Tortoise Spawn Egg" title="Giant Tortoise Spawn Egg"> | Giant Tortoise Spawn Egg | `extrabiomes:giant_tortoise_spawn_egg` |
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The giant tortoise first appeared in the Bedrock addon. | [`4bb9556e7`](https://github.com/finleyaubin/ExtraBiomes/commit/4bb9556e7) |
+| 2026-07-07 | Bedrock | Fixed: Giant tortoises now grow up and breed correctly in the Bedrock version (Bedrock 3.0.0). | [Bedrock 3.0.0](Bedrock-3.0#300) · [`f8abc0990`](https://github.com/finleyaubin/ExtraBiomes/commit/f8abc0990) |
+| 2026-07-30 | Java | Ported: The giant tortoise was ported to the Java version as a hostile mob that drops scutes (Java 3.10.0 beta 1). | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 2026-08-02 | Java | Changed: The Java giant tortoise got a reworked charge attack and new animations. | [`3ed54d249`](https://github.com/finleyaubin/ExtraBiomes/commit/3ed54d249) |
+| 2026-08-03 | Java | Fixed: Fixed the Java giant tortoise's charge and the way its shell rolls (Java 3.10.0 beta 3). | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`22a45fca5`](https://github.com/finleyaubin/ExtraBiomes/commit/22a45fca5) |
+| 2026-08-22 | Java | Changed: On Java, giant tortoises now attack iron golems, snow golems and wardens on sight, and take 2,000 times the damage from lightning. | [`83b9fc9e1`](https://github.com/finleyaubin/ExtraBiomes/commit/83b9fc9e1) |
+| 2026-08-22 | Java | Fixed: Fixed giant tortoises spawning incorrectly in jungles on Fabric. | [`710d7ad35`](https://github.com/finleyaubin/ExtraBiomes/commit/710d7ad35) |
+| 2026-09-21 | Java | Changed: Giant tortoise spawn eggs in the Java version now use their own artwork. | [`f088a7218`](https://github.com/finleyaubin/ExtraBiomes/commit/f088a7218) |
+| 2026-10-01 | Bedrock | Changed: Giant tortoise spawn eggs in the Bedrock version now use the same custom artwork as Java. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
+
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

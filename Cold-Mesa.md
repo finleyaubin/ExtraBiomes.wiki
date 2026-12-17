@@ -118,5 +118,16 @@ Ever wondered what would happen to a [mesa biome](https://minecraft.wiki/w/Badla
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Cold Mesa was added to the Bedrock addon as a frozen version of the mesa biome. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2025-10-10 | Bedrock | Fixed: Cold Mesa was made to generate in the world again, along with the other mesa variants. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 2026-08-28 | Java | Ported: Cold Mesa was ported to the Java edition in its first beta release, as one of the first 26 biomes. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) |
+| 2026-09-21 | Java | Added: Ten new snow drifts were added to Cold Mesa, along with the Glacier and <a href="Taiga-Spikes">Taiga Spikes</a>. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) |
+| 2026-09-30 | Bedrock | Added: Snow drifts now generate on Cold Mesa at the same rarity as the Java edition. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`8702096e5`](https://github.com/finleyaubin/ExtraBiomes/commit/8702096e5) |
+| 2026-12-12 | Java | Changed: Cows, pigs and chickens on Cold Mesa now spawn with a mix of cold and warm coats. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

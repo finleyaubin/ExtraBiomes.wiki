@@ -118,5 +118,16 @@ This is a sub-biome to the [deep dark](https://minecraft.wiki/w/Deep_Dark), wher
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-07-04 | Bedrock | Added: Deep Dark Green was added: an underground variant of the <a href="https://minecraft.wiki/w/Deep_Dark">Deep Dark</a> where the sculk has spread into a jungle, so ancient cities and jungle features can appear together. | [Bedrock 3.0.0-beta-4](Bedrock-3.0#300-beta-4) · [`a15f2e8de`](https://github.com/finleyaubin/ExtraBiomes/commit/a15f2e8de) |
+| 2026-07-19 | Java | Ported: Deep Dark Green was first brought over to the Java version as a basic biome, which was still missing most of its features. | [Java 3.10.0](Java-3.10#3100) · [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 2026-07-21 | Java | Changed: Deep Dark Green's colours and biome tags were updated while it was being ported to Java. | [`44ac56c6d`](https://github.com/finleyaubin/ExtraBiomes/commit/44ac56c6d) |
+| 2026-10-08 | Java | Changed: Deep Dark Green became much rarer underground, because it was showing up too often in play. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`a6ba8f8c8`](https://github.com/finleyaubin/ExtraBiomes/commit/a6ba8f8c8) |
+| 2026-11-28 | Java | Fixed: Ancient cities can now generate in Deep Dark Green itself, rather than only spilling in from the neighbouring <a href="https://minecraft.wiki/w/Deep_Dark">Deep Dark</a>. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
+| 2026-12-13 | Java | Changed: Cows, pigs and chickens in Deep Dark Green now spawn with a mix of cold and warm coats. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

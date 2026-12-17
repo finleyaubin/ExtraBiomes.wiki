@@ -45,6 +45,23 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
+
 ## Blue Mushroom
 
 <table align="right" width="300">
@@ -85,6 +102,23 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
 
 ## Cyan Mushroom
 
@@ -127,6 +161,23 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
+
 ## Glow Mushroom
 
 <table align="right" width="300">
@@ -167,6 +218,24 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-08-28 | Java | Fixed: Fixed the missing inventory icon of the small glow mushroom. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
 
 ## Green Mushroom
 
@@ -209,6 +278,23 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
+
 ## Orange Mushroom
 
 <table align="right" width="300">
@@ -249,6 +335,23 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
 
 ## Purple Mushroom
 
@@ -291,6 +394,23 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
+
 ## White Mushroom
 
 <table align="right" width="300">
@@ -332,6 +452,23 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+
+
 ## Yellow Mushroom
 
 <table align="right" width="300">
@@ -372,3 +509,20 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Added to the Bedrock version, with its own small mushroom and huge mushroom. | [`733af3fda`](https://github.com/finleyaubin/ExtraBiomes/commit/733af3fda) |
+| 2025-08-29 | Bedrock | Fixed: Fixed the drops of the huge mushroom block: with Silk Touch you get the block, otherwise you can get the small mushroom. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`eb067dd4d`](https://github.com/finleyaubin/ExtraBiomes/commit/eb067dd4d) |
+| 2026-08-09 | Java | Changed: Huge mushrooms now check they have room, so they no longer pile up on top of each other. | [`484cb0c49`](https://github.com/finleyaubin/ExtraBiomes/commit/484cb0c49) |
+| 2026-08-23 | Java | Changed: The huge mushroom colours were rebalanced against the vanilla red and brown ones so the new colours show up better in <a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a> and <a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a>. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`25cee38fb`](https://github.com/finleyaubin/ExtraBiomes/commit/25cee38fb) |
+| 2026-08-28 | Java | Changed: Huge mushroom blocks now only drop themselves with Silk Touch; otherwise they can drop the matching small mushroom, like vanilla mushroom blocks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-09-08 | Java | Fixed: The coloured small mushrooms now spawn in the world, including underground and on mycelium, instead of only the plain vanilla kind. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 2026-09-08 | Java | Fixed: Fixed a crash when huge mushrooms were placed while Ars Nouveau was installed alongside the mod. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-11 | Bedrock | Changed: The small mushroom's clickable outline now matches its shape instead of filling a whole block. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`e11a05e75`](https://github.com/finleyaubin/ExtraBiomes/commit/e11a05e75) |
+| 2026-09-29 | Java | Fixed: Mushrooms now appear in every mushroom biome they belong to, instead of being left out of some. | [`25c13936a`](https://github.com/finleyaubin/ExtraBiomes/commit/25c13936a) |
+| 2026-10-03 | Java | Changed: Huge mushroom blocks now show the pore texture on sides that touched another block, like vanilla mushroom blocks. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-20 | Java | Ported: The huge coloured mushrooms arrived in the Java version with its first official release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) |
+

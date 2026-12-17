@@ -175,5 +175,22 @@ the floating jungle is a [jungle](https://minecraft.wiki/w/Jungle) biome found a
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The Floating Jungle biome was added to the Bedrock version. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2026-07-09 | Bedrock | Changed: Floating Jungle now grows on warm mountain peaks all over the world, instead of as a very tall flat biome that cut a cliff into jungles. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) |
+| 2026-07-19 | Java | Ported: The Floating Jungle came to Java Edition as an early first version that still needed a lot of tuning. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 2026-08-24 | Java | Fixed: Floating Jungle now spawns on the mountain peaks instead of over flat ground, and it grows jungle trees, which had been missing. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 2026-09-30 | Java | Changed: The Floating Jungle was overhauled on Java with sky islands, giant log canopy bridges, an overgrown ruin, a temple island and colossal jungle trees. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`a4f8a5990`](https://github.com/finleyaubin/ExtraBiomes/commit/a4f8a5990) |
+| 2026-09-30 | Bedrock | Added: Sky islands now float above the Floating Jungle, in single-island and archipelago shapes. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`d6b30f5bb`](https://github.com/finleyaubin/ExtraBiomes/commit/d6b30f5bb) |
+| 2026-09-30 | Bedrock | Added: A rare floating island in the Floating Jungle carries a vanilla jungle temple, with its traps and loot chests. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`2b5e91913`](https://github.com/finleyaubin/ExtraBiomes/commit/2b5e91913) |
+| 2026-09-30 | Bedrock | Added: Colossal jungle trees, 100 to 130 blocks tall, now rise from the Floating Jungle peaks. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`599e579d8`](https://github.com/finleyaubin/ExtraBiomes/commit/599e579d8) |
+| 2026-10-01 | Bedrock | Fixed: Fixed a bug where Floating Jungle structures were cut off on Bedrock. | [`1e0f83954`](https://github.com/finleyaubin/ExtraBiomes/commit/1e0f83954) |
+| 2026-10-02 | Java | Ported: Floating Jungle was brought to Java versions from Minecraft 1.20.2 up to 26.2. | [`f36a6c92f`](https://github.com/finleyaubin/ExtraBiomes/commit/f36a6c92f) |
+| 2026-10-03 | Java | Fixed: Leaves on the Floating Jungle's giant trees now decay when their logs are removed, instead of staying forever. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-05 | Java | Changed: Floating Jungle now generates over a much wider area, so it is no longer almost impossible to find. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

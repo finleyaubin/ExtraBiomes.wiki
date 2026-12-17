@@ -130,5 +130,22 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 - [`#minecraft:spawns_snow_foxes`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The Glacier was first added to the Bedrock version: a deep block of ice with snow drifts on top. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2026-07-24 | Java | Ported: The Glacier was ported to the Java version. | [Java 3.10.0](Java-3.10#3100) · [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
+| 2026-09-22 | Java | Added: Ten new snow drifts were added to the Glacier in the Java version, including rare spires 40 and 150 blocks tall, the tallest with a reward chest on top. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) · [`31562c681`](https://github.com/finleyaubin/ExtraBiomes/commit/31562c681) |
+| 2026-09-30 | Java | Changed: The Glacier got a full overhaul in the Java version, above and below the ice: geothermal caves with basalt-lined lava, meltwater streams with geysers, deep erosion shafts and clearer pale blue water. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`d89f5b019`](https://github.com/finleyaubin/ExtraBiomes/commit/d89f5b019) |
+| 2026-09-30 | Bedrock | Ported: The Java Glacier overhaul came to the Bedrock version, with geothermal caves, meltwater streams, clearer water, ice-sealed chests and snow golems that spawn in the caves. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`c271b36f1`](https://github.com/finleyaubin/ExtraBiomes/commit/c271b36f1) |
+| 2026-09-30 | Bedrock | Added: The full set of Java's snow drifts was added to the Bedrock version in the Glacier, <a href="Cold-Mesa">Cold Mesa</a> and <a href="Taiga-Spikes">Taiga Spikes</a>. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`82688cd61`](https://github.com/finleyaubin/ExtraBiomes/commit/82688cd61) |
+| 2026-10-04 | Java | Fixed: Fixed a world generation crash caused by Glacier ponds and pools in the Java version. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) · [`4dccb58a8`](https://github.com/finleyaubin/ExtraBiomes/commit/4dccb58a8) |
+| 2026-10-08 | Java | Changed: The Glacier became much bigger but turns up less often in the Java version, and it got its own Frozen Biome Weight setting. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`7f4633a5d`](https://github.com/finleyaubin/ExtraBiomes/commit/7f4633a5d) |
+| 2026-10-10 | Bedrock | Changed: Meltwater streams in the Glacier now run through ice-lined trenches in the Bedrock version. | [`e8816f15a`](https://github.com/finleyaubin/ExtraBiomes/commit/e8816f15a) |
+| 2026-12-13 | Java | Added: Igloos now generate in the Glacier in the Java version, and the biome is about a quarter smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`86d8cbdf3`](https://github.com/finleyaubin/ExtraBiomes/commit/86d8cbdf3) |
+| 2026-12-13 | Java | Added: Clusters of icicles and ice crystals grew in the Glacier's caves, and frostbite began spawning there in Minecraft 26.4. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`052ea07a5`](https://github.com/finleyaubin/ExtraBiomes/commit/052ea07a5) |
+| 2026-12-13 | Java | Changed: Cows, pigs and chickens in the Glacier can now spawn with a cold coat in the Java version. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`12e03cc00`](https://github.com/finleyaubin/ExtraBiomes/commit/12e03cc00) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

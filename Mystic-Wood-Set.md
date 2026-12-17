@@ -206,3 +206,20 @@ ExtraBiomes has no crafting recipe for the <a href="Mystic-Wood-Set#signs-and-sh
 </table>
 
 <sub>5× <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a></sub>
+
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: The <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Wood</a> set first appeared in the Bedrock edition with the <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Log</a>, Mystic Leaves, <a href="Mystic-Wood-Set#doors-and-redstone">Mystic Door</a> and <a href="Mystic-Wood-Set#building-blocks">Mystic Fence</a>. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
+| 2023-09-24 | Java | Ported: Work began on the Java edition's <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Wood</a> set, starting with the <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Log</a> and Mystic Leaves textures. | [`adf63e4d3`](https://github.com/finleyaubin/ExtraBiomes/commit/adf63e4d3) |
+| 2025-09-16 | Bedrock | Changed: The <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Wood</a> set was reworked so its blocks work properly in the Bedrock edition, including waterlogging. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`0d019b98a`](https://github.com/finleyaubin/ExtraBiomes/commit/0d019b98a) |
+| 2026-08-21 | Java | Fixed: Mystic Leaves now drop their <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Sapling</a> instead of dropping themselves. | [`6d7166a7c`](https://github.com/finleyaubin/ExtraBiomes/commit/6d7166a7c) |
+| 2026-08-27 | Java | Changed: Mystic trees now generate with an improved trunk shape in the Java edition. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`04fd47e29`](https://github.com/finleyaubin/ExtraBiomes/commit/04fd47e29) |
+| 2026-09-02 | Java | Added: <a href="Boats#mystic-boat">Mystic Boat</a> and <a href="Boats#mystic-chest-boat">Mystic Chest Boat</a> were added to the Java edition. | [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 2026-09-11 | Bedrock | Removed: The <a href="Mystic-Wood-Set#signs-and-shelves">Mystic Sign</a> and <a href="Mystic-Wood-Set#signs-and-shelves">Mystic Hanging Sign</a> were removed from the Bedrock edition, leaving them Java only. | [`9fbf267e2`](https://github.com/finleyaubin/ExtraBiomes/commit/9fbf267e2) |
+| 2026-10-01 | Bedrock | Changed: Snow now passes through Mystic blocks the same way it passes through dense cloud blocks. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) |
+| 2026-10-05 | Java | Fixed: Axes now strip Mystic logs and wood on the newest NeoForge versions. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-10-20 | Java | Added: The Java edition's <a href="Mystic-Wood-Set#tree-logs-and-wood">Mystic Wood</a> set was completed with stripped logs, doors, signs, hanging signs and boats. | [Java 3.10.0](Java-3.10#3100) |
+| 2026-10-28 | Java | Added: The <a href="Mystic-Wood-Set#signs-and-shelves">Mystic Shelf</a> was added to the Java edition and works like a vanilla shelf. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`30a82b99b`](https://github.com/finleyaubin/ExtraBiomes/commit/30a82b99b) |
+| 2026-11-17 | Java | Ported: The <a href="Mystic-Wood-Set#signs-and-shelves">Mystic Shelf</a> was ported to Minecraft 1.21.10 in the Java edition. | [`118462dd2`](https://github.com/finleyaubin/ExtraBiomes/commit/118462dd2) |

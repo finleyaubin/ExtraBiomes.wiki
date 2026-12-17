@@ -32,6 +32,21 @@ Crafting or smelting:
 
 <img src="https://github.com/user-attachments/assets/85f679bc-4291-4e40-ae0d-84da57de3a6a" width="100%" alt="A worm farm built around composters">
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Worms were added to the Bedrock addon, with their own model and an item form. | [`4bb9556e7`](https://github.com/finleyaubin/ExtraBiomes/commit/4bb9556e7) |
+| 2026-07-30 | Java | Ported: Worms were brought over to the Java mod. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 2026-08-22 | Java | Changed: A worm item can be right-clicked against a block to place a worm into the world, the same way a spawn egg works. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`82d01e741`](https://github.com/finleyaubin/ExtraBiomes/commit/82d01e741) |
+| 2026-08-28 | Java | Changed: Worms appear more often in rain, are rare in clear weather and always appear in thunderstorms. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 2026-09-09 | Java | Changed: Shift-right-clicking a worm picks it up as an item, and a renamed worm keeps its name. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`c26f2f779`](https://github.com/finleyaubin/ExtraBiomes/commit/c26f2f779) |
+| 2026-09-12 | Bedrock | Changed: Worms can be shift-clicked to pick them up as an item and keep their name, and the item places a worm again. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`f15ef36c6`](https://github.com/finleyaubin/ExtraBiomes/commit/f15ef36c6) |
+| 2026-10-03 | Java | Added: Two worms in a composter with compost breed, and the new worm drops out of the bottom. Worm items can be put straight into a composter. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-10 | Bedrock | Added: Two worms in a composter with compost breed, and the new worm drops out of the composter. Worm items can be put straight into a composter. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
+| 2026-11-16 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
+
+
 ## Bucket Of Goo
 
 <a href="Other-Items#bucket-of-goo"><img src="images/icons/extrabiomes-bucket_of_goo.png" width="48" alt="Bucket Of Goo" title="Bucket Of Goo"></a>
@@ -44,6 +59,13 @@ Crafting or smelting:
 ### How to get it
 
 - Use an empty bucket on goo, which generates in [Mystic Forest](Mystic-Forest).
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-08-28 | Java | Added: The Bucket of Goo was added to the Java mod, with an advancement for collecting one. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+
 
 ## Pebble
 
@@ -75,6 +97,21 @@ Crafting or smelting:
 
 - <a href="https://minecraft.wiki/w/Cobblestone"><img src="images/icons/minecraft-cobblestone.png" width="48" alt="Cobblestone" title="Cobblestone"></a> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Pebbles were added to the Bedrock addon as small, medium and large stones you can place on the ground. | [`4bb9556e7`](https://github.com/finleyaubin/ExtraBiomes/commit/4bb9556e7) |
+| 2025-10-23 | Bedrock | Fixed: Throwing pebbles works again in the Bedrock addon. | [`0a5301dfb`](https://github.com/finleyaubin/ExtraBiomes/commit/0a5301dfb) |
+| 2026-07-24 | Java | Ported: Pebbles were brought over to the Java mod. | [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
+| 2026-08-28 | Java | Changed: Pebbles can be crafted from Cobblestone, and turned back into Cobblestone. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 2026-08-29 | Java | Fixed: Breaking a pebble block now drops the pebble. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
+| 2026-09-12 | Bedrock | Changed: Small, medium and large pebbles each have their own selection size, and placing a pebble uses up exactly one from the stack. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
+| 2026-10-03 | Java | Changed: Throwing a pebble needs a short charge: hold right-click and release, like a bow. Releasing early keeps the pebble. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-05 | Java | Fixed: Placing a pebble no longer wipes out redstone, levers and other small blocks, and pebbles no longer replace tree trunks in the world. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-11-29 | Java | Changed: Pebbles can be found as extra loot in chests. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+
+
 ## Mossy Pebble
 
 <a href="Other-Items#mossy-pebble"><img src="images/icons/extrabiomes-mossy_pebble.png" width="48" alt="Mossy Pebble" title="Mossy Pebble"></a>
@@ -103,3 +140,15 @@ Crafting or smelting:
 Crafting or smelting:
 
 - <a href="https://minecraft.wiki/w/Mossy_Cobblestone"><img src="images/icons/minecraft-mossy_cobblestone.png" width="48" alt="Mossy Cobblestone" title="Mossy Cobblestone"></a> <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>
+
+### History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2025-10-23 | Bedrock | Fixed: Throwing mossy pebbles works again in the Bedrock addon. | [`0a5301dfb`](https://github.com/finleyaubin/ExtraBiomes/commit/0a5301dfb) |
+| 2026-07-24 | Java | Ported: Mossy pebbles were brought over to the Java mod. | [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
+| 2026-08-28 | Java | Changed: Puckoos can be tamed by feeding them a mossy pebble, as on Bedrock. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 2026-08-29 | Java | Fixed: Breaking a mossy pebble block now drops the mossy pebble. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
+| 2026-09-12 | Bedrock | Changed: Puckoos actively seek out nearby mossy pebbles before eating them, and eat them reliably once they arrive. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
+| 2026-11-29 | Java | Changed: Mossy pebbles can be found as extra loot in chests. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+

@@ -72,5 +72,22 @@ Nothing. This mob has no loot table.
 
 See [Recipes](Recipes) for how to make them.
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Jellyfish were added to the Bedrock addon, along with the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the Bottle of Jellyfish Jam. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 2026-07-09 | Bedrock | Fixed: Fixed bugs with the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the Bottle of Jellyfish Jam. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) |
+| 2026-07-17 | Bedrock | Changed: Jellyfish that end up on land now shrivel and turn grey instead of dying, can be brought back by putting them in water, and can wash up on beaches. | [Bedrock 3.1.0-beta-1](Bedrock-3.1#310-beta-1) · [`7a4852f5e`](https://github.com/finleyaubin/ExtraBiomes/commit/7a4852f5e) |
+| 2026-08-28 | Java | Ported: Jellyfish came to the Java mod in version 3.10.0 beta 1, alongside the other ported mobs. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) |
+| 2026-09-08 | Java | Changed: On beaches, jellyfish now wash up onto the sand instead of appearing in the water, and no longer take drowning damage while stranded there. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 2026-09-10 | Bedrock | Changed: Jellyfish no longer spawn on stony shores. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`60fc8c793`](https://github.com/finleyaubin/ExtraBiomes/commit/60fc8c793) |
+| 2026-10-03 | Java | Changed: Jellyfish now actually spawn in <a href="Jellyfish-Fields">Jellyfish Fields</a>, in the same numbers as piranhas, and stay rare on beaches. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-05 | Java | Changed: Jellyfish on beaches now only appear between heights 62 and 64, and within 5 blocks of water, instead of anywhere on the sand. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-10-10 | Bedrock | Changed: Jellyfish on beaches only appear between heights 62 and 64, so they wash up at the water's edge. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
+| 2026-10-12 | Java | Fixed: Fixed jellyfish drowning; a bug had made them die after washing up on beaches, and they can breathe underwater again. | [Java 3.10.0-beta-12](Java-3.10#3100-beta-12) · [`aff6127cc`](https://github.com/finleyaubin/ExtraBiomes/commit/aff6127cc) |
+| 2026-10-26 | Java | Changed: Jellyfish Jam now cures poison instead of giving it to you, matching Bedrock. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`2048f5f8c`](https://github.com/finleyaubin/ExtraBiomes/commit/2048f5f8c) |
+| 2026-10-27 | Java | Changed: A jellyfish can't be milked again for 30 seconds after it has been milked, matching Bedrock, and a bottle used during that wait no longer fills with water. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`2b5d26722`](https://github.com/finleyaubin/ExtraBiomes/commit/2b5d26722) |
+
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

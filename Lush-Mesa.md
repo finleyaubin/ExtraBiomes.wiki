@@ -137,5 +137,18 @@ When a [mesa](https://minecraft.wiki/w/Badlands) becomes humid enough to support
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Lush Mesa first appeared in the Bedrock version, a mesa where jungle plants spread over its lower sections. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2024-01-29 | Java | Ported: Lush Mesa arrived in the Java version and began generating in the world for the first time. | [`756aa770a`](https://github.com/finleyaubin/ExtraBiomes/commit/756aa770a) |
+| 2024-03-12 | Java | Fixed: Lush Mesa was made to work properly in the Java version. | [`59883c81f`](https://github.com/finleyaubin/ExtraBiomes/commit/59883c81f) |
+| 2024-04-15 | Java | Changed: The colours of Lush Mesa were adjusted in the Java version. | [`22a315a70`](https://github.com/finleyaubin/ExtraBiomes/commit/22a315a70) |
+| 2026-09-27 | Java | Changed: The fog over Lush Mesa was changed so it looks like the Bedrock version. | [`0779affab`](https://github.com/finleyaubin/ExtraBiomes/commit/0779affab) |
+| 2026-09-28 | Java | Changed: The flowers on Lush Mesa were switched to the warm-climate flower set. | [`25f16bc6a`](https://github.com/finleyaubin/ExtraBiomes/commit/25f16bc6a) |
+| 2026-11-29 | Java | Fixed: Lush Mesa was barely generating before. It is now much more common in the world. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 2026-11-30 | Java | Fixed: Grass no longer grows underwater at the edges of Lush Mesa. The floor there is now gravel. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`ade4e609e`](https://github.com/finleyaubin/ExtraBiomes/commit/ade4e609e) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

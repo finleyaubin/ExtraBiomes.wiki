@@ -138,5 +138,17 @@ Larch Forest is a cool forest of larch trees that generates on some of the mount
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2026-11-10 | Java | Added: The Larch Forest biome was added to the Java mod in version 3.20.0 Beta 1. It grows on the cold mountain slopes where vanilla Groves would appear, but it is not frozen. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`9856e125e`](https://github.com/finleyaubin/ExtraBiomes/commit/9856e125e) |
+| 2026-11-10 | Java | Added: Larch leaves change colour depending on where they grow: the biome's temperature decides whether they are gold or green, so the forest blends from one colour into the other. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`9856e125e`](https://github.com/finleyaubin/ExtraBiomes/commit/9856e125e) |
+| 2026-11-17 | Java | Ported: The Larch Forest was adapted to Minecraft 26.1.2. | [`20a954678`](https://github.com/finleyaubin/ExtraBiomes/commit/20a954678) |
+| 2026-11-29 | Java | Fixed: Fixed podzol, mud, coarse dirt and mycelium patches appearing underwater in the Larch Forest. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 2026-11-30 | Java | Added: Pillager outposts, abandoned camps and trail ruins now generate in the Larch Forest. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`58ad2b712`](https://github.com/finleyaubin/ExtraBiomes/commit/58ad2b712) |
+| 2026-12-12 | Java | Changed: Cows, pigs and chickens in the Larch Forest now spawn with a cold coat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 2026-12-12 | Java | Changed: Wolves in the Larch Forest now have their own snowy coat instead of the default pale wolf. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`a48cbbdcb`](https://github.com/finleyaubin/ExtraBiomes/commit/a48cbbdcb) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

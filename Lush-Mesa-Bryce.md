@@ -138,5 +138,17 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Lush Mesa Bryce was added to the Bedrock edition as a lush mesa variant. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2026-07-05 | Bedrock | Changed: Jungle-biome mobs can now spawn in this biome in the Bedrock edition. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 2026-08-07 | Java | Ported: The Bryce pillars from the Bedrock version were copied over to this biome in the Java edition. | [`6cee1ae63`](https://github.com/finleyaubin/ExtraBiomes/commit/6cee1ae63) |
+| 2026-08-07 | Java | Changed: Bryce pillars became less common in this biome and the other Bryce biomes. | [`9b6f1cf65`](https://github.com/finleyaubin/ExtraBiomes/commit/9b6f1cf65) |
+| 2026-08-28 | Java | Changed: The Bryce pillars were reworked to form sturdier, better-shaped spires. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`ccde2fee1`](https://github.com/finleyaubin/ExtraBiomes/commit/ccde2fee1) |
+| 2026-10-20 | Java | Ported: Lush Mesa Bryce arrived in the Java edition in version 3.10.0 as a lush mesa with Bryce pillars. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 2026-11-30 | Java | Changed: In version 3.20.0 Beta 2 this biome was made bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

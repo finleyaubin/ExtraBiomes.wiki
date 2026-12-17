@@ -123,5 +123,21 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:water_on_map_outlines`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
+## History
+
+| Date | Edition | Change | Source |
+|---|---|---|---|
+| 2022-11-03 | Bedrock | Added: Jellyfish Fields was added to the Bedrock addon as an ocean biome where jellyfish live. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 2026-08-28 | Java | Ported: Jellyfish Fields arrived in the first Java Edition beta for Minecraft 1.20.1, with a mossy sea floor, custom coral structures and sea pickles. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) |
+| 2026-08-28 | Java | Changed: Coral structures only generate where enough of their footprint is underwater. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 2026-09-02 | Java | Changed: The coral no longer covers the whole sea floor; it is now scattered much more thinly. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
+| 2026-09-21 | Java | Fixed: Grass no longer grows on the cave floors underneath Jellyfish Fields. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) |
+| 2026-09-21 | Java | Changed: <a href="Other-Blocks#grass-stone">Grass Stone</a> now forms the sea floor wherever there is no moss. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) |
+| 2026-10-03 | Java | Fixed: Jellyfish now actually spawn in Jellyfish Fields. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 2026-10-05 | Java | Changed: Jellyfish Fields now also appears in warm oceans. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 2026-11-29 | Java | Fixed: The biome no longer shows blocky, chunk-shaped patches where it meets some vanilla biomes such as the Moorlands. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 2026-11-29 | Java | Changed: <a href="https://minecraft.wiki/w/Warm_Ocean">Warm Ocean</a> Ruins now generate in Jellyfish Fields. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 2026-11-29 | Java | Changed: Jellyfish Fields is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+
 ---
 _Java Edition. Everything below the description is generated from the mod's files._
