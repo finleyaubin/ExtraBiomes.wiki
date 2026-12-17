@@ -1,6 +1,18 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Glacier
+
 ![Glacier](https://github.com/user-attachments/assets/00ea95fb-e94e-4706-946e-1d13ae3be8b2)
 
 The glacier is an extremely deep block of ice stretching from the top of the glacier which is the height of your average hill all the way down to bedrock, with the lower layers containing Ice Caves where Lapis has a higher chance of spawning.
+
+### On the surface
+
+<img width="100%" alt="The surface of a Glacier with a geyser in the corner" src="https://github.com/user-attachments/assets/1986539a-8b58-496c-b756-6c219d265fae">
+
+### Underground
+
+<img width="100%" alt="A meltwater waterfall inside a Glacier" src="https://github.com/user-attachments/assets/7f8355f3-beba-4f78-9150-6da530f54578">
+
+<img width="100%" alt="Glacial caves at lava level" src="https://github.com/user-attachments/assets/1db2ae89-0cd4-4393-9578-3dab3a70295e">
 
 ## Overview
 
@@ -28,7 +40,7 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 37.9% |
+| [Worm](Worm) | 1–3 | 25 | 37.9% |
 | Sheep | 4 | 12 | 18.2% |
 | Chicken | 4 | 10 | 15.2% |
 | Pig | 4 | 10 | 15.2% |
@@ -44,7 +56,7 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

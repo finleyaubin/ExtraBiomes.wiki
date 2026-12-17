@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › The Netherlands
+
 ![The Netherlands](https://github.com/user-attachments/assets/8e7191b1-aed9-4c4b-9487-70b068475db9)
 
 The Netherlands is based on the real-life Netherlands on the surface, full of tulip fields, windmills and wheat fields, but underground is a mini nether in the overworld. on java edition, if the create mod is installed, the windmill will also have moving parts.
@@ -28,7 +30,7 @@ The Netherlands is based on the real-life Netherlands on the surface, full of tu
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 36.2% |
+| [Worm](Worm) | 1–3 | 25 | 36.2% |
 | Sheep | 4 | 12 | 17.4% |
 | Chicken | 4 | 10 | 14.5% |
 | Pig | 4 | 10 | 14.5% |
@@ -44,7 +46,7 @@ The Netherlands is based on the real-life Netherlands on the surface, full of tu
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -72,6 +74,10 @@ The Netherlands is based on the real-life Netherlands on the surface, full of tu
 - Netherlands redstone ore
 - Netherlands tulip field
 - Select mushroom underground
+
+## Structures
+
+See [Windmill](Windmill).
 
 ## Biome tags
 

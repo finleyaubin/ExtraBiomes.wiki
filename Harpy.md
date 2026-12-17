@@ -1,0 +1,58 @@
+[Mobs](Mobs) › [Hostile Mobs](Hostile-Mobs) › Harpy
+
+<img src="https://github.com/user-attachments/assets/5958faac-e056-458a-8a1a-0d38fe74f170" width="100%" alt="Harpy">
+
+The harpy is a flying mob that attacks by throwing razor feathers at you. Razor feathers are a throwing-knife-like weapon which deals a moderate amount of damage when they hit. Harpies can drop razor feathers, which are thrown on use like a snowball, can be picked up where they land, and can be upgraded to diamond and netherite versions.
+
+## Behaviour
+
+- Throws a Razor Feather (4 damage) about every 2 seconds, from up to 15 blocks away.
+- Attacks players, iron golems, snow golems and phantoms. Phantoms attack harpies back.
+- Takes no fall damage.
+- **Spawning:** only at Y 192 or higher, in any light level. Besides normal biome spawning, the mod makes its own spawn attempts on high terrain near players, keeping harpies at least 64 blocks apart.
+- **Sky City:** the Sky City's tower contains harpy spawners. See [Structures](Structures).
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:harpy` |
+| Category | [Hostile Mobs](Hostile-Mobs) |
+| Health | 15 (7.5 ♥) |
+| Movement speed | 0.25 |
+| Flying speed | 0.6 |
+| Follow range | 64 blocks |
+| Hitbox | 2 wide × 2 tall (blocks) |
+
+## Spawning
+
+### ExtraBiomes biomes
+
+Every ExtraBiomes biome except [Volcanic Moss Tundra](Volcanic-Moss-Tundra). Group size 1, weight 50.
+
+### Vanilla biomes
+
+Every vanilla Overworld biome. Group size 1, weight 50.
+
+## Drops
+
+| | Item | Amount | Chance | Looting |
+|:---:|---|---:|---|---|
+| <img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"> | Razor Feather | 0–1 | 67% of each roll | +0–3 per level |
+| <img src="images/icons/minecraft-gold_ingot.png" width="48" alt="Gold Ingot" title="Gold Ingot"> | Gold Ingot | 0–1 | 33% of each roll | +0–1 per level |
+
+The table is rolled 2 times, and each roll picks one of the items above.
+
+## Related items
+
+| | Item | ID |
+|:---:|---|---|
+| <img src="images/icons/extrabiomes-razor_feather.png" width="48" alt="Razor Feather" title="Razor Feather"> | Razor Feather | `extrabiomes:razor_feather` |
+| <img src="images/icons/extrabiomes-diamond_razor_feather.png" width="48" alt="Diamond Razor Feather" title="Diamond Razor Feather"> | Diamond Razor Feather | `extrabiomes:diamond_razor_feather` |
+| <img src="images/icons/extrabiomes-netherite_razor_feather.png" width="48" alt="Netherite Razor Feather" title="Netherite Razor Feather"> | Netherite Razor Feather | `extrabiomes:netherite_razor_feather` |
+| <img src="images/icons/extrabiomes-harpy_spawn_egg.png" width="48" alt="Harpy Spawn Egg" title="Harpy Spawn Egg"> | Harpy Spawn Egg | `extrabiomes:harpy_spawn_egg` |
+
+See [Recipes](Recipes) for how to make them.
+
+---
+_Java Edition. Stats, biomes, drops and weights are read from the mod's files._

@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Charred Forest
+
 ![Charred Forest](https://github.com/user-attachments/assets/a37e2d0c-5bab-48b9-95af-b511298f8f83)
 
 The Charred Forest is a biome found in warm climates where it was so hot that all of the vegetation was burnt to a smouldering pile of basalt. Very little has survived here, and there are still remnants of fire and smoke throughout the biome
@@ -28,7 +30,7 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 35.7% |
+| [Worm](Worm) | 1–3 | 25 | 35.7% |
 | Sheep | 4 | 12 | 17.1% |
 | Chicken | 4 | 10 | 14.3% |
 | Pig | 4 | 10 | 14.3% |
@@ -44,7 +46,7 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

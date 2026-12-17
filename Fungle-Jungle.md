@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Fungle Jungle
+
 ![Fungle Jungle](https://github.com/user-attachments/assets/0b5c0ed2-c45b-4252-b914-2a62bace8f64)
 
 the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of mycelium spread across the ground letting hoppleshrooms and mushrooms live here, and the dense jungle around their clearings contains large numbers of new mushrooms
@@ -28,8 +30,8 @@ the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 25.5% |
-| Worm | 1–3 | 25 | 25.5% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 25.5% |
+| [Worm](Worm) | 1–3 | 25 | 25.5% |
 | Sheep | 4 | 12 | 12.2% |
 | Chicken | 4 | 10 | 10.2% |
 | Pig | 4 | 10 | 10.2% |
@@ -45,8 +47,8 @@ the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of
 | Slime | 4 | 100 | 17.2% |
 | Spider | 4 | 100 | 17.2% |
 | Zombie | 4 | 95 | 16.4% |
-| Harpy | 1 | 50 | 8.6% |
-| Giant Tortoise | 1–2 | 15 | 2.6% |
+| [Harpy](Harpy) | 1 | 50 | 8.6% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
 | Enderman | 1–4 | 10 | 1.7% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -61,7 +63,7 @@ the fungal jungle emerges when a jungle meets a Mushroom Island, with patches of
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 

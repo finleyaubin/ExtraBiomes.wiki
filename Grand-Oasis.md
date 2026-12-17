@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Grand Oasis
+
 ![Grand Oasis](https://github.com/user-attachments/assets/bc939897-99bf-45ba-a4a5-6fca7aeca888)
 
 The Grand Oasis is a desert variant, with streaks of red sand running through, lots of palm trees, hidden treasure, and the bones of giants.
@@ -28,8 +30,8 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 28.4% |
-| Puckoo | 2–4 | 20 | 22.7% |
+| [Worm](Worm) | 1–3 | 25 | 28.4% |
+| [Puckoo](Puckoo) | 2–4 | 20 | 22.7% |
 | Sheep | 4 | 12 | 13.6% |
 | Chicken | 4 | 10 | 11.4% |
 | Pig | 4 | 10 | 11.4% |
@@ -45,7 +47,7 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -60,7 +62,7 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Jellyfish | 1 | 5 | 100.0% |
+| [Jellyfish](Jellyfish) | 1 | 5 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -70,6 +72,17 @@ The Grand Oasis is a desert variant, with streaks of red sand running through, l
 - Oasis: select fossil
 - Oasis puddle scatter
 - Select mushroom underground
+
+## Structures
+
+See [Desert Temples](Desert-Temples).
+
+### Oasis Puddle
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-front-right.png" width="260" alt="Oasis Puddle, front right"></td><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-back-left.png" width="260" alt="Oasis Puddle, back left"></td><td align="center"><img src="images/structures/structurescatter-oasis_puddle-south-spin.png" width="260" alt="Oasis Puddle, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Jellyfish Fields
+
 ![Jellyfish Fields](https://github.com/user-attachments/assets/24e1ca1e-77e0-4456-818b-085445e2c0a8)
 
 The Jellyfish Fields is a reference to the jellyfish fields in the cartoon SpongeBob. The jellyfish mob spawns here, the floor is covered with moss and there are custom corral structures and sea pickles covering the floor.
@@ -28,7 +30,7 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 100.0% |
+| [Worm](Worm) | 1–3 | 25 | 100.0% |
 
 ### Monster
 
@@ -39,7 +41,7 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -54,7 +56,7 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Jellyfish | 3–8 | 25 | 100.0% |
+| [Jellyfish](Jellyfish) | 3–8 | 25 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -64,6 +66,15 @@ The Jellyfish Fields is a reference to the jellyfish fields in the cartoon Spong
 - Jellycoral 3
 - Jellycoral 4
 - Select mushroom underground
+
+## Structures
+
+### Jellycoral
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/jellycoral-jellycoral_3-south-front-right.png" width="260" alt="Jellycoral, front right"></td><td align="center"><img src="images/structures/jellycoral-jellycoral_3-south-back-left.png" width="260" alt="Jellycoral, back left"></td><td align="center"><img src="images/structures/jellycoral-jellycoral_3-south-spin.png" width="260" alt="Jellycoral, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

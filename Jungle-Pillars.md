@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Jungle Pillars
+
 ![Jungle Pillars](https://github.com/user-attachments/assets/2dfcdfb4-b3ab-4067-a173-7663a088f583)
 
 This biome is a jungle with gigantic pillars of stone shooting up through the skyline
@@ -28,8 +30,8 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 27.8% |
-| Worm | 1–3 | 25 | 27.8% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 27.8% |
+| [Worm](Worm) | 1–3 | 25 | 27.8% |
 | Sheep | 4 | 12 | 13.3% |
 | Chicken | 4 | 10 | 11.1% |
 | Pig | 4 | 10 | 11.1% |
@@ -44,8 +46,8 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 | Slime | 4 | 100 | 17.2% |
 | Spider | 4 | 100 | 17.2% |
 | Zombie | 4 | 95 | 16.4% |
-| Harpy | 1 | 50 | 8.6% |
-| Giant Tortoise | 1–2 | 15 | 2.6% |
+| [Harpy](Harpy) | 1 | 50 | 8.6% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
 | Enderman | 1–4 | 10 | 1.7% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -60,7 +62,7 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -73,6 +75,15 @@ This biome is a jungle with gigantic pillars of stone shooting up through the sk
 - Select mushroom underground
 - Select stick pile
 - Select stone pillars
+
+## Structures
+
+### Stone Pillar
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-front-right.png" width="260" alt="Stone Pillar, front right"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-back-left.png" width="260" alt="Stone Pillar, back left"></td><td align="center"><img src="images/structures/stone_pillars-stone_pillar_1-south-spin.png" width="260" alt="Stone Pillar, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

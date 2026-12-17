@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Shattered Swamp
+
 ![Shattered Swamp](https://github.com/user-attachments/assets/9b6aeb36-cfe6-4a0e-83f6-fb07a229e3ac)
 
 The shattered swamp is a variant of the swamp, with terrain generation similar to that of a It once had generation similar to that of the shattered savanna biome, however now has stone and tuff pillars towering through, there are patches of moss on the ground and bamboo throughout, and the new mushrooms.
@@ -28,8 +30,8 @@ The shattered swamp is a variant of the swamp, with terrain generation similar t
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 26.6% |
-| Worm | 1–3 | 25 | 26.6% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 26.6% |
+| [Worm](Worm) | 1–3 | 25 | 26.6% |
 | Sheep | 4 | 12 | 12.8% |
 | Chicken | 4 | 10 | 10.6% |
 | Pig | 4 | 10 | 10.6% |
@@ -45,7 +47,7 @@ The shattered swamp is a variant of the swamp, with terrain generation similar t
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -60,7 +62,7 @@ The shattered swamp is a variant of the swamp, with terrain generation similar t
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 2–5 | 35 | 100.0% |
+| [Piranha](Piranha) | 2–5 | 35 | 100.0% |
 
 ## ExtraBiomes features
 

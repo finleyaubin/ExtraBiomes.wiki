@@ -1,3 +1,5 @@
+[Recipes](Recipes) › Cooking Recipes
+
 22 recipes. Generated from the mod's files (Java Edition).
 
 ## Coal

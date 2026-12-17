@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › The Netherlands Mutated
+
 ![The Netherlands Mutated](https://github.com/user-attachments/assets/a2460a47-17e6-4c56-ad25-89808be76d00)
 
 Like the Netherlands but with wheat fields instead of tulips.
@@ -28,7 +30,7 @@ Like the Netherlands but with wheat fields instead of tulips.
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 36.2% |
+| [Worm](Worm) | 1–3 | 25 | 36.2% |
 | Sheep | 4 | 12 | 17.4% |
 | Chicken | 4 | 10 | 14.5% |
 | Pig | 4 | 10 | 14.5% |
@@ -44,7 +46,7 @@ Like the Netherlands but with wheat fields instead of tulips.
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -72,6 +74,10 @@ Like the Netherlands but with wheat fields instead of tulips.
 - Netherlands redstone ore
 - Netherlands wheat floor
 - Select mushroom underground
+
+## Structures
+
+See [Windmill](Windmill).
 
 ## Biome tags
 

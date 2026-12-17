@@ -1,3 +1,5 @@
+[Blocks](Blocks) › Mushrooms
+
 ExtraBiomes adds nine new mushrooms, each with its own huge mushroom. Using bone meal on a small mushroom grows the huge version.
 
 **Contents:** [Black Mushroom](#black-mushroom) · [Blue Mushroom](#blue-mushroom) · [Cyan Mushroom](#cyan-mushroom) · [Glow Mushroom](#glow-mushroom) · [Green Mushroom](#green-mushroom) · [Orange Mushroom](#orange-mushroom) · [Purple Mushroom](#purple-mushroom) · [White Mushroom](#white-mushroom) · [Yellow Mushroom](#yellow-mushroom)
@@ -19,6 +21,13 @@ ExtraBiomes adds nine new mushrooms, each with its own huge mushroom. Using bone
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+#### Huge Black Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_black_mushroom-south-front-right.png" width="260" alt="Huge Black Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_black_mushroom-south-back-left.png" width="260" alt="Huge Black Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_black_mushroom-south-spin.png" width="260" alt="Huge Black Mushroom, rotating"></td></tr>
+</table>
 
 <table align="right" width="300">
 <tr><th colspan="2">Black Mushroom Block</th></tr>
@@ -54,6 +63,13 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+#### Huge Blue Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_blue_mushroom-south-front-right.png" width="260" alt="Huge Blue Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_blue_mushroom-south-back-left.png" width="260" alt="Huge Blue Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_blue_mushroom-south-spin.png" width="260" alt="Huge Blue Mushroom, rotating"></td></tr>
+</table>
+
 <table align="right" width="300">
 <tr><th colspan="2">Blue Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/blue_mushroom_block.png" width="128" alt="Blue Mushroom Block"></td></tr>
@@ -87,6 +103,13 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+#### Huge Cyan Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_cyan_mushroom-south-front-right.png" width="260" alt="Huge Cyan Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_cyan_mushroom-south-back-left.png" width="260" alt="Huge Cyan Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_cyan_mushroom-south-spin.png" width="260" alt="Huge Cyan Mushroom, rotating"></td></tr>
+</table>
 
 <table align="right" width="300">
 <tr><th colspan="2">Cyan Mushroom Block</th></tr>
@@ -122,6 +145,13 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+#### Huge Glow Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_glow_mushroom-south-front-right.png" width="260" alt="Huge Glow Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_glow_mushroom-south-back-left.png" width="260" alt="Huge Glow Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_glow_mushroom-south-spin.png" width="260" alt="Huge Glow Mushroom, rotating"></td></tr>
+</table>
+
 <table align="right" width="300">
 <tr><th colspan="2">Glow Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/glow_mushroom_block.png" width="128" alt="Glow Mushroom Block"></td></tr>
@@ -155,6 +185,13 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+#### Huge Green Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_green_mushroom-south-front-right.png" width="260" alt="Huge Green Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_green_mushroom-south-back-left.png" width="260" alt="Huge Green Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_green_mushroom-south-spin.png" width="260" alt="Huge Green Mushroom, rotating"></td></tr>
+</table>
 
 <table align="right" width="300">
 <tr><th colspan="2">Green Mushroom Block</th></tr>
@@ -190,6 +227,13 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+#### Huge Orange Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_orange_mushroom-south-front-right.png" width="260" alt="Huge Orange Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_orange_mushroom-south-back-left.png" width="260" alt="Huge Orange Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_orange_mushroom-south-spin.png" width="260" alt="Huge Orange Mushroom, rotating"></td></tr>
+</table>
+
 <table align="right" width="300">
 <tr><th colspan="2">Orange Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/orange_mushroom_block.png" width="128" alt="Orange Mushroom Block"></td></tr>
@@ -223,6 +267,13 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+#### Huge Purple Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_purple_mushroom-south-front-right.png" width="260" alt="Huge Purple Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_purple_mushroom-south-back-left.png" width="260" alt="Huge Purple Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_purple_mushroom-south-spin.png" width="260" alt="Huge Purple Mushroom, rotating"></td></tr>
+</table>
 
 <table align="right" width="300">
 <tr><th colspan="2">Purple Mushroom Block</th></tr>
@@ -258,6 +309,13 @@ Not used in any ExtraBiomes recipes.
 
 <br clear="all">
 
+#### Huge White Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_white_mushroom-south-front-right.png" width="260" alt="Huge White Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_white_mushroom-south-back-left.png" width="260" alt="Huge White Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_white_mushroom-south-spin.png" width="260" alt="Huge White Mushroom, rotating"></td></tr>
+</table>
+
 <table align="right" width="300">
 <tr><th colspan="2">White Mushroom Block</th></tr>
 <tr><td colspan="2" align="center"><img src="images/white_mushroom_block.png" width="128" alt="White Mushroom Block"></td></tr>
@@ -291,6 +349,13 @@ Not used in any ExtraBiomes recipes.
 Not used in any ExtraBiomes recipes.
 
 <br clear="all">
+
+#### Huge Yellow Mushroom
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/mushroom-huge_yellow_mushroom-south-front-right.png" width="260" alt="Huge Yellow Mushroom, front right"></td><td align="center"><img src="images/structures/mushroom-huge_yellow_mushroom-south-back-left.png" width="260" alt="Huge Yellow Mushroom, back left"></td><td align="center"><img src="images/structures/mushroom-huge_yellow_mushroom-south-spin.png" width="260" alt="Huge Yellow Mushroom, rotating"></td></tr>
+</table>
 
 <table align="right" width="300">
 <tr><th colspan="2">Yellow Mushroom Block</th></tr>

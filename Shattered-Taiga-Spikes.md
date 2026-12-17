@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Shattered Taiga Spikes
+
 ![Shattered Taiga Spikes](https://github.com/user-attachments/assets/6c07a708-dbfd-4c12-8370-87f25b3df6b0)
 
 This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuff and stone pillars.
@@ -28,7 +30,7 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 34.2% |
+| [Worm](Worm) | 1–3 | 25 | 34.2% |
 | Sheep | 4 | 12 | 16.4% |
 | Chicken | 4 | 10 | 13.7% |
 | Pig | 4 | 10 | 13.7% |
@@ -45,7 +47,7 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -63,6 +65,15 @@ This biomes is the Ice Spikes biome but with Tiaga trees, taller pillars and tuf
 - Select mushroom underground
 - Select snow drift
 - Select taiga spike
+
+## Structures
+
+### Ice Spike
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/taigaspike-spike_2-south-front-right.png" width="260" alt="Ice Spike, front right"></td><td align="center"><img src="images/structures/taigaspike-spike_2-south-back-left.png" width="260" alt="Ice Spike, back left"></td><td align="center"><img src="images/structures/taigaspike-spike_2-south-spin.png" width="260" alt="Ice Spike, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

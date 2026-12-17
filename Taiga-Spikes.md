@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Taiga Spikes
+
 ![Taiga Spikes](https://github.com/user-attachments/assets/b08e14ef-1040-46e4-b62d-3ad507ac3b64)
 
 The taiga spikes biome is a variation of the ice spikes biome that contains everything you would find in a snowy taiga biome, in my opinion, this is a massive upgrade to the vanilla ice spikes biome, giving it so much more life than the vanilla ice spikes.
@@ -28,7 +30,7 @@ The taiga spikes biome is a variation of the ice spikes biome that contains ever
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 33.3% |
+| [Worm](Worm) | 1–3 | 25 | 33.3% |
 | Sheep | 4 | 12 | 16.0% |
 | Chicken | 4 | 10 | 13.3% |
 | Pig | 4 | 10 | 13.3% |
@@ -45,7 +47,7 @@ The taiga spikes biome is a variation of the ice spikes biome that contains ever
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -62,6 +64,15 @@ The taiga spikes biome is a variation of the ice spikes biome that contains ever
 - Select mushroom underground
 - Select snow drift
 - Select taiga spike
+
+## Structures
+
+### Ice Spike
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/taigaspike-spike_2-south-front-right.png" width="260" alt="Ice Spike, front right"></td><td align="center"><img src="images/structures/taigaspike-spike_2-south-back-left.png" width="260" alt="Ice Spike, back left"></td><td align="center"><img src="images/structures/taigaspike-spike_2-south-spin.png" width="260" alt="Ice Spike, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Cold Mesa Bryce
+
 ![Cold Mesa Bryce](https://github.com/user-attachments/assets/d7de1b26-4cbe-40e6-a53c-8a4ea95d73f6)
 
 Also like the frozen mesa plateau, this is a variant of the frozen mesa, but instead of being a big flat hill, this is essentially the regular frozen mesa, but with the Bryce pillars.
@@ -28,7 +30,7 @@ Also like the frozen mesa plateau, this is a variant of the frozen mesa, but ins
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 36.2% |
+| [Worm](Worm) | 1–3 | 25 | 36.2% |
 | Sheep | 4 | 12 | 17.4% |
 | Chicken | 4 | 10 | 14.5% |
 | Pig | 4 | 10 | 14.5% |
@@ -44,7 +46,7 @@ Also like the frozen mesa plateau, this is a variant of the frozen mesa, but ins
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

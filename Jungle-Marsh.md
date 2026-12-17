@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Jungle Marsh
+
 ![Jungle Marsh](https://github.com/user-attachments/assets/0ae25be8-3c0b-4d26-862c-161f072a22a5)
 
 the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swamp trees will spawn here, as well as tiny jungle trees in shallow areas, tree stumps below the water level and lots of piranhas spawn here, so watch out in the water!
@@ -28,8 +30,8 @@ the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swam
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 26.0% |
-| Worm | 1–3 | 25 | 26.0% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 26.0% |
+| [Worm](Worm) | 1–3 | 25 | 26.0% |
 | Sheep | 4 | 12 | 12.5% |
 | Chicken | 4 | 10 | 10.4% |
 | Pig | 4 | 10 | 10.4% |
@@ -45,8 +47,8 @@ the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swam
 | Slime | 4 | 100 | 17.2% |
 | Spider | 4 | 100 | 17.2% |
 | Zombie | 4 | 95 | 16.4% |
-| Harpy | 1 | 50 | 8.6% |
-| Giant Tortoise | 1–2 | 15 | 2.6% |
+| [Harpy](Harpy) | 1 | 50 | 8.6% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
 | Enderman | 1–4 | 10 | 1.7% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -61,7 +63,7 @@ the jungle marsh is a swamp-like biome found inside jungles, Mushrooms, and swam
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 

@@ -1,0 +1,73 @@
+[Mobs](Mobs) › [Water Mobs](Water-Mobs) › Piranha
+
+<img src="https://github.com/user-attachments/assets/d75d684a-3e81-46ef-97a0-71ec1a060946" width="100%" alt="Piranha">
+
+The piranha is a dangerous hostile mob that spawns in jungle and swamp water. An individual piranha will barely hurt you, however, these mobs will spawn in very large groups, and that can lead to you being eaten up very quickly if you fall into piranha-infested waters. Try to avoid falling in, and if you do, make sure you have some bait with you: bait can be crafted from worms, and once thrown, piranhas will prefer to eat it over eating you, so you will be able to swim to safety.
+
+## Behaviour
+
+- Attacks players and animals, but not water animals or tamed pets.
+- Goes for thrown Bait within 25 blocks before anything else.
+- **Sizes:** each piranha rolls a size between 0.5× and 1.5×. Bigger ones have more health and hit harder.
+- **Spawn limit:** no new piranhas spawn once 30 are already nearby.
+- **Config:** the "weaker piranhas" option multiplies their damage by 0.4, lets only 40% of spawn attempts through and caps them at 12 in the world.
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:piranha` |
+| Category | [Water Mobs](Water-Mobs) |
+| Health | 6–8, depending on size |
+| Attack damage | 1–3, depending on size |
+| Follow range | 16 blocks |
+| Hitbox | 0.6 wide × 0.3 tall (blocks), at normal size |
+
+## Spawning
+
+### ExtraBiomes biomes
+
+| Biome | Group size | Weight |
+|---|---:|---:|
+| [Deep Dark Green](Deep-Dark-Green) | 8–10 | 35 |
+| [Floating Jungle](Floating-Jungle) | 8–10 | 35 |
+| [Fungle Jungle](Fungle-Jungle) | 8–10 | 35 |
+| [Jungle Marsh](Jungle-Marsh) | 8–10 | 35 |
+| [Jungle Pillars](Jungle-Pillars) | 8–10 | 35 |
+| [Lush Mesa](Lush-Mesa) | 8–10 | 35 |
+| [Lush Mesa Bryce](Lush-Mesa-Bryce) | 8–10 | 35 |
+| [Shattered Swamp](Shattered-Swamp) | 2–5 | 35 |
+
+### Vanilla biomes
+
+| Biome | Group size | Weight | Through tag |
+|---|---:|---:|---|
+| Bamboo Jungle | 8–10 | 35 | `#minecraft:is_jungle` |
+| Jungle | 8–10 | 35 | `#minecraft:is_jungle` |
+| Sparse Jungle | 8–10 | 35 | `#minecraft:is_jungle` |
+| Mangrove Swamp | 2–5 | 35 | `#c:is_swamp` |
+| Swamp | 2–5 | 35 | `#c:is_swamp` |
+
+Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
+
+## Drops
+
+| | Item | Amount | Chance | Looting |
+|:---:|---|---:|---|---|
+| <img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"> | Piranha | 1 | Always | – |
+| <img src="images/icons/minecraft-bone.png" width="48" alt="Bone" title="Bone"> | Bone | 1 | 25% (26% with Looting I, +1% per level above) | +1–2 per level |
+
+## Related items
+
+| | Item | ID |
+|:---:|---|---|
+| <img src="images/icons/extrabiomes-piranha.png" width="48" alt="Piranha" title="Piranha"> | Piranha | `extrabiomes:piranha` |
+| <img src="images/icons/extrabiomes-cooked_piranha.png" width="48" alt="Cooked Piranha" title="Cooked Piranha"> | Cooked Piranha | `extrabiomes:cooked_piranha` |
+| <img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"> | Bait | `extrabiomes:bait` |
+| <img src="images/icons/extrabiomes-worm.png" width="48" alt="Worm" title="Worm"> | Worm | `extrabiomes:worm` |
+| <img src="images/icons/extrabiomes-piranha_spawn_egg.png" width="48" alt="Piranha Spawn Egg" title="Piranha Spawn Egg"> | Piranha Spawn Egg | `extrabiomes:piranha_spawn_egg` |
+
+See [Recipes](Recipes) for how to make them.
+
+---
+_Java Edition. Stats, biomes, drops and weights are read from the mod's files._

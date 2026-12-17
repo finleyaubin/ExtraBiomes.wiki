@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Cold Mesa Plateau
+
 ![Cold Mesa Plateau](https://github.com/user-attachments/assets/54740b3e-ef1a-4e1a-b849-f28b3caa433e)
 
 These frozen mountain biomes were once mesa plateau's but as glacial erosion wore them down they became stunning peaks.
@@ -28,7 +30,7 @@ These frozen mountain biomes were once mesa plateau's but as glacial erosion wor
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 36.2% |
+| [Worm](Worm) | 1–3 | 25 | 36.2% |
 | Sheep | 4 | 12 | 17.4% |
 | Chicken | 4 | 10 | 14.5% |
 | Pig | 4 | 10 | 14.5% |
@@ -44,7 +46,7 @@ These frozen mountain biomes were once mesa plateau's but as glacial erosion wor
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

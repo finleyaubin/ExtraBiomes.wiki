@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Mystic Forest
+
 ![Mystic Forest](https://github.com/user-attachments/assets/2671bb52-9708-4bf4-be85-c76f6f331285)
 
 The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawns there which is a custom wood type with a purple hue, and the leaves glow, there is also a purple fog in the biome, and there is a glowing purple goo on the floor.
@@ -28,7 +30,7 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 35.7% |
+| [Worm](Worm) | 1–3 | 25 | 35.7% |
 | Sheep | 4 | 12 | 17.1% |
 | Chicken | 4 | 10 | 14.3% |
 | Pig | 4 | 10 | 14.3% |
@@ -44,7 +46,7 @@ The Mystic Forest is a fantasy-style swamp biome, with a mystic tree which spawn
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

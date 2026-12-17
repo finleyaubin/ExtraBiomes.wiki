@@ -1,3 +1,5 @@
+[Recipes](Recipes) › Stonecutting Recipes
+
 8 recipes. Generated from the mod's files (Java Edition).
 
 ## Black Sandstone Slab

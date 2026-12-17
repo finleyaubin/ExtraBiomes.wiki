@@ -1,6 +1,10 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Future Desert
+
 ![Future Desert](https://github.com/user-attachments/assets/d9f4b5ce-053e-4932-a324-9dc07f16891b)
 
 The futuristic desert is a very rare custom desert biome with white concrete being used as sand with little futuristic trees, This biome was the first biome added before I was even planning to make it into what ExtraBiomes is today.
+
+<img width="100%" alt="The circuit board design on the floor of the Future Desert" src="https://github.com/user-attachments/assets/11223dd3-8997-4a0b-8913-a66fb9fa315e">
 
 ## Overview
 
@@ -28,7 +32,7 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 38.5% |
+| [Worm](Worm) | 1–3 | 25 | 38.5% |
 | Sheep | 4 | 12 | 18.5% |
 | Chicken | 4 | 10 | 15.4% |
 | Pig | 4 | 10 | 15.4% |
@@ -43,7 +47,7 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -61,6 +65,10 @@ The futuristic desert is a very rare custom desert biome with white concrete bei
 - Future tree 3
 - Huge glow mushroom underground
 - Select mushroom underground
+
+## Structures
+
+See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 

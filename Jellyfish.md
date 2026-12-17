@@ -1,0 +1,61 @@
+[Mobs](Mobs) › [Water Mobs](Water-Mobs) › Jellyfish
+
+<img src="https://github.com/user-attachments/assets/e95fa1db-a385-4aa9-8685-3cbee10705ab" width="100%" alt="Jellyfish">
+
+Jellyfish spawn in Jellyfish Fields, and less commonly wash up on beaches. They come in 2 colours, pink and purple. Getting near one can cause it to sting you, and you can catch it in a Jellyfishing Net, or click it with a glass bottle to get a bottle of jellyfish jam.
+
+## Behaviour
+
+- **Sting:** every half second, players and hostile mobs touching a jellyfish take 2 damage and get Poison for 10 seconds.
+- **Jam:** using a glass bottle on a jellyfish gives a Bottle Of Jellyfish Jam. That jellyfish can't be milked again for 30 seconds.
+- **Catching:** using an empty Jellyfishing Net on a jellyfish picks it up.
+- **On land:** a jellyfish out of water slowly flattens and turns grey. It doesn't suffocate.
+- **Beach spawns:** only between Y 62 and 64, with water within 5 blocks, and only 2% of otherwise valid attempts succeed.
+- Jellyfish can't be leashed.
+
+## Overview
+
+| | |
+|---|---|
+| ID | `extrabiomes:jellyfish` |
+| Category | [Water Mobs](Water-Mobs) |
+| Health | 6 (3 ♥) |
+| Movement speed | 0.15 |
+| Hitbox | 0.8 wide × 1 tall (blocks) |
+
+## Spawning
+
+### ExtraBiomes biomes
+
+| Biome | Group size | Weight |
+|---|---:|---:|
+| [Grand Oasis](Grand-Oasis) | 1 | 5 |
+| [Jellyfish Fields](Jellyfish-Fields) | 3–8 | 25 |
+| [Tropical Island](Tropical-Island) | 1 | 5 |
+
+### Vanilla biomes
+
+| Biome | Group size | Weight | Through tag |
+|---|---:|---:|---|
+| Beach | 1 | 5 | `#minecraft:is_beach` |
+| Snowy Beach | 1 | 5 | `#minecraft:is_beach` |
+
+Spawns are assigned by biome tag, so biomes from other mods in the same tags get them too.
+
+## Drops
+
+Nothing. This mob has no loot table.
+
+## Related items
+
+| | Item | ID |
+|:---:|---|---|
+| <img src="images/icons/extrabiomes-jellyfishing_net_empty.png" width="48" alt="Jellyfishing Net" title="Jellyfishing Net"> | Jellyfishing Net | `extrabiomes:jellyfishing_net_empty` |
+| <img src="images/icons/extrabiomes-jellyfishing_net_full.png" width="48" alt="Jellyfish In A Jellyfishing Net" title="Jellyfish In A Jellyfishing Net"> | Jellyfish In A Jellyfishing Net | `extrabiomes:jellyfishing_net_full` |
+| <img src="images/icons/extrabiomes-jellyfish_jam_bottle.png" width="48" alt="Bottle Of Jellyfish Jam" title="Bottle Of Jellyfish Jam"> | Bottle Of Jellyfish Jam | `extrabiomes:jellyfish_jam_bottle` |
+| <img src="images/icons/extrabiomes-jellyfish_spawn_egg.png" width="48" alt="Jellyfish Spawn Egg" title="Jellyfish Spawn Egg"> | Jellyfish Spawn Egg | `extrabiomes:jellyfish_spawn_egg` |
+
+See [Recipes](Recipes) for how to make them.
+
+---
+_Java Edition. Stats, biomes, drops and weights are read from the mod's files._

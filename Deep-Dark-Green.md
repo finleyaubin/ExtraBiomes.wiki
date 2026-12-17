@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Deep Dark Green
+
 ![Deep Dark Green](https://github.com/user-attachments/assets/5f077190-24fb-4633-93ae-b8a29d4f5fe0)
 
 This is a sub-biome to the deep dark, where the deep dark is competing with the underground jungle.
@@ -22,8 +24,8 @@ This is a sub-biome to the deep dark, where the deep dark is competing with the 
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 26.3% |
-| Worm | 1–3 | 25 | 26.3% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 26.3% |
+| [Worm](Worm) | 1–3 | 25 | 26.3% |
 | Sheep | 4 | 12 | 12.6% |
 | Chicken | 4 | 10 | 10.5% |
 | Pig | 4 | 10 | 10.5% |
@@ -34,14 +36,14 @@ This is a sub-biome to the deep dark, where the deep dark is competing with the 
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Harpy | 1 | 50 | 76.9% |
-| Giant Tortoise | 1–2 | 15 | 23.1% |
+| [Harpy](Harpy) | 1 | 50 | 76.9% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 23.1% |
 
 ### Water ambient
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 

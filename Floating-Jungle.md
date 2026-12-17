@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Floating Jungle
+
 ![Floating Jungle](https://github.com/user-attachments/assets/511beffc-2fac-4ef4-863e-f3364cf06411)
 
 the floating jungle is a jungle biome found at the tallest peaks of the world, and above those peaks the jungle floats: sky islands of grass and stone hang in the air with vines, roots and waterfalls trailing from their undersides, wisps of cloud drifting beneath them. Some islands are joined by giant log canopy bridges, and on the rarest archipelagos an overgrown ruin holds a chest of loot
@@ -28,8 +30,8 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 26.3% |
-| Worm | 1–3 | 25 | 26.3% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 26.3% |
+| [Worm](Worm) | 1–3 | 25 | 26.3% |
 | Sheep | 4 | 12 | 12.6% |
 | Chicken | 4 | 10 | 10.5% |
 | Pig | 4 | 10 | 10.5% |
@@ -45,8 +47,8 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 | Slime | 4 | 100 | 17.2% |
 | Spider | 4 | 100 | 17.2% |
 | Zombie | 4 | 95 | 16.4% |
-| Harpy | 1 | 50 | 8.6% |
-| Giant Tortoise | 1–2 | 15 | 2.6% |
+| [Harpy](Harpy) | 1 | 50 | 8.6% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
 | Enderman | 1–4 | 10 | 1.7% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -61,7 +63,7 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 
@@ -74,6 +76,22 @@ the floating jungle is a jungle biome found at the tallest peaks of the world, a
 - Select giant jungle tree
 - Select mushroom underground
 - Select stick pile
+
+## Structures
+
+### Giant Tree
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-front-right.png" width="260" alt="Giant Tree, front right"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-back-left.png" width="260" alt="Giant Tree, back left"></td><td align="center"><img src="images/structures/floating_jungle-giant_tree_1-south-spin.png" width="260" alt="Giant Tree, rotating"></td></tr>
+</table>
+
+### Archipelago Ruin
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-front-right.png" width="260" alt="Archipelago Ruin, front right"></td><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-back-left.png" width="260" alt="Archipelago Ruin, back left"></td><td align="center"><img src="images/structures/floating_jungle-archipelago_ruin-south-spin.png" width="260" alt="Archipelago Ruin, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

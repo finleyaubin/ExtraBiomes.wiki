@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Lush Mesa Bryce
+
 ![Lush Mesa Bryce](https://github.com/user-attachments/assets/36c129c0-9503-4045-8f8e-93c690c0bbf5)
 
 the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is very similar to the regular lush mesa, however, this has the Bryce pillars from mesa Bryce biomes, as well as lots of little lakes throughout the biome, which look really nice!
@@ -28,8 +30,8 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 27.8% |
-| Worm | 1–3 | 25 | 27.8% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 27.8% |
+| [Worm](Worm) | 1–3 | 25 | 27.8% |
 | Sheep | 4 | 12 | 13.3% |
 | Chicken | 4 | 10 | 11.1% |
 | Pig | 4 | 10 | 11.1% |
@@ -44,8 +46,8 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 | Slime | 4 | 100 | 17.2% |
 | Spider | 4 | 100 | 17.2% |
 | Zombie | 4 | 95 | 16.4% |
-| Harpy | 1 | 50 | 8.6% |
-| Giant Tortoise | 1–2 | 15 | 2.6% |
+| [Harpy](Harpy) | 1 | 50 | 8.6% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
 | Enderman | 1–4 | 10 | 1.7% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -60,7 +62,7 @@ the lush mesa Bryce is one of my favourite biome so far in Extrabiomes, it is ve
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Piranha | 8–10 | 35 | 100.0% |
+| [Piranha](Piranha) | 8–10 | 35 | 100.0% |
 
 ## ExtraBiomes features
 

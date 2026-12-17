@@ -1,42 +1,29 @@
 # ExtraBiomes Wiki
 
-> **Work in progress.** This is a first draft of the ExtraBiomes wiki for Java Edition. Pages are being added and may change.
+> **Work in progress.** Pages are generated from the mod's files. Anything marked `Beta` isn't in a full release yet.
 
-## Blocks
+ExtraBiomes is a world generation mod for Minecraft, available for Java and Bedrock Edition. It adds new biomes to the Overworld, along with the mobs, blocks and structures to fill them. This wiki covers **Java Edition**.
 
-- [Mushrooms](Mushrooms)
+## Explore
 
-## Recipes
+- [Biomes](Biomes): where to go and what lives there
+- [Structures](Structures): windmills, desert temples and Sky City
+- [Blocks](Blocks): wood types, mushrooms, sandstone, clouds and more
+- [Items](Items): food, tools, boats and more
+- [Mobs](Mobs): what they do, where they spawn and what they drop
+- [Recipes](Recipes): every crafting, cooking and stonecutting recipe
+- [Changelog](Changelog): what changed in each version
 
-- [Crafting Recipes](Crafting-Recipes)
-- [Cooking Recipes](Cooking-Recipes)
-- [Stonecutting Recipes](Stonecutting-Recipes)
+## Getting started
 
-## Biomes
+Download the mod from [Modrinth](https://modrinth.com/mod/extrabiome), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/extrabiomes) or [GitHub Releases](https://github.com/finleyaubin/ExtraBiomes/releases).
 
-- [Charred Forest](Charred-Forest)
-- [Cold Mesa](Cold-Mesa)
-- [Cold Mesa Bryce](Cold-Mesa-Bryce)
-- [Cold Mesa Plateau](Cold-Mesa-Plateau)
-- [Deep Dark Forest](Deep-Dark-Forest)
-- [Deep Dark Green](Deep-Dark-Green)
-- [Desert Bryce](Desert-Bryce)
-- [Floating Jungle](Floating-Jungle)
-- [Fungle Jungle](Fungle-Jungle)
-- [Future Desert](Future-Desert)
-- [Glacier](Glacier)
-- [Grand Oasis](Grand-Oasis)
-- [Jellyfish Fields](Jellyfish-Fields)
-- [Jungle Marsh](Jungle-Marsh)
-- [Jungle Pillars](Jungle-Pillars)
-- [Lush Mesa](Lush-Mesa)
-- [Lush Mesa Bryce](Lush-Mesa-Bryce)
-- [Moorlands](Moorlands)
-- [Mystic Forest](Mystic-Forest)
-- [Shattered Swamp](Shattered-Swamp)
-- [Shattered Taiga Spikes](Shattered-Taiga-Spikes)
-- [Taiga Spikes](Taiga-Spikes)
-- [The Netherlands](The-Netherlands)
-- [The Netherlands Mutated](The-Netherlands-Mutated)
-- [Tropical Island](Tropical-Island)
-- [Volcanic Moss Tundra](Volcanic-Moss-Tundra)
+The Java version is in beta and needs these mods installed alongside it:
+
+- [Architectury API](https://github.com/architectury/architectury-api)
+- [TerraBlender](https://modrinth.com/mod/terrablender)
+- [GeckoLib](https://modrinth.com/mod/geckolib)
+
+Supported Minecraft versions are listed in the [README](https://github.com/finleyaubin/ExtraBiomes#readme). Mod compatibility is tracked in the [compatibility grid](https://github.com/finleyaubin/ExtraBiomes/tree/compat-grid).
+
+Found a bug? [Open an issue](https://github.com/finleyaubin/ExtraBiomes/issues).

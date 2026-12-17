@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Tropical Island
+
 ![Tropical Island](https://github.com/user-attachments/assets/0adcf10e-aff7-4e7e-b168-02d5f6839b96)
 
 The tropical island biomes can be found in warm oceans. They are sandy islands covered with grass and vegetation like moss carpets and melons, as well as palm trees which are a custom tree type that can be found here and they are surrounded by coral.
@@ -28,8 +30,8 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 26.3% |
-| Puckoo | 2–4 | 20 | 21.1% |
+| [Worm](Worm) | 1–3 | 25 | 26.3% |
+| [Puckoo](Puckoo) | 2–4 | 20 | 21.1% |
 | Sheep | 4 | 12 | 12.6% |
 | Chicken | 4 | 10 | 10.5% |
 | Pig | 4 | 10 | 10.5% |
@@ -46,7 +48,7 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 | Slime | 4 | 100 | 17.5% |
 | Spider | 4 | 100 | 17.5% |
 | Zombie | 4 | 95 | 16.7% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Drowned | 1 | 5 | 0.9% |
 | Witch | 1 | 5 | 0.9% |
@@ -64,7 +66,7 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 |---|---:|---:|---:|
 | Tropical Fish | 8 | 25 | 55.6% |
 | Pufferfish | 1–3 | 15 | 33.3% |
-| Jellyfish | 1 | 5 | 11.1% |
+| [Jellyfish](Jellyfish) | 1 | 5 | 11.1% |
 
 ### Water creature
 
@@ -83,6 +85,29 @@ The tropical island biomes can be found in warm oceans. They are sandy islands c
 - Select mushroom underground
 - Tropical: island grass floor
 - Tropical: tropical melon
+
+## Structures
+
+### Palm Tree 1
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_1-south-front-right.png" width="260" alt="Palm Tree 1, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_1-south-back-left.png" width="260" alt="Palm Tree 1, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_1-south-spin.png" width="260" alt="Palm Tree 1, rotating"></td></tr>
+</table>
+
+### Palm Tree 3
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_3-south-front-right.png" width="260" alt="Palm Tree 3, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_3-south-back-left.png" width="260" alt="Palm Tree 3, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_3-south-spin.png" width="260" alt="Palm Tree 3, rotating"></td></tr>
+</table>
+
+### Palm Tree 4
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/structures/palm-palm_tree_4-south-front-right.png" width="260" alt="Palm Tree 4, front right"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-back-left.png" width="260" alt="Palm Tree 4, back left"></td><td align="center"><img src="images/structures/palm-palm_tree_4-south-spin.png" width="260" alt="Palm Tree 4, rotating"></td></tr>
+</table>
 
 ## Biome tags
 

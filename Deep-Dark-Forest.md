@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Deep Dark Forest
+
 ![Deep Dark Forest](https://github.com/user-attachments/assets/9baed5de-de75-4b0d-82d6-04d4913b24a1)
 
 The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
@@ -28,7 +30,7 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 38.5% |
+| [Worm](Worm) | 1–3 | 25 | 38.5% |
 | Sheep | 4 | 12 | 18.5% |
 | Chicken | 4 | 10 | 15.4% |
 | Pig | 4 | 10 | 15.4% |
@@ -43,7 +45,7 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

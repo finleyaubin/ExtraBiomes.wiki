@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Moorlands
+
 ![Moorlands](https://github.com/user-attachments/assets/47cf6939-09be-45c2-8a35-47614b1d7ca5)
 
 the moorlands biome is a hilly lowlands biome, covered in long grass, and podzol, with lots of lakes dotted around the land, Lots of animals will spawn here as it is a perfect environment for a lot of wildlife.
@@ -28,8 +30,8 @@ the moorlands biome is a hilly lowlands biome, covered in long grass, and podzol
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Tree Frog | 2–3 | 25 | 25.5% |
-| Worm | 1–3 | 25 | 25.5% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 25.5% |
+| [Worm](Worm) | 1–3 | 25 | 25.5% |
 | Sheep | 4 | 12 | 12.2% |
 | Chicken | 4 | 10 | 10.2% |
 | Pig | 4 | 10 | 10.2% |
@@ -45,7 +47,7 @@ the moorlands biome is a hilly lowlands biome, covered in long grass, and podzol
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |
@@ -65,6 +67,10 @@ the moorlands biome is a hilly lowlands biome, covered in long grass, and podzol
 - Moorland waterlily placed
 - Select boulder
 - Select mushroom underground
+
+## Structures
+
+See [Windmill](Windmill).
 
 ## Biome tags
 

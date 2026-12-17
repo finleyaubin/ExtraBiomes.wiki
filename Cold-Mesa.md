@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Cold Mesa
+
 ![Cold Mesa](https://github.com/user-attachments/assets/820681b2-b5dc-42e1-8dd9-91ee2cee4210)
 
 Ever wondered what would happen to a mesa biome over the winter? well, this is it, the frozen mesa, and it is just that, in most ways, it is very similar to the regular mesa, just in a cooler climate, and also the underground mesa generates here.
@@ -28,7 +30,7 @@ Ever wondered what would happen to a mesa biome over the winter? well, this is i
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 34.2% |
+| [Worm](Worm) | 1–3 | 25 | 34.2% |
 | Sheep | 4 | 12 | 16.4% |
 | Chicken | 4 | 10 | 13.7% |
 | Pig | 4 | 10 | 13.7% |
@@ -45,7 +47,7 @@ Ever wondered what would happen to a mesa biome over the winter? well, this is i
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Zombie | 4 | 95 | 16.8% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Enderman | 1–4 | 10 | 1.8% |
 | Witch | 1 | 5 | 0.9% |
 | Zombie Villager | 1 | 5 | 0.9% |

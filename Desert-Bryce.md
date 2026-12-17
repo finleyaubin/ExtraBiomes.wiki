@@ -1,3 +1,5 @@
+[Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Desert Bryce
+
 ![Desert Bryce](https://github.com/user-attachments/assets/ffd4c843-aa69-4fab-b176-daa3614c24d1)
 
 A desert biome with towering Bryce pillars
@@ -28,7 +30,7 @@ A desert biome with towering Bryce pillars
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| Worm | 1–3 | 25 | 65.8% |
+| [Worm](Worm) | 1–3 | 25 | 65.8% |
 | Rabbit | 2–3 | 12 | 31.6% |
 | Camel | 1 | 1 | 2.6% |
 
@@ -40,7 +42,7 @@ A desert biome with towering Bryce pillars
 | Slime | 4 | 100 | 17.7% |
 | Spider | 4 | 100 | 17.7% |
 | Husk | 4 | 80 | 14.2% |
-| Harpy | 1 | 50 | 8.8% |
+| [Harpy](Harpy) | 1 | 50 | 8.8% |
 | Parched | 4 | 50 | 8.8% |
 | Skeleton | 4 | 50 | 8.8% |
 | Zombie | 4 | 19 | 3.4% |
@@ -61,6 +63,10 @@ A desert biome with towering Bryce pillars
 - Desert bryce tall mud stalagmite
 - Huge glow mushroom underground
 - Select mushroom underground
+
+## Structures
+
+See [Desert Temples](Desert-Temples).
 
 ## Biome tags
 
