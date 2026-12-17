@@ -30,8 +30,6 @@ Crafting or smelting:
 
 - <a href="Tools-and-Armour#bait"><img src="images/icons/extrabiomes-bait.png" width="48" alt="Bait" title="Bait"></a> <a href="Tools-and-Armour#bait">Bait</a>
 
-<img src="https://github.com/user-attachments/assets/85f679bc-4291-4e40-ae0d-84da57de3a6a" width="100%" alt="A worm farm built around composters">
-
 ### History
 
 | Date | Edition | Change | Source |
