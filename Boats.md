@@ -29,11 +29,11 @@ A boat and a chest boat for each of the mod's boat-capable wood types. They don'
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#mystic-boat"><img src="images/icons/extrabiomes-mystic_boat.png" width="48" alt="Mystic Boat" title="Mystic Boat"></a></td></tr>
-<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#mystic-boat"><img src="images/icons/extrabiomes-mystic_boat.png" width="48" alt="Mystic Boat" title="Mystic Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td></tr>
 </table>
 
-<sub>5× <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a></sub>
+<sub>5× <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a></sub>
 
 ### Used for
 
@@ -45,7 +45,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 02/09/2026 | Java | Ported: Added the <a href="Boats#mystic-boat">Mystic Boat</a>, crafted from <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#mystic-boat">Mystic Boat</a>, crafted from <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Mystic Chest Boat
@@ -86,11 +86,11 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#palm-boat"><img src="images/icons/extrabiomes-palm_boat.png" width="48" alt="Palm Boat" title="Palm Boat"></a></td></tr>
-<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#palm-planks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#palm-planks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#palm-boat"><img src="images/icons/extrabiomes-palm_boat.png" width="48" alt="Palm Boat" title="Palm Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#palm-planks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#palm-planks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#palm-planks"><img src="images/icons/extrabiomes-palm_planks.png" width="48" alt="Palm Planks" title="Palm Planks"></a></td></tr>
 </table>
 
-<sub>5× <a href="Palm-Wood-Set#building-blocks">Palm Planks</a></sub>
+<sub>5× <a href="Palm-Wood-Set#palm-planks">Palm Planks</a></sub>
 
 ### Used for
 
@@ -102,7 +102,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 02/09/2026 | Java | Ported: Added the <a href="Boats#palm-boat">Palm Boat</a>, crafted from <a href="Palm-Wood-Set#building-blocks">Palm Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#palm-boat">Palm Boat</a>, crafted from <a href="Palm-Wood-Set#palm-planks">Palm Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Palm Chest Boat
@@ -143,11 +143,11 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#sky-boat"><img src="images/icons/extrabiomes-sky_boat.png" width="48" alt="Sky Boat" title="Sky Boat"></a></td></tr>
-<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#sky-boat"><img src="images/icons/extrabiomes-sky_boat.png" width="48" alt="Sky Boat" title="Sky Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td></tr>
 </table>
 
-<sub>5× <a href="Sky-Wood-Set#building-blocks">Sky Planks</a></sub>
+<sub>5× <a href="Sky-Wood-Set#sky-planks">Sky Planks</a></sub>
 
 ### Used for
 
@@ -159,7 +159,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 02/09/2026 | Java | Ported: Added the <a href="Boats#sky-boat">Sky Boat</a>, crafted from <a href="Sky-Wood-Set#building-blocks">Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#sky-boat">Sky Boat</a>, crafted from <a href="Sky-Wood-Set#sky-planks">Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Sky Chest Boat
@@ -200,11 +200,11 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#gilded-sky-boat"><img src="images/icons/extrabiomes-gilded_sky_boat.png" width="48" alt="Gilded Sky Boat" title="Gilded Sky Boat"></a></td></tr>
-<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#gilded-sky-boat"><img src="images/icons/extrabiomes-gilded_sky_boat.png" width="48" alt="Gilded Sky Boat" title="Gilded Sky Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td></tr>
 </table>
 
-<sub>5× <a href="Gilded-Sky-Wood-Set#building-blocks">Gilded Sky Planks</a></sub>
+<sub>5× <a href="Gilded-Sky-Wood-Set#gilded-sky-planks">Gilded Sky Planks</a></sub>
 
 ### Used for
 
@@ -216,7 +216,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 02/09/2026 | Java | Ported: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>, crafted from <a href="Gilded-Sky-Wood-Set#building-blocks">Gilded Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>, crafted from <a href="Gilded-Sky-Wood-Set#gilded-sky-planks">Gilded Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 | 07/09/2026 | Java | Changed: The <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a> got its finished textures, designed by Alex. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`ffa0d317d`](https://github.com/finleyaubin/ExtraBiomes/commit/ffa0d317d) |
 | 11/09/2026 | Bedrock | Added: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
@@ -262,11 +262,11 @@ Crafting or smelting:
 ### How to get it
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a></td></tr>
-<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#building-blocks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td></tr>
 </table>
 
-<sub>5× <a href="Larch-Wood-Set#building-blocks">Larch Planks</a></sub>
+<sub>5× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
 ### Used for
 

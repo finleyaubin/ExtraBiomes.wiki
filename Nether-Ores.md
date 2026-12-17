@@ -21,7 +21,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 ## Other recipes using these blocks
 
-#### Coal
+### Coal
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_coal_ore.png" width="48" alt="Nether Coal Ore" title="Nether Coal Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Coal"><img src="images/icons/minecraft-coal.png" width="48" alt="Coal" title="Coal"></a></td></tr>
@@ -40,7 +40,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Iron Ingot
+### Iron Ingot
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_iron_ore.png" width="48" alt="Nether Iron Ore" title="Nether Iron Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Iron_Ingot"><img src="images/icons/minecraft-iron_ingot.png" width="48" alt="Iron Ingot" title="Iron Ingot"></a></td></tr>
@@ -59,7 +59,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Lapis Lazuli
+### Lapis Lazuli
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_lapis_ore.png" width="48" alt="Nether Lapis Ore" title="Nether Lapis Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Lapis_Lazuli"><img src="images/icons/minecraft-lapis_lazuli.png" width="48" alt="Lapis Lazuli" title="Lapis Lazuli"></a></td></tr>
@@ -78,7 +78,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Copper Ingot
+### Copper Ingot
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_copper_ore.png" width="48" alt="Nether Copper Ore" title="Nether Copper Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Copper_Ingot"><img src="images/icons/minecraft-copper_ingot.png" width="48" alt="Copper Ingot" title="Copper Ingot"></a></td></tr>
@@ -97,7 +97,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Diamond
+### Diamond
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_diamond_ore.png" width="48" alt="Nether Diamond Ore" title="Nether Diamond Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Diamond"><img src="images/icons/minecraft-diamond.png" width="48" alt="Diamond" title="Diamond"></a></td></tr>
@@ -116,7 +116,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Emerald
+### Emerald
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_emerald_ore.png" width="48" alt="Nether Emerald Ore" title="Nether Emerald Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Emerald"><img src="images/icons/minecraft-emerald.png" width="48" alt="Emerald" title="Emerald"></a></td></tr>
@@ -135,7 +135,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 </details>
 
-#### Redstone
+### Redstone
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Nether-Ores#ores"><img src="images/icons/extrabiomes-nether_redstone_ore.png" width="48" alt="Nether Redstone Ore" title="Nether Redstone Ore"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Redstone"><img src="images/icons/minecraft-redstone.png" width="48" alt="Redstone" title="Redstone"></a></td></tr>

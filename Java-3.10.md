@@ -97,7 +97,7 @@ this changelog is a brief overview of the whole java mod :)
 - **Nether ores:** coal, copper, emerald, iron, lapis and redstone, found in The underground Netherlands.
 - **<a href="Other-Blocks#grass-stone">Grass Stone</a>:** forms the sea floor of <a href="Jellyfish-Fields">Jellyfish Fields</a> can be crafted with grass and stone.
 - **Pebbles and <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>:** hold right-click and release to throw, like a bow, can be placed on the ground with a shift click and then stacked, and also mossy pebbles are used to breed puckoos.
-- <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a>, huge colored mushrooms, Goo, and Bait for luring piranhas.
+- <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Black-Sandstone#black-sand">Black Sand</a> and <a href="Black-Sandstone#black-sandstone">Black Sandstone</a>, huge colored mushrooms, Goo, and Bait for luring piranhas.
 - **Gear and food:** <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a> (diamond and netherite) and <a href="Food#cooked-piranha">Cooked Piranha</a>.
 
 ##### Dense Cloud farming
@@ -110,8 +110,8 @@ Build a column with magma at the bottom, water on top of it, and a blue ice bloc
 - It breaks almost instantly and is easily blown up, so it can be harvested by hand or by machine.
 
 #### Recipes and Advancements
-- Recipes for Pebbles, <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a>, <a href="Food#cooked-piranha">Cooked Piranha</a>, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a>, <a href="Other-Blocks#grass-stone">Grass Stone</a>, the <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the <a href="Clouds#dense-cloud">Dense Cloud</a> variants.
-- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, luring a piranha with bait, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore, and a challenge for visiting every biome the mod adds.
+- Recipes for Pebbles, <a href="Other-Blocks#stick-pile">Stick Piles</a>, <a href="Tools-and-Armour#razor-feather">Razor Feathers</a>, <a href="Food#cooked-piranha">Cooked Piranha</a>, <a href="Black-Sandstone#black-sand">Black Sand</a>, <a href="Other-Blocks#grass-stone">Grass Stone</a>, the <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> and the <a href="Clouds#dense-cloud">Dense Cloud</a> variants.
+- An advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, luring a piranha with bait, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore, and a challenge for visiting every biome the mod adds.
 
 #### Visuals and sound
 - LabPBR normal and specular maps are included for shader packs. Heightmaps and a few blocks still need tweaking.
@@ -193,8 +193,8 @@ A small beta update this time with a couple of bug fixes :)
 - <a href="Palm-Wood-Set#tree-logs-and-wood">Palm leaves</a>, along with the Mystic and <a href="Sky-Wood-Set#tree-logs-and-wood">Sky leaves</a>, are now mined quickly with a hoe and with shears. They were missing from the leaves tag, so no tool was effective on them.
 - Palm logs and palm wood can now be stripped with an axe.
 - Fixed axes not stripping any of the Mystic, Sky, Gilded Sky or Palm logs and wood on the newest NeoForge versions.
-- <a href="Palm-Wood-Set#tree-logs-and-wood">Stripped Palm Wood</a> is now counted as a log, and the palm and gilded sky logs now appear in the log item tags, so they work with recipes and tools that look for logs.
-- Added the missing block and item tags for our blocks, so recipes and other mods that ask for a whole group now accept ours. The Mystic, Sky, Palm and Gilded Sky doors, trapdoors, buttons, pressure plates, stairs, slabs, signs and hanging signs are now in the matching wooden tags. Saplings are now in the sapling tag, <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> in the sand tag, <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> stairs and slabs in the stairs and slabs tags, and the stripped logs and woods and the nether ores in the common `c:` tags. A test now checks that every wood type, sapling and nether ore is tagged on every loader.
+- <a href="Palm-Wood-Set#stripped-palm-wood">Stripped Palm Wood</a> is now counted as a log, and the palm and gilded sky logs now appear in the log item tags, so they work with recipes and tools that look for logs.
+- Added the missing block and item tags for our blocks, so recipes and other mods that ask for a whole group now accept ours. The Mystic, Sky, Palm and Gilded Sky doors, trapdoors, buttons, pressure plates, stairs, slabs, signs and hanging signs are now in the matching wooden tags. Saplings are now in the sapling tag, <a href="Black-Sandstone#black-sand">Black Sand</a> in the sand tag, <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Black-Sandstone#black-sandstone">Black Sandstone</a> stairs and slabs in the stairs and slabs tags, and the stripped logs and woods and the nether ores in the common `c:` tags. A test now checks that every wood type, sapling and nether ore is tagged on every loader.
 - Pebbles no longer destroy other blocks. Placing one used to wipe out redstone, levers and other small blocks on the ground, and pebbles generating in the world could replace tree trunks. They now only take the place of air, or of lava and water, and a pebble placed in water is waterlogged.
 - Jellyfish on beaches now only spawn between Y 62 and 64 and within 5 blocks of water, instead of anywhere on the sand.
 - Fixed signs and hanging signs from every wood type rendering with no board on the newest versions, leaving just floating text. They now show the proper sign, with matching textures for each wood.
@@ -299,8 +299,8 @@ The clouds under the Sky City are redone so they look a bit more natural instead
 #### Blocks
 <img width="100%" alt="New translucent dense clouds" src="https://github.com/user-attachments/assets/07565cd1-c8c7-4d0c-b680-15883b413329" />
 
-- <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Clouds#dense-cloud-bricks">Dense Cloud Brick</a> (and the brick slab and stairs) are now slightly translucent.
-- Added <a href="Clouds#dense-cloud">Dense Cloud Slab</a> and <a href="Clouds#dense-cloud">Dense Cloud Stairs</a>, crafted from <a href="Clouds#dense-cloud">Dense Cloud</a> like the brick versions. They break as easily as <a href="Clouds#dense-cloud">Dense Cloud</a> and give the same floaty slow fall effect when you drop onto them.
+- <a href="Clouds#dense-cloud">Dense Cloud</a> and <a href="Clouds#dense-cloud-brick">Dense Cloud Brick</a> (and the brick slab and stairs) are now slightly translucent.
+- Added <a href="Clouds#dense-cloud-slab">Dense Cloud Slab</a> and <a href="Clouds#dense-cloud-stairs">Dense Cloud Stairs</a>, crafted from <a href="Clouds#dense-cloud">Dense Cloud</a> like the brick versions. They break as easily as <a href="Clouds#dense-cloud">Dense Cloud</a> and give the same floaty slow fall effect when you drop onto them.
   
 
 
@@ -557,10 +557,10 @@ Still a beta release - the Java port remains newer and less battle-tested than t
 - <a href="Other-Blocks#stick-pile">Stick Piles</a> are now craftable from 9 sticks (and back).
 - Diamond and <a href="Tools-and-Armour#netherite-razor-feather">Netherite Razor Feathers</a> now have crafting recipes.
 - <a href="Food#cooked-piranha">Cooked Piranha</a> is now craftable via furnace, smoker, and campfire.
-- <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> can now be crafted by dyeing a batch of sand black.
+- <a href="Black-Sandstone#black-sand">Black Sand</a> can now be crafted by dyeing a batch of sand black.
 
 #### Achievements
-- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
+- Added a full advancement tree: taming a Puckoo, obtaining a Worm, collecting a Bucket of Goo, crafting <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a>, obtaining a <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a>, eating <a href="Food#cooked-piranha">Cooked Piranha</a>, visiting <a href="The-Netherlands">The Netherlands</a> and mining its diamond ore there, and a challenge advancement for visiting every biome this mod adds.
 
 #### Fixed
 - Declared Fabric API and Architectury API as required runtime dependencies, so launchers correctly prompt for them instead of players hitting an unexplained crash.

@@ -101,10 +101,10 @@
 ## Glass
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Black-Sandstone#sand-and-full-blocks"><img src="images/icons/extrabiomes-black_sand.png" width="48" alt="Black Sand" title="Black Sand"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Glass"><img src="images/icons/minecraft-glass.png" width="48" alt="Glass" title="Glass"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Black-Sandstone#black-sand"><img src="images/icons/extrabiomes-black_sand.png" width="48" alt="Black Sand" title="Black Sand"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="https://minecraft.wiki/w/Glass"><img src="images/icons/minecraft-glass.png" width="48" alt="Glass" title="Glass"></a></td></tr>
 </table>
 
-<sub>Furnace: <a href="Black-Sandstone#sand-and-full-blocks">Black Sand</a> (10s, 0.1 XP)</sub>
+<sub>Furnace: <a href="Black-Sandstone#black-sand">Black Sand</a> (10s, 0.1 XP)</sub>
 
 ## Iron Ingot
 
@@ -151,7 +151,7 @@
 ## Smooth Black Sandstone
 
 <table>
-<tr><td align="center" width="80" height="64"><a href="Black-Sandstone#sand-and-full-blocks"><img src="images/icons/extrabiomes-black_sandstone.png" width="48" alt="Black Sandstone" title="Black Sandstone"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Black-Sandstone#sand-and-full-blocks"><img src="images/icons/extrabiomes-smooth_black_sandstone.png" width="48" alt="Smooth Black Sandstone" title="Smooth Black Sandstone"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Black-Sandstone#black-sandstone"><img src="images/icons/extrabiomes-black_sandstone.png" width="48" alt="Black Sandstone" title="Black Sandstone"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Black-Sandstone#smooth-black-sandstone"><img src="images/icons/extrabiomes-smooth_black_sandstone.png" width="48" alt="Smooth Black Sandstone" title="Smooth Black Sandstone"></a></td></tr>
 </table>
 
-<sub>Furnace: <a href="Black-Sandstone#sand-and-full-blocks">Black Sandstone</a> (10s, 0.1 XP)</sub>
+<sub>Furnace: <a href="Black-Sandstone#black-sandstone">Black Sandstone</a> (10s, 0.1 XP)</sub>

@@ -11,12 +11,10 @@ Blocks that don't belong to a larger set. Pebble piles are placed with the Pebbl
 <tr><td colspan="2" align="center"><img src="images/goo_block.png" width="128" alt="Goo"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Mystic-Forest">Mystic Forest</a></td></tr>
 <tr><td><b>Drops</b></td><td>Nothing</td></tr>
-<tr><td><b>Light level</b></td><td>None</td></tr>
+<tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:goo_block</code></td></tr>
 </table>
-
-
 
 Not used in any ExtraBiomes recipes.
 
@@ -40,14 +38,12 @@ Not used in any ExtraBiomes recipes.
 <tr><td colspan="2" align="center"><img src="images/grass_stone.png" width="128" alt="Grass Stone"></td></tr>
 <tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Jellyfish-Fields">Jellyfish Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Other-Blocks#grass-stone">Grass Stone</a></td></tr>
-<tr><td><b>Light level</b></td><td>None</td></tr>
+<tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:grass_stone</code></td></tr>
 </table>
 
-
-
-#### Crafting
+### Crafting
 
 *<a href="Other-Blocks#grass-stone">Grass Stone</a>*
 
@@ -77,14 +73,12 @@ Not used in any ExtraBiomes recipes.
 <tr><td colspan="2" align="center"><img src="images/mossy_pebble_block.png" width="128" alt="Mossy Pebble Pile"></td></tr>
 <tr><td><b>Found in</b></td><td><details><summary><i>Surface:</i> 23 biomes</summary><a href="https://minecraft.wiki/w/Bamboo_Jungle">Bamboo Jungle</a><br><a href="https://minecraft.wiki/w/Birch_Forest">Birch Forest</a><br><a href="Charred-Forest">Charred Forest</a><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Deep-Dark-Green">Deep Dark Green</a><br><a href="Floating-Jungle">Floating Jungle</a><br><a href="https://minecraft.wiki/w/Flower_Forest">Flower Forest</a><br><a href="https://minecraft.wiki/w/Forest">Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="https://minecraft.wiki/w/Grove">Grove</a><br><a href="https://minecraft.wiki/w/Jungle">Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="Jungle-Pillars">Jungle Pillars</a><br><a href="Larch-Forest">Larch Forest</a><br><a href="Lush-Mesa">Lush Mesa</a><br><a href="Lush-Mesa-Bryce">Lush Mesa Bryce</a><br><a href="Moorlands">Moorlands</a><br><a href="https://minecraft.wiki/w/Old_Growth_Birch_Forest">Old Growth Birch Forest</a><br><a href="https://minecraft.wiki/w/Pale_Garden">Pale Garden</a><br><a href="https://minecraft.wiki/w/Plains">Plains</a><br><a href="https://minecraft.wiki/w/Sparse_Jungle">Sparse Jungle</a><br><a href="https://minecraft.wiki/w/Sunflower_Plains">Sunflower Plains</a></details></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Other-Items#mossy-pebble">Mossy Pebble</a> (from a pile of 1)<br>2 × <a href="Other-Items#mossy-pebble">Mossy Pebble</a> (from a pile of 2)<br>3 × <a href="Other-Items#mossy-pebble">Mossy Pebble</a> (from a pile of 3)</td></tr>
-<tr><td><b>Light level</b></td><td>None</td></tr>
+<tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:mossy_pebble_block</code></td></tr>
 </table>
 
-
-
-#### Crafting
+### Crafting
 
 *<a href="Other-Items#mossy-pebble">Mossy Pebble</a>*
 
@@ -94,7 +88,7 @@ Not used in any ExtraBiomes recipes.
 
 <sub>Shapeless: 1× <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a></sub>
 
-#### Used in
+### Used in
 
 *<a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>*
 
@@ -125,14 +119,12 @@ Not used in any ExtraBiomes recipes.
 <tr><td colspan="2" align="center"><img src="images/pebble_block.png" width="128" alt="Pebble Pile"></td></tr>
 <tr><td><b>Found in</b></td><td><details><summary><i>Surface:</i> 23 biomes</summary><a href="https://minecraft.wiki/w/Bamboo_Jungle">Bamboo Jungle</a><br><a href="https://minecraft.wiki/w/Birch_Forest">Birch Forest</a><br><a href="Charred-Forest">Charred Forest</a><br><a href="https://minecraft.wiki/w/Dark_Forest">Dark Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Deep-Dark-Green">Deep Dark Green</a><br><a href="Floating-Jungle">Floating Jungle</a><br><a href="https://minecraft.wiki/w/Flower_Forest">Flower Forest</a><br><a href="https://minecraft.wiki/w/Forest">Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="https://minecraft.wiki/w/Grove">Grove</a><br><a href="https://minecraft.wiki/w/Jungle">Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="Jungle-Pillars">Jungle Pillars</a><br><a href="Larch-Forest">Larch Forest</a><br><a href="Lush-Mesa">Lush Mesa</a><br><a href="Lush-Mesa-Bryce">Lush Mesa Bryce</a><br><a href="Moorlands">Moorlands</a><br><a href="https://minecraft.wiki/w/Old_Growth_Birch_Forest">Old Growth Birch Forest</a><br><a href="https://minecraft.wiki/w/Pale_Garden">Pale Garden</a><br><a href="https://minecraft.wiki/w/Plains">Plains</a><br><a href="https://minecraft.wiki/w/Sparse_Jungle">Sparse Jungle</a><br><a href="https://minecraft.wiki/w/Sunflower_Plains">Sunflower Plains</a></details></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Other-Items#pebble">Pebble</a> (from a pile of 1)<br>2 × <a href="Other-Items#pebble">Pebble</a> (from a pile of 2)<br>3 × <a href="Other-Items#pebble">Pebble</a> (from a pile of 3)</td></tr>
-<tr><td><b>Light level</b></td><td>None</td></tr>
+<tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:pebble_block</code></td></tr>
 </table>
 
-
-
-#### Crafting
+### Crafting
 
 *Pebble*
 
@@ -142,7 +134,7 @@ Not used in any ExtraBiomes recipes.
 
 <sub>Shapeless: 1× <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a></sub>
 
-#### Used in
+### Used in
 
 *Cobblestone*
 
@@ -175,14 +167,12 @@ Not used in any ExtraBiomes recipes.
 <tr><td colspan="2" align="center"><img src="images/stick_pile.png" width="128" alt="Stick Pile"></td></tr>
 <tr><td><b>Found in</b></td><td><details><summary><i>Surface:</i> 18 biomes</summary><a href="https://minecraft.wiki/w/Bamboo_Jungle">Bamboo Jungle</a><br><a href="https://minecraft.wiki/w/Birch_Forest">Birch Forest</a><br><a href="Charred-Forest">Charred Forest</a><br><a href="Deep-Dark-Forest">Deep Dark Forest</a><br><a href="Deep-Dark-Green">Deep Dark Green</a><br><a href="Floating-Jungle">Floating Jungle</a><br><a href="https://minecraft.wiki/w/Flower_Forest">Flower Forest</a><br><a href="https://minecraft.wiki/w/Forest">Forest</a><br><a href="Fungle-Jungle">Fungle Jungle</a><br><a href="https://minecraft.wiki/w/Grove">Grove</a><br><a href="https://minecraft.wiki/w/Jungle">Jungle</a><br><a href="Jungle-Marsh">Jungle Marsh</a><br><a href="Jungle-Pillars">Jungle Pillars</a><br><a href="Lush-Mesa">Lush Mesa</a><br><a href="Lush-Mesa-Bryce">Lush Mesa Bryce</a><br><a href="https://minecraft.wiki/w/Old_Growth_Birch_Forest">Old Growth Birch Forest</a><br><a href="https://minecraft.wiki/w/Pale_Garden">Pale Garden</a><br><a href="https://minecraft.wiki/w/Sparse_Jungle">Sparse Jungle</a></details><br><br><i>Structures:</i><br>Windmills</td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Other-Blocks#stick-pile">Stick Pile</a></td></tr>
-<tr><td><b>Light level</b></td><td>None</td></tr>
+<tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>Yes</td></tr>
 <tr><td><b>ID</b></td><td><code>extrabiomes:stick_pile</code></td></tr>
 </table>
 
-
-
-#### Crafting
+### Crafting
 
 *<a href="Other-Blocks#stick-pile">Stick Pile</a>*
 
@@ -194,7 +184,7 @@ Not used in any ExtraBiomes recipes.
 
 <sub>9× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
-#### Used in
+### Used in
 
 *Stick*
 
