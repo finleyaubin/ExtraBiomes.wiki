@@ -136,13 +136,13 @@ The deep dark forest is a once beautiful forest biome, now corrupted by sculk.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-07-12 | Bedrock | Added: Added to Bedrock as a very rare Overworld surface biome: a once lovely forest of spruce and dark oak trees, now infested with sculk. | [Bedrock 3.1.0-beta-1](Bedrock-3.1#310-beta-1) · [`d3de5eb88`](https://github.com/finleyaubin/ExtraBiomes/commit/d3de5eb88) |
-| 2026-07-17 | Bedrock | Changed: Reworked into a mix of a roofed forest and a mega taiga, given a thick black fog, and made very rare. | [Bedrock 3.1.0-beta-1](Bedrock-3.1#310-beta-1) · [`1c5fba5ad`](https://github.com/finleyaubin/ExtraBiomes/commit/1c5fba5ad) |
-| 2026-09-08 | Java | Ported: Came to Java Edition as a sculk-corrupted forest, with villages able to spawn in it. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
-| 2026-09-11 | Bedrock | Added: Villages can now spawn in the forest, as in other taiga-style biomes. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
-| 2026-09-27 | Java | Changed: The fog now looks the same as on Bedrock on Minecraft versions that support it. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`0779affab`](https://github.com/finleyaubin/ExtraBiomes/commit/0779affab) |
-| 2026-09-30 | Java | Changed: The forest now grows only at the surface and about 30 blocks above it, so the caves underground are no longer full of sculk. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`4fbf35213`](https://github.com/finleyaubin/ExtraBiomes/commit/4fbf35213) |
-| 2026-11-30 | Java | Changed: Made about a quarter smaller in Java Edition. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
+| 12/07/2026 | Bedrock | Added: Added to Bedrock as a very rare Overworld surface biome: a once lovely forest of spruce and dark oak trees, now infested with sculk. | [Bedrock 3.1.0-beta-1](Bedrock-3.1#310-beta-1) · [`d3de5eb88`](https://github.com/finleyaubin/ExtraBiomes/commit/d3de5eb88) |
+| 17/07/2026 | Bedrock | Changed: Reworked into a mix of a roofed forest and a mega taiga, given a thick black fog, and made very rare. | [Bedrock 3.1.0-beta-1](Bedrock-3.1#310-beta-1) · [`1c5fba5ad`](https://github.com/finleyaubin/ExtraBiomes/commit/1c5fba5ad) |
+| 08/09/2026 | Java | Ported: Came to Java Edition as a sculk-corrupted forest, with villages able to spawn in it. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 11/09/2026 | Bedrock | Added: Villages can now spawn in the forest, as in other taiga-style biomes. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 27/09/2026 | Java | Changed: The fog now looks the same as on Bedrock on Minecraft versions that support it. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`0779affab`](https://github.com/finleyaubin/ExtraBiomes/commit/0779affab) |
+| 30/09/2026 | Java | Changed: The forest now grows only at the surface and about 30 blocks above it, so the caves underground are no longer full of sculk. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`4fbf35213`](https://github.com/finleyaubin/ExtraBiomes/commit/4fbf35213) |
+| 30/11/2026 | Java | Changed: Made about a quarter smaller in Java Edition. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

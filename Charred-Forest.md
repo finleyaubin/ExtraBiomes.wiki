@@ -127,17 +127,17 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The Charred Forest was added to the Bedrock version as a burnt biome of scorched ground, fire and smoke. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2023-06-14 | Bedrock | Changed: Updated for Minecraft 1.20, with the burnt trees, fire and smoke reworked to match. | [`977b049ae`](https://github.com/finleyaubin/ExtraBiomes/commit/977b049ae) |
-| 2025-10-10 | Bedrock | Changed: The Charred Forest was reworked for the new Bedrock biome format and now generates properly. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
-| 2026-07-05 | Bedrock | Changed: Animals that spawn here now include the warm-climate variants, like the other hot biomes. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
-| 2026-07-24 | Java | Ported: The Charred Forest arrived in the Java version as a burnt forest with petrified trees, smoke, fire and a thick smoky fog. | [Java 3.10.0](Java-3.10#3100) · [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
-| 2026-08-26 | Java | Fixed: The Charred Forest now spreads through the full underground height range, like the other rare biomes. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`42954d4af`](https://github.com/finleyaubin/ExtraBiomes/commit/42954d4af) |
-| 2026-09-27 | Java | Changed: The fog in the Charred Forest now matches the Bedrock version. | [`0779affab`](https://github.com/finleyaubin/ExtraBiomes/commit/0779affab) |
-| 2026-10-05 | Java | Changed: The Charred Forest was almost impossible to find, so it now has a much wider range of places to appear. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 2026-10-12 | Java | Fixed: Charred trees now grow from single saplings; before, saplings planted in the Charred Forest did not grow. | [Java 3.10.0-beta-12](Java-3.10#3100-beta-12) · [`df15ed9b1`](https://github.com/finleyaubin/ExtraBiomes/commit/df15ed9b1) |
-| 2026-12-13 | Java | Changed: The Charred Forest is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-12-13 | Java | Changed: Cows, pigs and chickens can now spawn with the warm coat here, like the other hot biomes. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 03/11/2022 | Bedrock | Added: The Charred Forest was added to the Bedrock version as a burnt biome of scorched ground, fire and smoke. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 14/06/2023 | Bedrock | Changed: Updated for Minecraft 1.20, with the burnt trees, fire and smoke reworked to match. | [`977b049ae`](https://github.com/finleyaubin/ExtraBiomes/commit/977b049ae) |
+| 10/10/2025 | Bedrock | Changed: The Charred Forest was reworked for the new Bedrock biome format and now generates properly. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 05/07/2026 | Bedrock | Changed: Animals that spawn here now include the warm-climate variants, like the other hot biomes. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 24/07/2026 | Java | Ported: The Charred Forest arrived in the Java version as a burnt forest with petrified trees, smoke, fire and a thick smoky fog. | [Java 3.10.0](Java-3.10#3100) · [`b9cc0ba01`](https://github.com/finleyaubin/ExtraBiomes/commit/b9cc0ba01) |
+| 26/08/2026 | Java | Fixed: The Charred Forest now spreads through the full underground height range, like the other rare biomes. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`42954d4af`](https://github.com/finleyaubin/ExtraBiomes/commit/42954d4af) |
+| 27/09/2026 | Java | Changed: The fog in the Charred Forest now matches the Bedrock version. | [`0779affab`](https://github.com/finleyaubin/ExtraBiomes/commit/0779affab) |
+| 05/10/2026 | Java | Changed: The Charred Forest was almost impossible to find, so it now has a much wider range of places to appear. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 12/10/2026 | Java | Fixed: Charred trees now grow from single saplings; before, saplings planted in the Charred Forest did not grow. | [Java 3.10.0-beta-12](Java-3.10#3100-beta-12) · [`df15ed9b1`](https://github.com/finleyaubin/ExtraBiomes/commit/df15ed9b1) |
+| 13/12/2026 | Java | Changed: The Charred Forest is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 13/12/2026 | Java | Changed: Cows, pigs and chickens can now spawn with the warm coat here, like the other hot biomes. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

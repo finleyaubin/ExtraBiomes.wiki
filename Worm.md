@@ -62,17 +62,17 @@ See [Recipes](Recipes) for how to make them.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The worm first appeared in the Bedrock version of the mod. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2026-07-09 | Bedrock | Fixed: Fixed a bug affecting worms in the rain. | [Bedrock 3.0.0](Bedrock-3.0#300) |
-| 2026-07-30 | Java | Ported: Worms were brought over to the Java version of the mod. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
-| 2026-08-22 | Java | Added: Worms can be placed in the world by right-clicking them from the item, and the worm item gained a small wiggling animation. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`82d01e741`](https://github.com/finleyaubin/ExtraBiomes/commit/82d01e741) |
-| 2026-08-28 | Java | Changed: Worms now appear based on the weather: rarely in clear weather, often in rain, and always in thunderstorms. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
-| 2026-09-09 | Java | Added: Shift-clicking a worm picks it up as an item, and a renamed worm keeps its name. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`6e432f32d`](https://github.com/finleyaubin/ExtraBiomes/commit/6e432f32d) |
-| 2026-09-12 | Bedrock | Added: Worms can be picked up by shift-clicking, keeping their name, and placed back from the item. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`f15ef36c6`](https://github.com/finleyaubin/ExtraBiomes/commit/f15ef36c6) |
-| 2026-10-01 | Bedrock | Changed: The worm spawn egg got its own custom picture, matching the Java version. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
-| 2026-10-03 | Java | Added: Two worms placed in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
-| 2026-10-10 | Bedrock | Added: Two worms in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
-| 2026-10-25 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`4215c84bb`](https://github.com/finleyaubin/ExtraBiomes/commit/4215c84bb) |
+| 03/11/2022 | Bedrock | Added: The worm first appeared in the Bedrock version of the mod. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 09/07/2026 | Bedrock | Fixed: Fixed a bug affecting worms in the rain. | [Bedrock 3.0.0](Bedrock-3.0#300) |
+| 30/07/2026 | Java | Ported: Worms were brought over to the Java version of the mod. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 22/08/2026 | Java | Added: Worms can be placed in the world by right-clicking them from the item, and the worm item gained a small wiggling animation. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`82d01e741`](https://github.com/finleyaubin/ExtraBiomes/commit/82d01e741) |
+| 28/08/2026 | Java | Changed: Worms now appear based on the weather: rarely in clear weather, often in rain, and always in thunderstorms. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 09/09/2026 | Java | Added: Shift-clicking a worm picks it up as an item, and a renamed worm keeps its name. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`6e432f32d`](https://github.com/finleyaubin/ExtraBiomes/commit/6e432f32d) |
+| 12/09/2026 | Bedrock | Added: Worms can be picked up by shift-clicking, keeping their name, and placed back from the item. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`f15ef36c6`](https://github.com/finleyaubin/ExtraBiomes/commit/f15ef36c6) |
+| 01/10/2026 | Bedrock | Changed: The worm spawn egg got its own custom picture, matching the Java version. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
+| 03/10/2026 | Java | Added: Two worms placed in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
+| 10/10/2026 | Bedrock | Added: Two worms in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
+| 25/10/2026 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`4215c84bb`](https://github.com/finleyaubin/ExtraBiomes/commit/4215c84bb) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

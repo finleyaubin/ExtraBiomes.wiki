@@ -79,18 +79,18 @@ See [Recipes](Recipes) for how to make them.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2023-07-18 | Bedrock | Added: Puckoos were added to the Bedrock addon as a chicken, koi and duck hybrid, though not every behaviour was in yet. | [`471865a38`](https://github.com/finleyaubin/ExtraBiomes/commit/471865a38) |
-| 2023-07-24 | Bedrock | Added: Puckoos came in male and female forms, spawn naturally in their biomes, look startled when a player or another puckoo stares at them up close, and eat mossy pebbles and drop the pebbles. | [`453bf21fa`](https://github.com/finleyaubin/ExtraBiomes/commit/453bf21fa) |
-| 2023-08-21 | Bedrock | Added: Puckoos can be ridden like a horse. | [`87271523e`](https://github.com/finleyaubin/ExtraBiomes/commit/87271523e) |
-| 2023-11-11 | Java | Added: Puckoos get random colours and koi markings that are kept when the world is saved and loaded again. | [`3eb063dcf`](https://github.com/finleyaubin/ExtraBiomes/commit/3eb063dcf) |
-| 2026-08-15 | Bedrock | Added: Puckoos gained ambient and cry sounds made from distorted peacock recordings. | [Bedrock 3.1.0-beta-2](Bedrock-3.1#310-beta-2) · [`eeba0ff63`](https://github.com/finleyaubin/ExtraBiomes/commit/eeba0ff63) |
-| 2026-08-22 | Bedrock | Changed: Puckoos now walk to nearby mossy pebbles and eat them reliably once they arrive. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`ac440d1ae`](https://github.com/finleyaubin/ExtraBiomes/commit/ac440d1ae) |
-| 2026-08-22 | Java | Ported: Puckoos were released in the Java version as part of the first Java build, with their own spawn eggs. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`75ddb6f2a`](https://github.com/finleyaubin/ExtraBiomes/commit/75ddb6f2a) |
-| 2026-08-23 | Java | Added: Puckoos can be tamed in the Java version by riding them until they stop bucking you off. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-24 | Java | Added: Puckoos can be tamed by feeding them <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>, have their own sounds, and show their saddle when ridden. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`6efb4190d`](https://github.com/finleyaubin/ExtraBiomes/commit/6efb4190d) |
-| 2026-08-28 | Java | Added: Puckoos can spawn naturally on beaches in the Java version. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
-| 2026-09-08 | Java | Changed: Puckoos are about twice as common on beaches in the Java version. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`8c8d083a0`](https://github.com/finleyaubin/ExtraBiomes/commit/8c8d083a0) |
-| 2026-09-28 | Java | Fixed: Puckoos can have saddles equipped again on newer Minecraft versions. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`0014c0e8a`](https://github.com/finleyaubin/ExtraBiomes/commit/0014c0e8a) |
+| 18/07/2023 | Bedrock | Added: Puckoos were added to the Bedrock addon as a chicken, koi and duck hybrid, though not every behaviour was in yet. | [`471865a38`](https://github.com/finleyaubin/ExtraBiomes/commit/471865a38) |
+| 24/07/2023 | Bedrock | Added: Puckoos came in male and female forms, spawn naturally in their biomes, look startled when a player or another puckoo stares at them up close, and eat mossy pebbles and drop the pebbles. | [`453bf21fa`](https://github.com/finleyaubin/ExtraBiomes/commit/453bf21fa) |
+| 21/08/2023 | Bedrock | Added: Puckoos can be ridden like a horse. | [`87271523e`](https://github.com/finleyaubin/ExtraBiomes/commit/87271523e) |
+| 11/11/2023 | Java | Added: Puckoos get random colours and koi markings that are kept when the world is saved and loaded again. | [`3eb063dcf`](https://github.com/finleyaubin/ExtraBiomes/commit/3eb063dcf) |
+| 15/08/2026 | Bedrock | Added: Puckoos gained ambient and cry sounds made from distorted peacock recordings. | [Bedrock 3.1.0-beta-2](Bedrock-3.1#310-beta-2) · [`eeba0ff63`](https://github.com/finleyaubin/ExtraBiomes/commit/eeba0ff63) |
+| 22/08/2026 | Bedrock | Changed: Puckoos now walk to nearby mossy pebbles and eat them reliably once they arrive. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`ac440d1ae`](https://github.com/finleyaubin/ExtraBiomes/commit/ac440d1ae) |
+| 22/08/2026 | Java | Ported: Puckoos were released in the Java version as part of the first Java build, with their own spawn eggs. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`75ddb6f2a`](https://github.com/finleyaubin/ExtraBiomes/commit/75ddb6f2a) |
+| 23/08/2026 | Java | Added: Puckoos can be tamed in the Java version by riding them until they stop bucking you off. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 24/08/2026 | Java | Added: Puckoos can be tamed by feeding them <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>, have their own sounds, and show their saddle when ridden. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`6efb4190d`](https://github.com/finleyaubin/ExtraBiomes/commit/6efb4190d) |
+| 28/08/2026 | Java | Added: Puckoos can spawn naturally on beaches in the Java version. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 08/09/2026 | Java | Changed: Puckoos are about twice as common on beaches in the Java version. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`8c8d083a0`](https://github.com/finleyaubin/ExtraBiomes/commit/8c8d083a0) |
+| 28/09/2026 | Java | Fixed: Puckoos can have saddles equipped again on newer Minecraft versions. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`0014c0e8a`](https://github.com/finleyaubin/ExtraBiomes/commit/0014c0e8a) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

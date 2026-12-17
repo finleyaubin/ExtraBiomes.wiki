@@ -115,17 +115,17 @@ See [Desert Temples](Desert-Temples).
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Desert Bryce was added to the Bedrock version as a desert with towering Bryce pillars. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2025-10-10 | Bedrock | Fixed: Desert Bryce was fixed so that it generates in the world. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
-| 2026-08-07 | Java | Changed: The Bryce pillars in Desert Bryce were made less common. | [`9b6f1cf65`](https://github.com/finleyaubin/ExtraBiomes/commit/9b6f1cf65) |
-| 2026-08-07 | Java | Changed: Desert Bryce's pillars were brought in line with how they look in the Bedrock version. | [`6cee1ae63`](https://github.com/finleyaubin/ExtraBiomes/commit/6cee1ae63) |
-| 2026-08-28 | Java | Changed: The Bryce pillars were reshaped into sturdier, better-looking spires. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`ccde2fee1`](https://github.com/finleyaubin/ExtraBiomes/commit/ccde2fee1) |
-| 2026-10-20 | Java | Ported: Desert Bryce arrived in the Java version as a desert with towering Bryce pillars. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
-| 2026-11-16 | Java | Changed: Desert Bryce was reworked: its pillars are now taller smooth sandstone with bands of other stone, and each is capped with sand. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`11be18143`](https://github.com/finleyaubin/ExtraBiomes/commit/11be18143) |
-| 2026-11-23 | Java | Added: Desert Bryce got its own desert temple, with four towers and dripstone spikes covering it. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
-| 2026-11-28 | Java | Fixed: Bryce pillars no longer reach too far into the world while it generates, which had been causing errors. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`b7097fd26`](https://github.com/finleyaubin/ExtraBiomes/commit/b7097fd26) |
-| 2026-11-29 | Java | Changed: Desert Bryce was made bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-12-12 | Java | Changed: Rabbits now spawn in Desert Bryce. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 03/11/2022 | Bedrock | Added: Desert Bryce was added to the Bedrock version as a desert with towering Bryce pillars. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 10/10/2025 | Bedrock | Fixed: Desert Bryce was fixed so that it generates in the world. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 07/08/2026 | Java | Changed: The Bryce pillars in Desert Bryce were made less common. | [`9b6f1cf65`](https://github.com/finleyaubin/ExtraBiomes/commit/9b6f1cf65) |
+| 07/08/2026 | Java | Changed: Desert Bryce's pillars were brought in line with how they look in the Bedrock version. | [`6cee1ae63`](https://github.com/finleyaubin/ExtraBiomes/commit/6cee1ae63) |
+| 28/08/2026 | Java | Changed: The Bryce pillars were reshaped into sturdier, better-looking spires. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`ccde2fee1`](https://github.com/finleyaubin/ExtraBiomes/commit/ccde2fee1) |
+| 20/10/2026 | Java | Ported: Desert Bryce arrived in the Java version as a desert with towering Bryce pillars. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 16/11/2026 | Java | Changed: Desert Bryce was reworked: its pillars are now taller smooth sandstone with bands of other stone, and each is capped with sand. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`11be18143`](https://github.com/finleyaubin/ExtraBiomes/commit/11be18143) |
+| 23/11/2026 | Java | Added: Desert Bryce got its own desert temple, with four towers and dripstone spikes covering it. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+| 28/11/2026 | Java | Fixed: Bryce pillars no longer reach too far into the world while it generates, which had been causing errors. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`b7097fd26`](https://github.com/finleyaubin/ExtraBiomes/commit/b7097fd26) |
+| 29/11/2026 | Java | Changed: Desert Bryce was made bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 12/12/2026 | Java | Changed: Rabbits now spawn in Desert Bryce. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

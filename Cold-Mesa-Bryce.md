@@ -123,15 +123,15 @@ Also like the frozen mesa plateau, this is a variant of the frozen mesa, but ins
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Cold Mesa Bryce is added to the Bedrock edition as a cold mesa with Bryce pillars. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2025-10-10 | Bedrock | Fixed: Cold Mesa Bryce now generates in Bedrock worlds. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
-| 2025-10-10 | Bedrock | Changed: Cold Mesa Bryce now also takes over parts of Ice Plains and <a href="https://minecraft.wiki/w/Snowy_Slopes">Snowy Slopes</a> in Bedrock worlds. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
-| 2026-06-03 | Bedrock | Added: Cold Mesa Bryce gets its own water, grass and foliage colours in Bedrock. | [`1ee530739`](https://github.com/finleyaubin/ExtraBiomes/commit/1ee530739) |
-| 2026-07-05 | Bedrock | Changed: Cold Mesa Bryce now spawns the cold-coat farm animals, cold frogs, snow foxes and white rabbits that the vanilla cold biomes have. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
-| 2026-08-07 | Java | Ported: The Java Edition version of Cold Mesa Bryce gets the same Bryce pillars as the Bedrock version. | [`6cee1ae63`](https://github.com/finleyaubin/ExtraBiomes/commit/6cee1ae63) |
-| 2026-08-28 | Java | Changed: The Bryce pillars that give this biome its look are reworked for sturdier, better-shaped spires. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`076262da1`](https://github.com/finleyaubin/ExtraBiomes/commit/076262da1) |
-| 2026-10-20 | Java | Added: Cold Mesa Bryce is released in Java Edition as a cold mesa with Bryce pillars. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
-| 2026-11-29 | Java | Changed: Cold Mesa Bryce is now bigger and easier to find in the world. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
+| 03/11/2022 | Bedrock | Added: Cold Mesa Bryce is added to the Bedrock edition as a cold mesa with Bryce pillars. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 10/10/2025 | Bedrock | Fixed: Cold Mesa Bryce now generates in Bedrock worlds. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 10/10/2025 | Bedrock | Changed: Cold Mesa Bryce now also takes over parts of Ice Plains and <a href="https://minecraft.wiki/w/Snowy_Slopes">Snowy Slopes</a> in Bedrock worlds. | [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 03/06/2026 | Bedrock | Added: Cold Mesa Bryce gets its own water, grass and foliage colours in Bedrock. | [`1ee530739`](https://github.com/finleyaubin/ExtraBiomes/commit/1ee530739) |
+| 05/07/2026 | Bedrock | Changed: Cold Mesa Bryce now spawns the cold-coat farm animals, cold frogs, snow foxes and white rabbits that the vanilla cold biomes have. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 07/08/2026 | Java | Ported: The Java Edition version of Cold Mesa Bryce gets the same Bryce pillars as the Bedrock version. | [`6cee1ae63`](https://github.com/finleyaubin/ExtraBiomes/commit/6cee1ae63) |
+| 28/08/2026 | Java | Changed: The Bryce pillars that give this biome its look are reworked for sturdier, better-shaped spires. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`076262da1`](https://github.com/finleyaubin/ExtraBiomes/commit/076262da1) |
+| 20/10/2026 | Java | Added: Cold Mesa Bryce is released in Java Edition as a cold mesa with Bryce pillars. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 29/11/2026 | Java | Changed: Cold Mesa Bryce is now bigger and easier to find in the world. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

@@ -128,14 +128,14 @@ The shattered swamp is a variant of the [swamp](https://minecraft.wiki/w/Swamp),
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Shattered Swamp was first added to the Bedrock version. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2025-10-19 | Bedrock | Changed: The rate at which Shattered Swamp generates in the world was adjusted. | [`65aa4fdd6`](https://github.com/finleyaubin/ExtraBiomes/commit/65aa4fdd6) |
-| 2025-12-17 | Bedrock | Added: Shattered Swamp got its own fog, sky, grass, foliage and water colours. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`06323fb5c`](https://github.com/finleyaubin/ExtraBiomes/commit/06323fb5c) |
-| 2026-07-09 | Bedrock | Changed: Shattered Swamp was redesigned, with stone and tuff pillars, moss patches and bamboo. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) |
-| 2026-07-19 | Java | Ported: Shattered Swamp was ported to the Java version. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
-| 2026-10-20 | Java | Added: Shattered Swamp arrived in Java 3.10.0 as a swamp with stone and tuff pillars, moss patches and bamboo. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
-| 2026-11-29 | Java | Added: Swamp huts and abandoned camps now generate in Shattered Swamp. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
-| 2026-11-29 | Java | Changed: Shattered Swamp is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
+| 03/11/2022 | Bedrock | Added: Shattered Swamp was first added to the Bedrock version. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 19/10/2025 | Bedrock | Changed: The rate at which Shattered Swamp generates in the world was adjusted. | [`65aa4fdd6`](https://github.com/finleyaubin/ExtraBiomes/commit/65aa4fdd6) |
+| 17/12/2025 | Bedrock | Added: Shattered Swamp got its own fog, sky, grass, foliage and water colours. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`06323fb5c`](https://github.com/finleyaubin/ExtraBiomes/commit/06323fb5c) |
+| 09/07/2026 | Bedrock | Changed: Shattered Swamp was redesigned, with stone and tuff pillars, moss patches and bamboo. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) |
+| 19/07/2026 | Java | Ported: Shattered Swamp was ported to the Java version. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 20/10/2026 | Java | Added: Shattered Swamp arrived in Java 3.10.0 as a swamp with stone and tuff pillars, moss patches and bamboo. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 29/11/2026 | Java | Added: Swamp huts and abandoned camps now generate in Shattered Swamp. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
+| 29/11/2026 | Java | Changed: Shattered Swamp is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`8dfe222bf`](https://github.com/finleyaubin/ExtraBiomes/commit/8dfe222bf) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

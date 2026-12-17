@@ -88,17 +88,17 @@ See [Recipes](Recipes) for how to make them.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Piranhas were added to the Bedrock edition, along with cooked piranha to eat. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2026-07-07 | Bedrock | Fixed: Fixed a bug with how piranhas behaved in their dead state on Bedrock. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`f8abc0990`](https://github.com/finleyaubin/ExtraBiomes/commit/f8abc0990) |
-| 2026-07-30 | Java | Ported: Piranhas were ported to the Java edition as a new mob that swims in jungle and swamp water. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
-| 2026-08-22 | Java | Changed: Piranhas now come in small, normal and large sizes, and they swim properly toward bait instead of staring at it. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`0b56236b1`](https://github.com/finleyaubin/ExtraBiomes/commit/0b56236b1) |
-| 2026-08-23 | Java | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> can be made in a furnace, smoker or campfire. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`8cd0b021b`](https://github.com/finleyaubin/ExtraBiomes/commit/8cd0b021b) |
-| 2026-08-28 | Java | Changed: Piranhas no longer attack tamed animals, and a config option makes them less aggressive. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
-| 2026-08-28 | Java | Changed: Bait can be picked up and thrown again after it lands, and it keeps its remaining health. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
-| 2026-10-01 | Bedrock | Changed: Bedrock piranhas got their own spawn egg picture, ported from Java. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
-| 2026-11-16 | Java | Changed: Raw and cooked piranha restore more hunger. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
-| 2026-11-23 | Java | Changed: Piranha textures on Java were rebuilt with surface depth detail. | [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
-| 2026-12-12 | Java | Changed: Raw and cooked piranha now count as fish and as food for wolves, and raw piranha is safe to eat raw. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`a87c068de`](https://github.com/finleyaubin/ExtraBiomes/commit/a87c068de) |
+| 03/11/2022 | Bedrock | Added: Piranhas were added to the Bedrock edition, along with cooked piranha to eat. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 07/07/2026 | Bedrock | Fixed: Fixed a bug with how piranhas behaved in their dead state on Bedrock. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`f8abc0990`](https://github.com/finleyaubin/ExtraBiomes/commit/f8abc0990) |
+| 30/07/2026 | Java | Ported: Piranhas were ported to the Java edition as a new mob that swims in jungle and swamp water. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 22/08/2026 | Java | Changed: Piranhas now come in small, normal and large sizes, and they swim properly toward bait instead of staring at it. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`0b56236b1`](https://github.com/finleyaubin/ExtraBiomes/commit/0b56236b1) |
+| 23/08/2026 | Java | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> can be made in a furnace, smoker or campfire. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`8cd0b021b`](https://github.com/finleyaubin/ExtraBiomes/commit/8cd0b021b) |
+| 28/08/2026 | Java | Changed: Piranhas no longer attack tamed animals, and a config option makes them less aggressive. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 28/08/2026 | Java | Changed: Bait can be picked up and thrown again after it lands, and it keeps its remaining health. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
+| 01/10/2026 | Bedrock | Changed: Bedrock piranhas got their own spawn egg picture, ported from Java. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
+| 16/11/2026 | Java | Changed: Raw and cooked piranha restore more hunger. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
+| 23/11/2026 | Java | Changed: Piranha textures on Java were rebuilt with surface depth detail. | [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
+| 12/12/2026 | Java | Changed: Raw and cooked piranha now count as fish and as food for wolves, and raw piranha is safe to eat raw. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`a87c068de`](https://github.com/finleyaubin/ExtraBiomes/commit/a87c068de) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

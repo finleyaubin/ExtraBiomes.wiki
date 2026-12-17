@@ -68,15 +68,15 @@ Nothing. This mob has no loot table.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The mob first appeared in the Bedrock edition as the Hopping Spore. | [`b66fbdf3a`](https://github.com/finleyaubin/ExtraBiomes/commit/b66fbdf3a) |
-| 2025-08-29 | Bedrock | Changed: Renamed from Hopping Spore to Hoppleshroom. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`f9cb56383`](https://github.com/finleyaubin/ExtraBiomes/commit/f9cb56383) |
-| 2026-07-06 | Bedrock | Fixed: Fixed hoppleshrooms not spawning in the Bedrock edition. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`09cc88a96`](https://github.com/finleyaubin/ExtraBiomes/commit/09cc88a96) |
-| 2026-07-07 | Bedrock | Added: Added a glowing variant of the hoppleshroom to its spawns. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`f8abc0990`](https://github.com/finleyaubin/ExtraBiomes/commit/f8abc0990) |
-| 2026-07-30 | Java | Ported: Hoppleshrooms arrived in the Java edition as a new mob with their own spawn egg. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
-| 2026-08-22 | Java | Changed: Hoppleshrooms now take 12 less damage from falls. | [`83b9fc9e1`](https://github.com/finleyaubin/ExtraBiomes/commit/83b9fc9e1) |
-| 2026-08-24 | Java | Fixed: Fixed how hoppleshrooms hop, so they move by hopping rather than walking. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`8cdf4712e`](https://github.com/finleyaubin/ExtraBiomes/commit/8cdf4712e) |
-| 2026-08-26 | Java | Changed: Hoppleshroom spawns are now chosen by biome tag, so mushroom biomes from other mods can get them too. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`7f82f3000`](https://github.com/finleyaubin/ExtraBiomes/commit/7f82f3000) |
-| 2026-09-23 | Java | Added: Hoppleshrooms got their own spawn egg picture in the Java edition. | [`1e094fd80`](https://github.com/finleyaubin/ExtraBiomes/commit/1e094fd80) |
+| 03/11/2022 | Bedrock | Added: The mob first appeared in the Bedrock edition as the Hopping Spore. | [`b66fbdf3a`](https://github.com/finleyaubin/ExtraBiomes/commit/b66fbdf3a) |
+| 29/08/2025 | Bedrock | Changed: Renamed from Hopping Spore to Hoppleshroom. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`f9cb56383`](https://github.com/finleyaubin/ExtraBiomes/commit/f9cb56383) |
+| 06/07/2026 | Bedrock | Fixed: Fixed hoppleshrooms not spawning in the Bedrock edition. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`09cc88a96`](https://github.com/finleyaubin/ExtraBiomes/commit/09cc88a96) |
+| 07/07/2026 | Bedrock | Added: Added a glowing variant of the hoppleshroom to its spawns. | [Bedrock 3.0.0](Bedrock-3.0#300) · [`f8abc0990`](https://github.com/finleyaubin/ExtraBiomes/commit/f8abc0990) |
+| 30/07/2026 | Java | Ported: Hoppleshrooms arrived in the Java edition as a new mob with their own spawn egg. | [Java 3.10.0-beta-1](Java-3.10#3100-beta-1) · [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 22/08/2026 | Java | Changed: Hoppleshrooms now take 12 less damage from falls. | [`83b9fc9e1`](https://github.com/finleyaubin/ExtraBiomes/commit/83b9fc9e1) |
+| 24/08/2026 | Java | Fixed: Fixed how hoppleshrooms hop, so they move by hopping rather than walking. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) · [`8cdf4712e`](https://github.com/finleyaubin/ExtraBiomes/commit/8cdf4712e) |
+| 26/08/2026 | Java | Changed: Hoppleshroom spawns are now chosen by biome tag, so mushroom biomes from other mods can get them too. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`7f82f3000`](https://github.com/finleyaubin/ExtraBiomes/commit/7f82f3000) |
+| 23/09/2026 | Java | Added: Hoppleshrooms got their own spawn egg picture in the Java edition. | [`1e094fd80`](https://github.com/finleyaubin/ExtraBiomes/commit/1e094fd80) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

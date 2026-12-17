@@ -45,7 +45,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#mystic-boat">Mystic Boat</a>, crafted from <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#mystic-boat">Mystic Boat</a>, crafted from <a href="Mystic-Wood-Set#building-blocks">Mystic Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Mystic Chest Boat
@@ -69,9 +69,9 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#mystic-chest-boat">Mystic Chest Boat</a>, made by combining a chest with a <a href="Boats#mystic-boat">Mystic Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
-| 2026-09-02 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
-| 2026-09-11 | Bedrock | Added: Added the <a href="Boats#mystic-chest-boat">Mystic Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#mystic-chest-boat">Mystic Chest Boat</a>, made by combining a chest with a <a href="Boats#mystic-boat">Mystic Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
+| 11/09/2026 | Bedrock | Added: Added the <a href="Boats#mystic-chest-boat">Mystic Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
 
 ## Palm Boat
@@ -102,7 +102,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#palm-boat">Palm Boat</a>, crafted from <a href="Palm-Wood-Set#building-blocks">Palm Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#palm-boat">Palm Boat</a>, crafted from <a href="Palm-Wood-Set#building-blocks">Palm Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Palm Chest Boat
@@ -126,9 +126,9 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#palm-chest-boat">Palm Chest Boat</a>, made by combining a chest with a <a href="Boats#palm-boat">Palm Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
-| 2026-09-02 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
-| 2026-09-11 | Bedrock | Added: Added the <a href="Boats#palm-chest-boat">Palm Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#palm-chest-boat">Palm Chest Boat</a>, made by combining a chest with a <a href="Boats#palm-boat">Palm Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
+| 11/09/2026 | Bedrock | Added: Added the <a href="Boats#palm-chest-boat">Palm Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
 
 ## Sky Boat
@@ -159,7 +159,7 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#sky-boat">Sky Boat</a>, crafted from <a href="Sky-Wood-Set#building-blocks">Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#sky-boat">Sky Boat</a>, crafted from <a href="Sky-Wood-Set#building-blocks">Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
 
 
 ## Sky Chest Boat
@@ -183,9 +183,9 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#sky-chest-boat">Sky Chest Boat</a>, made by combining a chest with a <a href="Boats#sky-boat">Sky Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
-| 2026-09-02 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
-| 2026-09-11 | Bedrock | Added: Added the <a href="Boats#sky-chest-boat">Sky Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#sky-chest-boat">Sky Chest Boat</a>, made by combining a chest with a <a href="Boats#sky-boat">Sky Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
+| 11/09/2026 | Bedrock | Added: Added the <a href="Boats#sky-chest-boat">Sky Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
 
 ## Gilded Sky Boat
@@ -216,9 +216,9 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>, crafted from <a href="Gilded-Sky-Wood-Set#building-blocks">Gilded Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
-| 2026-09-07 | Java | Changed: The <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a> got its finished textures, designed by Alex. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`ffa0d317d`](https://github.com/finleyaubin/ExtraBiomes/commit/ffa0d317d) |
-| 2026-09-11 | Bedrock | Added: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>, crafted from <a href="Gilded-Sky-Wood-Set#building-blocks">Gilded Sky Planks</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 07/09/2026 | Java | Changed: The <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a> got its finished textures, designed by Alex. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`ffa0d317d`](https://github.com/finleyaubin/ExtraBiomes/commit/ffa0d317d) |
+| 11/09/2026 | Bedrock | Added: Added the <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
 
 ## Gilded Sky Chest Boat
@@ -242,10 +242,10 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-02 | Java | Ported: Added the <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a>, made by combining a chest with a <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
-| 2026-09-02 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
-| 2026-09-07 | Java | Changed: The <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a> got its finished texture. | [`34bcbb404`](https://github.com/finleyaubin/ExtraBiomes/commit/34bcbb404) |
-| 2026-09-11 | Bedrock | Added: Added the <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 02/09/2026 | Java | Ported: Added the <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a>, made by combining a chest with a <a href="Boats#gilded-sky-boat">Gilded Sky Boat</a>. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`a73028d20`](https://github.com/finleyaubin/ExtraBiomes/commit/a73028d20) |
+| 02/09/2026 | Java | Fixed: Fixed chest boats drawing incorrectly in the world. | [`564756ebe`](https://github.com/finleyaubin/ExtraBiomes/commit/564756ebe) |
+| 07/09/2026 | Java | Changed: The <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a> got its finished texture. | [`34bcbb404`](https://github.com/finleyaubin/ExtraBiomes/commit/34bcbb404) |
+| 11/09/2026 | Bedrock | Added: Added the <a href="Boats#gilded-sky-chest-boat">Gilded Sky Chest Boat</a>. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
 
 
 ## Larch Boat
@@ -278,8 +278,8 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-10-24 | Java | Added: Added the <a href="Boats#larch-boat">Larch Boat</a> as part of the new larch wood set. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`32426d406`](https://github.com/finleyaubin/ExtraBiomes/commit/32426d406) |
-| 2026-11-17 | Java | Changed: <a href="Boats#larch-boat">Larch Boats</a> now show up in the creative inventory. | [`daf52139b`](https://github.com/finleyaubin/ExtraBiomes/commit/daf52139b) |
+| 24/10/2026 | Java | Added: Added the <a href="Boats#larch-boat">Larch Boat</a> as part of the new larch wood set. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`32426d406`](https://github.com/finleyaubin/ExtraBiomes/commit/32426d406) |
+| 17/11/2026 | Java | Changed: <a href="Boats#larch-boat">Larch Boats</a> now show up in the creative inventory. | [`daf52139b`](https://github.com/finleyaubin/ExtraBiomes/commit/daf52139b) |
 
 
 ## Larch Chest Boat
@@ -305,12 +305,12 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-10-24 | Java | Added: Added the <a href="Boats#larch-chest-boat">Larch Chest Boat</a> as part of the new larch wood set. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`32426d406`](https://github.com/finleyaubin/ExtraBiomes/commit/32426d406) |
+| 24/10/2026 | Java | Added: Added the <a href="Boats#larch-chest-boat">Larch Chest Boat</a> as part of the new larch wood set. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`32426d406`](https://github.com/finleyaubin/ExtraBiomes/commit/32426d406) |
 
 
 ## History
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-09-07 | Java | Ported: Boats and chest boats were brought to older Java versions of Minecraft, from 1.20.1 up to 1.21.1. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`53b8a3b54`](https://github.com/finleyaubin/ExtraBiomes/commit/53b8a3b54) |
-| 2026-09-12 | Bedrock | Changed: Players now sit in boats and chest boats facing the way the boat points, the same as vanilla boats. | [`f03af8559`](https://github.com/finleyaubin/ExtraBiomes/commit/f03af8559) |
+| 07/09/2026 | Java | Ported: Boats and chest boats were brought to older Java versions of Minecraft, from 1.20.1 up to 1.21.1. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`53b8a3b54`](https://github.com/finleyaubin/ExtraBiomes/commit/53b8a3b54) |
+| 12/09/2026 | Bedrock | Changed: Players now sit in boats and chest boats facing the way the boat points, the same as vanilla boats. | [`f03af8559`](https://github.com/finleyaubin/ExtraBiomes/commit/f03af8559) |

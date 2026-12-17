@@ -140,15 +140,15 @@ the fungal jungle emerges when a [jungle](https://minecraft.wiki/w/Jungle) meets
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2025-10-10 | Bedrock | Added: Fungle Jungle first appeared in the Bedrock version of the mod. | [`304606dd5`](https://github.com/finleyaubin/ExtraBiomes/commit/304606dd5) |
-| 2025-10-17 | Bedrock | Changed: Fungle Jungle began generating in Bedrock worlds, alongside <a href="Future-Desert">Future Desert</a>. | [`0a291dc1f`](https://github.com/finleyaubin/ExtraBiomes/commit/0a291dc1f) |
-| 2026-07-05 | Bedrock | Changed: Animals that spawn in Fungle Jungle now follow the vanilla rules for which animal variants appear in a biome. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
-| 2026-08-20 | Java | Fixed: Fixed Fungle Jungle blocking <a href="Jungle-Pillars">Jungle Pillars</a> from generating in part of the area <a href="Jungle-Pillars">Jungle Pillars</a> should cover. | [`b1212a914`](https://github.com/finleyaubin/ExtraBiomes/commit/b1212a914) |
-| 2026-10-05 | Java | Changed: Fungle Jungle covers more of the world in Java Edition 3.10.0 Beta 11. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 2026-10-20 | Java | Ported: Fungle Jungle arrived in the Java version, with mycelium, new mushrooms and hoppleshrooms. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-11-28 | Java | Changed: Vanilla jungle temples can now generate in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
-| 2026-11-29 | Java | Fixed: Fixed podzol, mud, coarse dirt and mycelium patches appearing underwater in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-11-30 | Java | Changed: Fungle Jungle is bigger and easier to find in Java Edition 3.20.0 Beta 2. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
+| 10/10/2025 | Bedrock | Added: Fungle Jungle first appeared in the Bedrock version of the mod. | [`304606dd5`](https://github.com/finleyaubin/ExtraBiomes/commit/304606dd5) |
+| 17/10/2025 | Bedrock | Changed: Fungle Jungle began generating in Bedrock worlds, alongside <a href="Future-Desert">Future Desert</a>. | [`0a291dc1f`](https://github.com/finleyaubin/ExtraBiomes/commit/0a291dc1f) |
+| 05/07/2026 | Bedrock | Changed: Animals that spawn in Fungle Jungle now follow the vanilla rules for which animal variants appear in a biome. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 20/08/2026 | Java | Fixed: Fixed Fungle Jungle blocking <a href="Jungle-Pillars">Jungle Pillars</a> from generating in part of the area <a href="Jungle-Pillars">Jungle Pillars</a> should cover. | [`b1212a914`](https://github.com/finleyaubin/ExtraBiomes/commit/b1212a914) |
+| 05/10/2026 | Java | Changed: Fungle Jungle covers more of the world in Java Edition 3.10.0 Beta 11. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 20/10/2026 | Java | Ported: Fungle Jungle arrived in the Java version, with mycelium, new mushrooms and hoppleshrooms. | [Java 3.10.0](Java-3.10#3100) |
+| 28/11/2026 | Java | Changed: Vanilla jungle temples can now generate in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
+| 29/11/2026 | Java | Fixed: Fixed podzol, mud, coarse dirt and mycelium patches appearing underwater in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 30/11/2026 | Java | Changed: Fungle Jungle is bigger and easier to find in Java Edition 3.20.0 Beta 2. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

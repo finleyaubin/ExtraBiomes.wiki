@@ -26,11 +26,11 @@ Not used in any ExtraBiomes recipes.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Goo, the fluid that fills the <a href="Mystic-Forest">Mystic Forest</a>'s surface, was first added to the Bedrock version. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
-| 2026-08-09 | Java | Changed: In the Java version, Goo started generating across the <a href="Mystic-Forest">Mystic Forest</a>. | [`fe63094de`](https://github.com/finleyaubin/ExtraBiomes/commit/fe63094de) |
-| 2026-08-28 | Java | Changed: Goo now makes a slime squish sound, matching the Bedrock version, instead of being silent. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
-| 2026-09-12 | Bedrock | Fixed: Fixed Goo's animated surface looking wrong after a texture was renamed. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
-| 2026-10-20 | Java | Ported: Goo reached the Java version with the first full Java release (3.10.0). | [Java 3.10.0](Java-3.10#3100) |
+| 03/11/2022 | Bedrock | Added: Goo, the fluid that fills the <a href="Mystic-Forest">Mystic Forest</a>'s surface, was first added to the Bedrock version. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
+| 09/08/2026 | Java | Changed: In the Java version, Goo started generating across the <a href="Mystic-Forest">Mystic Forest</a>. | [`fe63094de`](https://github.com/finleyaubin/ExtraBiomes/commit/fe63094de) |
+| 28/08/2026 | Java | Changed: Goo now makes a slime squish sound, matching the Bedrock version, instead of being silent. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 12/09/2026 | Bedrock | Fixed: Fixed Goo's animated surface looking wrong after a texture was renamed. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
+| 20/10/2026 | Java | Ported: Goo reached the Java version with the first full Java release (3.10.0). | [Java 3.10.0](Java-3.10#3100) |
 
 
 ## Grass Stone
@@ -64,10 +64,10 @@ Not used in any ExtraBiomes recipes.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> was first added to the Bedrock version as a new block. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
-| 2026-07-09 | Bedrock | Fixed: Fixed the randomly varied top texture of <a href="Other-Blocks#grass-stone">Grass Stone</a>. | [Bedrock 3.0.0-beta-4](Bedrock-3.0#300-beta-4) |
-| 2026-09-21 | Java | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> was added to the Java version, where it forms the sea floor of <a href="Jellyfish-Fields">Jellyfish Fields</a> wherever there is no moss. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) · [`ea34b82fb`](https://github.com/finleyaubin/ExtraBiomes/commit/ea34b82fb) |
-| 2026-10-01 | Bedrock | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> can now be crafted by placing short grass over stone. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) |
+| 03/11/2022 | Bedrock | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> was first added to the Bedrock version as a new block. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
+| 09/07/2026 | Bedrock | Fixed: Fixed the randomly varied top texture of <a href="Other-Blocks#grass-stone">Grass Stone</a>. | [Bedrock 3.0.0-beta-4](Bedrock-3.0#300-beta-4) |
+| 21/09/2026 | Java | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> was added to the Java version, where it forms the sea floor of <a href="Jellyfish-Fields">Jellyfish Fields</a> wherever there is no moss. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) · [`ea34b82fb`](https://github.com/finleyaubin/ExtraBiomes/commit/ea34b82fb) |
+| 01/10/2026 | Bedrock | Added: <a href="Other-Blocks#grass-stone">Grass Stone</a> can now be crafted by placing short grass over stone. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) |
 
 
 ## Mossy Pebble Pile
@@ -111,11 +111,11 @@ Not used in any ExtraBiomes recipes.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2023-06-14 | Bedrock | Added: <a href="Other-Items#mossy-pebble">Mossy Pebble</a> piles were added to the Bedrock version, along with mossy pebble patches in the world. | [`977b049ae`](https://github.com/finleyaubin/ExtraBiomes/commit/977b049ae) |
-| 2026-08-28 | Java | Added: <a href="Other-Items#mossy-pebble">Mossy Pebbles</a> can be crafted from <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>, and turned back into <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-29 | Java | Fixed: Breaking a <a href="Other-Items#mossy-pebble">Mossy Pebble</a> pile in the Java version now drops its mossy pebbles instead of nothing. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
-| 2026-10-20 | Java | Ported: <a href="Other-Items#mossy-pebble">Mossy Pebble</a> piles reached the Java version with the first full Java release, where mossy pebbles breed puckoos. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-10-23 | Bedrock | Changed: Puckoos now actively seek out nearby mossy pebbles and eat the moss off them. | [Bedrock 3.1.0](Bedrock-3.1#310) |
+| 14/06/2023 | Bedrock | Added: <a href="Other-Items#mossy-pebble">Mossy Pebble</a> piles were added to the Bedrock version, along with mossy pebble patches in the world. | [`977b049ae`](https://github.com/finleyaubin/ExtraBiomes/commit/977b049ae) |
+| 28/08/2026 | Java | Added: <a href="Other-Items#mossy-pebble">Mossy Pebbles</a> can be crafted from <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>, and turned back into <a href="https://minecraft.wiki/w/Mossy_Cobblestone">Mossy Cobblestone</a>. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 29/08/2026 | Java | Fixed: Breaking a <a href="Other-Items#mossy-pebble">Mossy Pebble</a> pile in the Java version now drops its mossy pebbles instead of nothing. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
+| 20/10/2026 | Java | Ported: <a href="Other-Items#mossy-pebble">Mossy Pebble</a> piles reached the Java version with the first full Java release, where mossy pebbles breed puckoos. | [Java 3.10.0](Java-3.10#3100) |
+| 23/10/2026 | Bedrock | Changed: Puckoos now actively seek out nearby mossy pebbles and eat the moss off them. | [Bedrock 3.1.0](Bedrock-3.1#310) |
 
 
 ## Pebble Pile
@@ -159,13 +159,13 @@ Not used in any ExtraBiomes recipes.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Pebble piles first appeared in the Bedrock version as scattered boulder decorations. | [`df73d5adf`](https://github.com/finleyaubin/ExtraBiomes/commit/df73d5adf) |
-| 2026-08-28 | Java | Added: Pebbles can be crafted from Cobblestone, and turned back into Cobblestone. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-28 | Java | Changed: Picking a Pebble pile now gives the placeable Pebble item instead of the plain block. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-29 | Java | Fixed: Breaking a Pebble pile in the Java version now drops pebbles instead of nothing. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
-| 2026-09-12 | Bedrock | Changed: Small, medium and large pebbles now have selection and collision boxes sized to their own shape instead of one size for all. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
-| 2026-10-05 | Java | Changed: Placing a Pebble no longer wipes out redstone, levers and other small blocks on the ground; it only takes the place of air, lava or water. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 2026-10-20 | Java | Ported: Pebble piles reached the Java version with the first full Java release (3.10.0). | [Java 3.10.0](Java-3.10#3100) |
+| 03/11/2022 | Bedrock | Added: Pebble piles first appeared in the Bedrock version as scattered boulder decorations. | [`df73d5adf`](https://github.com/finleyaubin/ExtraBiomes/commit/df73d5adf) |
+| 28/08/2026 | Java | Added: Pebbles can be crafted from Cobblestone, and turned back into Cobblestone. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 28/08/2026 | Java | Changed: Picking a Pebble pile now gives the placeable Pebble item instead of the plain block. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 29/08/2026 | Java | Fixed: Breaking a Pebble pile in the Java version now drops pebbles instead of nothing. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
+| 12/09/2026 | Bedrock | Changed: Small, medium and large pebbles now have selection and collision boxes sized to their own shape instead of one size for all. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
+| 05/10/2026 | Java | Changed: Placing a Pebble no longer wipes out redstone, levers and other small blocks on the ground; it only takes the place of air, lava or water. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 20/10/2026 | Java | Ported: Pebble piles reached the Java version with the first full Java release (3.10.0). | [Java 3.10.0](Java-3.10#3100) |
 
 
 ## Stick Pile
@@ -210,10 +210,10 @@ Not used in any ExtraBiomes recipes.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: <a href="Other-Blocks#stick-pile">Stick Piles</a> were first added to the Bedrock version as a new block. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
-| 2026-07-09 | Bedrock | Fixed: Fixed the rotation of <a href="Other-Blocks#stick-pile">Stick Piles</a> when they are placed. | [Bedrock 3.0.0](Bedrock-3.0#300) |
-| 2026-07-28 | Java | Ported: <a href="Other-Blocks#stick-pile">Stick Piles</a> were brought over to the Java version. | [Java 3.10.0](Java-3.10#3100) · [`01e15eba6`](https://github.com/finleyaubin/ExtraBiomes/commit/01e15eba6) |
-| 2026-08-28 | Java | Added: <a href="Other-Blocks#stick-pile">Stick Piles</a> can be crafted from 9 sticks, and turned back into sticks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-28 | Java | Fixed: <a href="Other-Blocks#stick-pile">Stick Piles</a> in the Java version now turn the correct way when placed. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
-| 2026-08-28 | Java | Changed: <a href="Other-Blocks#stick-pile">Stick Piles</a> now sit on the ground instead of sinking into it, no longer clip into trees, and can be broken with an axe. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 03/11/2022 | Bedrock | Added: <a href="Other-Blocks#stick-pile">Stick Piles</a> were first added to the Bedrock version as a new block. | [`8e729ba82`](https://github.com/finleyaubin/ExtraBiomes/commit/8e729ba82) |
+| 09/07/2026 | Bedrock | Fixed: Fixed the rotation of <a href="Other-Blocks#stick-pile">Stick Piles</a> when they are placed. | [Bedrock 3.0.0](Bedrock-3.0#300) |
+| 28/07/2026 | Java | Ported: <a href="Other-Blocks#stick-pile">Stick Piles</a> were brought over to the Java version. | [Java 3.10.0](Java-3.10#3100) · [`01e15eba6`](https://github.com/finleyaubin/ExtraBiomes/commit/01e15eba6) |
+| 28/08/2026 | Java | Added: <a href="Other-Blocks#stick-pile">Stick Piles</a> can be crafted from 9 sticks, and turned back into sticks. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 28/08/2026 | Java | Fixed: <a href="Other-Blocks#stick-pile">Stick Piles</a> in the Java version now turn the correct way when placed. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) |
+| 28/08/2026 | Java | Changed: <a href="Other-Blocks#stick-pile">Stick Piles</a> now sit on the ground instead of sinking into it, no longer clip into trees, and can be broken with an axe. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
 

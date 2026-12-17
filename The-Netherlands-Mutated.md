@@ -105,15 +105,15 @@ See [Windmill](Windmill).
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The Netherlands Mutated first appeared in the Bedrock version of the mod. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2026-07-09 | Bedrock | Changed: After the Bedrock world generation update, The Netherlands Mutated stopped being flat and got blocky hills. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) |
-| 2026-07-19 | Java | Ported: The Netherlands Mutated was first added to the Java version in an early, unfinished form. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
-| 2026-09-02 | Java | Fixed: Farmland no longer gets tilled on ocean floors below sea level; it now only appears on dry land. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
-| 2026-09-21 | Java | Changed: Underground, The Netherlands Mutated is now netherrack all the way down to bedrock, with caves and ravines cutting through it. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) |
-| 2026-10-05 | Java | Changed: The Netherlands Mutated is less common, because it and <a href="The-Netherlands">The Netherlands</a> swapped terrain bands and the tulip version now takes the larger share. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 2026-10-20 | Java | Ported: Released in Java 3.10.0 as the wheat field version of <a href="The-Netherlands">The Netherlands</a>, with the tulips swapped for wheat. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-11-29 | Java | Added: Plains villages can now generate in The Netherlands Mutated. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-11-29 | Java | Changed: The Netherlands Mutated is slightly smaller after the biome placement rebalance. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 03/11/2022 | Bedrock | Added: The Netherlands Mutated first appeared in the Bedrock version of the mod. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 09/07/2026 | Bedrock | Changed: After the Bedrock world generation update, The Netherlands Mutated stopped being flat and got blocky hills. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) |
+| 19/07/2026 | Java | Ported: The Netherlands Mutated was first added to the Java version in an early, unfinished form. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 02/09/2026 | Java | Fixed: Farmland no longer gets tilled on ocean floors below sea level; it now only appears on dry land. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
+| 21/09/2026 | Java | Changed: Underground, The Netherlands Mutated is now netherrack all the way down to bedrock, with caves and ravines cutting through it. | [Java 3.10.0-beta-8](Java-3.10#3100-beta-8) |
+| 05/10/2026 | Java | Changed: The Netherlands Mutated is less common, because it and <a href="The-Netherlands">The Netherlands</a> swapped terrain bands and the tulip version now takes the larger share. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 20/10/2026 | Java | Ported: Released in Java 3.10.0 as the wheat field version of <a href="The-Netherlands">The Netherlands</a>, with the tulips swapped for wheat. | [Java 3.10.0](Java-3.10#3100) |
+| 29/11/2026 | Java | Added: Plains villages can now generate in The Netherlands Mutated. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 29/11/2026 | Java | Changed: The Netherlands Mutated is slightly smaller after the biome placement rebalance. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

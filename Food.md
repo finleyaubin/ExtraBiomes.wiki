@@ -39,10 +39,10 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Frog's Legs were added to the Bedrock version as a raw food. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2023-09-20 | Java | Ported: Frog's Legs were added to the Java version. | [`f5c2a6ef6`](https://github.com/finleyaubin/ExtraBiomes/commit/f5c2a6ef6) |
-| 2026-10-26 | Java | Changed: Frog's Legs now give a little more saturation, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
-| 2026-12-12 | Java | Changed: Frog's Legs now count as food for wolves and as animal food, and are tagged as raw meat so cooking and food mods treat them as meat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`9c8b686e6`](https://github.com/finleyaubin/ExtraBiomes/commit/9c8b686e6) |
+| 03/11/2022 | Bedrock | Added: Frog's Legs were added to the Bedrock version as a raw food. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 20/09/2023 | Java | Ported: Frog's Legs were added to the Java version. | [`f5c2a6ef6`](https://github.com/finleyaubin/ExtraBiomes/commit/f5c2a6ef6) |
+| 26/10/2026 | Java | Changed: Frog's Legs now give a little more saturation, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
+| 12/12/2026 | Java | Changed: Frog's Legs now count as food for wolves and as animal food, and are tagged as raw meat so cooking and food mods treat them as meat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`9c8b686e6`](https://github.com/finleyaubin/ExtraBiomes/commit/9c8b686e6) |
 
 
 ## Cooked Frogs Legs
@@ -83,9 +83,9 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Cooked Frog's Legs were added to the Bedrock version. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2023-09-20 | Java | Ported: Cooked Frog's Legs were added to the Java version. | [`f5c2a6ef6`](https://github.com/finleyaubin/ExtraBiomes/commit/f5c2a6ef6) |
-| 2026-10-26 | Java | Changed: Cooked Frog's Legs now give the same food values as the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
+| 03/11/2022 | Bedrock | Added: Cooked Frog's Legs were added to the Bedrock version. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 20/09/2023 | Java | Ported: Cooked Frog's Legs were added to the Java version. | [`f5c2a6ef6`](https://github.com/finleyaubin/ExtraBiomes/commit/f5c2a6ef6) |
+| 26/10/2026 | Java | Changed: Cooked Frog's Legs now give the same food values as the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
 
 
 ## Piranha
@@ -114,10 +114,10 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Raw Piranha were added to the Bedrock version as a food. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2026-07-30 | Java | Ported: Raw Piranha were added to the Java version. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
-| 2026-10-26 | Java | Changed: Raw Piranha now restore more hunger, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
-| 2026-12-12 | Java | Changed: Raw Piranha now count as fish and as food for wolves and animal food, and are tagged as raw meat and raw fish. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 03/11/2022 | Bedrock | Added: Raw Piranha were added to the Bedrock version as a food. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 30/07/2026 | Java | Ported: Raw Piranha were added to the Java version. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 26/10/2026 | Java | Changed: Raw Piranha now restore more hunger, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
+| 12/12/2026 | Java | Changed: Raw Piranha now count as fish and as food for wolves and animal food, and are tagged as raw meat and raw fish. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 
 ## Cooked Piranha
@@ -158,10 +158,10 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> were added to the Bedrock version. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2026-07-31 | Java | Ported: <a href="Food#cooked-piranha">Cooked Piranha</a> were added to the Java version. | [`b037ea2e3`](https://github.com/finleyaubin/ExtraBiomes/commit/b037ea2e3) |
-| 2026-08-23 | Java | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> can be made by cooking raw Piranha in a furnace, smoker or campfire. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`8cd0b021b`](https://github.com/finleyaubin/ExtraBiomes/commit/8cd0b021b) |
-| 2026-10-26 | Java | Changed: <a href="Food#cooked-piranha">Cooked Piranha</a> now restore more hunger, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
+| 03/11/2022 | Bedrock | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> were added to the Bedrock version. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 31/07/2026 | Java | Ported: <a href="Food#cooked-piranha">Cooked Piranha</a> were added to the Java version. | [`b037ea2e3`](https://github.com/finleyaubin/ExtraBiomes/commit/b037ea2e3) |
+| 23/08/2026 | Java | Added: <a href="Food#cooked-piranha">Cooked Piranha</a> can be made by cooking raw Piranha in a furnace, smoker or campfire. | [Java 3.10.0-beta-2](Java-3.10#3100-beta-2) · [`8cd0b021b`](https://github.com/finleyaubin/ExtraBiomes/commit/8cd0b021b) |
+| 26/10/2026 | Java | Changed: <a href="Food#cooked-piranha">Cooked Piranha</a> now restore more hunger, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
 
 
 ## Bottle Of Jellyfish Jam
@@ -188,8 +188,8 @@ Crafting or smelting:
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Jellyfish Jam was added to the Bedrock version as a drink in a bottle. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2025-10-27 | Bedrock | Fixed: Fixed Jellyfish Jam and the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> in the Bedrock version. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`38b0e0696`](https://github.com/finleyaubin/ExtraBiomes/commit/38b0e0696) |
-| 2026-07-31 | Java | Ported: Jellyfish Jam was added to the Java version. Jellyfish can be milked to fill the bottle. | [`b037ea2e3`](https://github.com/finleyaubin/ExtraBiomes/commit/b037ea2e3) |
-| 2026-10-26 | Java | Changed: Jellyfish Jam is now a filling drink and cures poison instead of giving it to you, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
+| 03/11/2022 | Bedrock | Added: Jellyfish Jam was added to the Bedrock version as a drink in a bottle. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 27/10/2025 | Bedrock | Fixed: Fixed Jellyfish Jam and the <a href="Tools-and-Armour#jellyfishing-net">Jellyfishing Net</a> in the Bedrock version. | [Bedrock 3.0.0-beta-2](Bedrock-3.0#300-beta-2) · [`38b0e0696`](https://github.com/finleyaubin/ExtraBiomes/commit/38b0e0696) |
+| 31/07/2026 | Java | Ported: Jellyfish Jam was added to the Java version. Jellyfish can be milked to fill the bottle. | [`b037ea2e3`](https://github.com/finleyaubin/ExtraBiomes/commit/b037ea2e3) |
+| 26/10/2026 | Java | Changed: Jellyfish Jam is now a filling drink and cures poison instead of giving it to you, matching the Bedrock version. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`8ff192550`](https://github.com/finleyaubin/ExtraBiomes/commit/8ff192550) |
 

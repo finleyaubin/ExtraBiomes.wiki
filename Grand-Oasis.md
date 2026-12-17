@@ -187,17 +187,17 @@ See [Desert Temples](Desert-Temples).
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2025-10-10 | Bedrock | Added: In Bedrock 3.0.0 beta 1, the Grand Oasis was added as a new desert biome (it was first called the dry oasis). | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
-| 2025-10-14 | Bedrock | Changed: The dry oasis was renamed the Grand Oasis, and its oasis puddles now hold hidden treasure. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`e9ff73c83`](https://github.com/finleyaubin/ExtraBiomes/commit/e9ff73c83) |
-| 2026-08-28 | Java | Changed: In Java 3.10.0 beta 3, the palm groves and oasis puddles stopped floating above or sinking into uneven sand, and the surface fossils became more common. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
-| 2026-09-02 | Java | Changed: In Java 3.10.0 beta 6, the palm trees were thinned out, surface fossils became more common, and a light scatter of dead bushes was added. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
-| 2026-09-08 | Java | Added: In Java 3.10.0 beta 7, villages can now spawn in the Grand Oasis. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
-| 2026-09-12 | Bedrock | Added: In Bedrock 3.1.0 beta 3, villages can now spawn in the Grand Oasis. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
-| 2026-10-20 | Java | Ported: The Grand Oasis is listed in Java 3.10.0 as a desert with streaks of red sand, lots of palm trees, hidden treasure and the bones of giants. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-11-23 | Java | Added: In Java 3.20.0 beta 2, a desert temple made of red sandstone, with a water pool inside, was added to the Grand Oasis. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
-| 2026-11-28 | Java | Fixed: In Java 3.20.0 beta 2, the giants' bones in the Grand Oasis generate again. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`5cd6ec843`](https://github.com/finleyaubin/ExtraBiomes/commit/5cd6ec843) |
-| 2026-11-29 | Java | Changed: In Java 3.20.0 beta 2, the Grand Oasis became slightly smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-12-12 | Java | Changed: In Java 3.20.0 beta 3, cows, pigs and chickens in the Grand Oasis spawn with warm coats, and mod mobs such as the road runner from Alex's Mobs can spawn naturally there. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`f0fc534dd`](https://github.com/finleyaubin/ExtraBiomes/commit/f0fc534dd) |
+| 10/10/2025 | Bedrock | Added: In Bedrock 3.0.0 beta 1, the Grand Oasis was added as a new desert biome (it was first called the dry oasis). | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`cfe225cb2`](https://github.com/finleyaubin/ExtraBiomes/commit/cfe225cb2) |
+| 14/10/2025 | Bedrock | Changed: The dry oasis was renamed the Grand Oasis, and its oasis puddles now hold hidden treasure. | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`e9ff73c83`](https://github.com/finleyaubin/ExtraBiomes/commit/e9ff73c83) |
+| 28/08/2026 | Java | Changed: In Java 3.10.0 beta 3, the palm groves and oasis puddles stopped floating above or sinking into uneven sand, and the surface fossils became more common. | [Java 3.10.0-beta-3](Java-3.10#3100-beta-3) |
+| 02/09/2026 | Java | Changed: In Java 3.10.0 beta 6, the palm trees were thinned out, surface fossils became more common, and a light scatter of dead bushes was added. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
+| 08/09/2026 | Java | Added: In Java 3.10.0 beta 7, villages can now spawn in the Grand Oasis. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 12/09/2026 | Bedrock | Added: In Bedrock 3.1.0 beta 3, villages can now spawn in the Grand Oasis. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
+| 20/10/2026 | Java | Ported: The Grand Oasis is listed in Java 3.10.0 as a desert with streaks of red sand, lots of palm trees, hidden treasure and the bones of giants. | [Java 3.10.0](Java-3.10#3100) |
+| 23/11/2026 | Java | Added: In Java 3.20.0 beta 2, a desert temple made of red sandstone, with a water pool inside, was added to the Grand Oasis. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+| 28/11/2026 | Java | Fixed: In Java 3.20.0 beta 2, the giants' bones in the Grand Oasis generate again. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`5cd6ec843`](https://github.com/finleyaubin/ExtraBiomes/commit/5cd6ec843) |
+| 29/11/2026 | Java | Changed: In Java 3.20.0 beta 2, the Grand Oasis became slightly smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 12/12/2026 | Java | Changed: In Java 3.20.0 beta 3, cows, pigs and chickens in the Grand Oasis spawn with warm coats, and mod mobs such as the road runner from Alex's Mobs can spawn naturally there. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`f0fc534dd`](https://github.com/finleyaubin/ExtraBiomes/commit/f0fc534dd) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

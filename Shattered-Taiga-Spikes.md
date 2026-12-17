@@ -143,14 +143,14 @@ This biomes is the <a href="https://minecraft.wiki/w/Ice_Spikes">Ice Spikes</a> 
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Shattered Taiga Spikes first appeared in the Bedrock addon. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2025-10-18 | Bedrock | Changed: The ice spikes in this biome are now built from structures, and a super tall spike variant was added (Bedrock 3.0.0 beta 1). | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`09e4e388f`](https://github.com/finleyaubin/ExtraBiomes/commit/09e4e388f) |
-| 2026-07-19 | Java | Ported: Shattered Taiga Spikes arrived in the Java version, with extreme height differences between its hills (Java 3.10.0). | [Java 3.10.0](Java-3.10#3100) · [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
-| 2026-09-08 | Java | Added: Villages can now generate in Shattered Taiga Spikes (Java 3.10.0 beta 7). | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
-| 2026-09-11 | Bedrock | Added: Villages can now generate in Shattered Taiga Spikes (Bedrock 3.1.0 beta 3). | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
-| 2026-11-28 | Java | Added: Igloos can now generate in Shattered Taiga Spikes (Java 3.20.0 beta 2). | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
-| 2026-12-12 | Java | Changed: Wolves in Shattered Taiga Spikes now have their own ashen coat instead of the plain default wolf (Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`c9017fbb4`](https://github.com/finleyaubin/ExtraBiomes/commit/c9017fbb4) |
-| 2026-12-13 | Java | Added: Icicles and ice crystals now appear on the ground and hanging from overhangs in Shattered Taiga Spikes (Minecraft 26.4 only, Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`052ea07a5`](https://github.com/finleyaubin/ExtraBiomes/commit/052ea07a5) |
+| 03/11/2022 | Bedrock | Added: Shattered Taiga Spikes first appeared in the Bedrock addon. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 18/10/2025 | Bedrock | Changed: The ice spikes in this biome are now built from structures, and a super tall spike variant was added (Bedrock 3.0.0 beta 1). | [Bedrock 3.0.0-beta1](Bedrock-3.0#300-beta1) · [`09e4e388f`](https://github.com/finleyaubin/ExtraBiomes/commit/09e4e388f) |
+| 19/07/2026 | Java | Ported: Shattered Taiga Spikes arrived in the Java version, with extreme height differences between its hills (Java 3.10.0). | [Java 3.10.0](Java-3.10#3100) · [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 08/09/2026 | Java | Added: Villages can now generate in Shattered Taiga Spikes (Java 3.10.0 beta 7). | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`5456f40c2`](https://github.com/finleyaubin/ExtraBiomes/commit/5456f40c2) |
+| 11/09/2026 | Bedrock | Added: Villages can now generate in Shattered Taiga Spikes (Bedrock 3.1.0 beta 3). | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) · [`80d69c494`](https://github.com/finleyaubin/ExtraBiomes/commit/80d69c494) |
+| 28/11/2026 | Java | Added: Igloos can now generate in Shattered Taiga Spikes (Java 3.20.0 beta 2). | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
+| 12/12/2026 | Java | Changed: Wolves in Shattered Taiga Spikes now have their own ashen coat instead of the plain default wolf (Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`c9017fbb4`](https://github.com/finleyaubin/ExtraBiomes/commit/c9017fbb4) |
+| 13/12/2026 | Java | Added: Icicles and ice crystals now appear on the ground and hanging from overhangs in Shattered Taiga Spikes (Minecraft 26.4 only, Java 3.20.0 beta 3). | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`052ea07a5`](https://github.com/finleyaubin/ExtraBiomes/commit/052ea07a5) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

@@ -67,15 +67,15 @@ See [Recipes](Recipes) for how to make them.
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The harpy first appeared in the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
-| 2026-07-30 | Java | Ported: The harpy was brought over to the Java edition with its own model and renderer. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
-| 2026-08-22 | Java | Changed: Phantoms now swoop at harpies as well as players, as they do in the Bedrock edition. | [`0b56236b1`](https://github.com/finleyaubin/ExtraBiomes/commit/0b56236b1) |
-| 2026-08-26 | Java | Changed: Harpies now spawn from a fixed height of 192 blocks up, instead of being tied to the top of the terrain. | [`7f82f3000`](https://github.com/finleyaubin/ExtraBiomes/commit/7f82f3000) |
-| 2026-08-28 | Java | Fixed: Fixed harpies not spawning in the Java edition; they now appear high in the sky near players. | [`2c83294d0`](https://github.com/finleyaubin/ExtraBiomes/commit/2c83294d0) |
-| 2026-09-25 | Java | Changed: The harpy spawn egg got its own custom look instead of a plain tinted egg. | [`aeb4bf580`](https://github.com/finleyaubin/ExtraBiomes/commit/aeb4bf580) |
-| 2026-10-01 | Bedrock | Changed: The harpy spawn egg got its own custom look in the Bedrock edition too. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
-| 2026-10-20 | Java | Added: The harpy was listed in the first official Java release, 3.10.0, as a flying mob that throws razor feathers at players. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
-| 2026-11-23 | Java | Changed: The harpy's texture gained surface detail so that shaders can light it more realistically. | [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
+| 03/11/2022 | Bedrock | Added: The harpy first appeared in the Bedrock edition. | [`174042291`](https://github.com/finleyaubin/ExtraBiomes/commit/174042291) |
+| 30/07/2026 | Java | Ported: The harpy was brought over to the Java edition with its own model and renderer. | [`88995166f`](https://github.com/finleyaubin/ExtraBiomes/commit/88995166f) |
+| 22/08/2026 | Java | Changed: Phantoms now swoop at harpies as well as players, as they do in the Bedrock edition. | [`0b56236b1`](https://github.com/finleyaubin/ExtraBiomes/commit/0b56236b1) |
+| 26/08/2026 | Java | Changed: Harpies now spawn from a fixed height of 192 blocks up, instead of being tied to the top of the terrain. | [`7f82f3000`](https://github.com/finleyaubin/ExtraBiomes/commit/7f82f3000) |
+| 28/08/2026 | Java | Fixed: Fixed harpies not spawning in the Java edition; they now appear high in the sky near players. | [`2c83294d0`](https://github.com/finleyaubin/ExtraBiomes/commit/2c83294d0) |
+| 25/09/2026 | Java | Changed: The harpy spawn egg got its own custom look instead of a plain tinted egg. | [`aeb4bf580`](https://github.com/finleyaubin/ExtraBiomes/commit/aeb4bf580) |
+| 01/10/2026 | Bedrock | Changed: The harpy spawn egg got its own custom look in the Bedrock edition too. | [`e27f7ef8a`](https://github.com/finleyaubin/ExtraBiomes/commit/e27f7ef8a) |
+| 20/10/2026 | Java | Added: The harpy was listed in the first official Java release, 3.10.0, as a flying mob that throws razor feathers at players. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 23/11/2026 | Java | Changed: The harpy's texture gained surface detail so that shaders can light it more realistically. | [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

@@ -118,17 +118,17 @@ See [Desert Temples](Desert-Temples).
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2026-07-20 | Bedrock | Added: The Volcanic Moss Tundra biome was added: a cold, Iceland-inspired landscape of black sand, black sandstone and blackstone rocks. | [`2beb67b98`](https://github.com/finleyaubin/ExtraBiomes/commit/2beb67b98) |
-| 2026-07-20 | Bedrock | Added: Boulders, rock formations and volcanoes were scattered across the biome. | [`412d8852e`](https://github.com/finleyaubin/ExtraBiomes/commit/412d8852e) |
-| 2026-08-15 | Bedrock | Added: A winding river of lava was added, bordered by magma banks and lined with basalt pillars. Moss now grows only on the higher ground, leaving the lower areas almost desert-like. | [Bedrock 3.1.0-beta-2](Bedrock-3.1#310-beta-2) · [`4d342cbbb`](https://github.com/finleyaubin/ExtraBiomes/commit/4d342cbbb) |
-| 2026-08-15 | Bedrock | Fixed: A duplicate copy of the biome was removed, volcanoes now generate correctly and the gravel patches were taken out. | [`317b87d43`](https://github.com/finleyaubin/ExtraBiomes/commit/317b87d43) |
-| 2026-09-01 | Java | Fixed: The biome's terrain features now generate in Java Edition; they had not been generating before. | [`3175ea83e`](https://github.com/finleyaubin/ExtraBiomes/commit/3175ea83e) |
-| 2026-09-01 | Java | Fixed: In Java Edition the lava river is now a continuous, wider channel, and basalt pillars no longer overlap the lava and magma. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`118c69240`](https://github.com/finleyaubin/ExtraBiomes/commit/118c69240) |
-| 2026-10-08 | Java | Changed: The biome is now much bigger and spread out, so it turns up less often, and it has its own Frozen Biome Weight setting. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`c08e3dd04`](https://github.com/finleyaubin/ExtraBiomes/commit/c08e3dd04) |
-| 2026-10-20 | Java | Ported: The Volcanic Moss Tundra arrived in Java Edition with the first full Java release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
-| 2026-11-23 | Java | Added: A desert temple made of black sandstone and moss was added to the biome, with its own extra chest loot. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
-| 2026-11-28 | Java | Added: Strongholds now generate in the biome. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
-| 2026-12-12 | Java | Changed: Cows, pigs and chickens now spawn in their cold coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`6b2dd4ead`](https://github.com/finleyaubin/ExtraBiomes/commit/6b2dd4ead) |
+| 20/07/2026 | Bedrock | Added: The Volcanic Moss Tundra biome was added: a cold, Iceland-inspired landscape of black sand, black sandstone and blackstone rocks. | [`2beb67b98`](https://github.com/finleyaubin/ExtraBiomes/commit/2beb67b98) |
+| 20/07/2026 | Bedrock | Added: Boulders, rock formations and volcanoes were scattered across the biome. | [`412d8852e`](https://github.com/finleyaubin/ExtraBiomes/commit/412d8852e) |
+| 15/08/2026 | Bedrock | Added: A winding river of lava was added, bordered by magma banks and lined with basalt pillars. Moss now grows only on the higher ground, leaving the lower areas almost desert-like. | [Bedrock 3.1.0-beta-2](Bedrock-3.1#310-beta-2) · [`4d342cbbb`](https://github.com/finleyaubin/ExtraBiomes/commit/4d342cbbb) |
+| 15/08/2026 | Bedrock | Fixed: A duplicate copy of the biome was removed, volcanoes now generate correctly and the gravel patches were taken out. | [`317b87d43`](https://github.com/finleyaubin/ExtraBiomes/commit/317b87d43) |
+| 01/09/2026 | Java | Fixed: The biome's terrain features now generate in Java Edition; they had not been generating before. | [`3175ea83e`](https://github.com/finleyaubin/ExtraBiomes/commit/3175ea83e) |
+| 01/09/2026 | Java | Fixed: In Java Edition the lava river is now a continuous, wider channel, and basalt pillars no longer overlap the lava and magma. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) · [`118c69240`](https://github.com/finleyaubin/ExtraBiomes/commit/118c69240) |
+| 08/10/2026 | Java | Changed: The biome is now much bigger and spread out, so it turns up less often, and it has its own Frozen Biome Weight setting. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`c08e3dd04`](https://github.com/finleyaubin/ExtraBiomes/commit/c08e3dd04) |
+| 20/10/2026 | Java | Ported: The Volcanic Moss Tundra arrived in Java Edition with the first full Java release, 3.10.0. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 23/11/2026 | Java | Added: A desert temple made of black sandstone and moss was added to the biome, with its own extra chest loot. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`55220f0b9`](https://github.com/finleyaubin/ExtraBiomes/commit/55220f0b9) |
+| 28/11/2026 | Java | Added: Strongholds now generate in the biome. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
+| 12/12/2026 | Java | Changed: Cows, pigs and chickens now spawn in their cold coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) · [`6b2dd4ead`](https://github.com/finleyaubin/ExtraBiomes/commit/6b2dd4ead) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

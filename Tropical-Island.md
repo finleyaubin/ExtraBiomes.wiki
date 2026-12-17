@@ -170,12 +170,12 @@ The tropical island biomes can be found in [warm oceans](https://minecraft.wiki/
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The Tropical Island biome first appeared in the Bedrock addon as sandy islands in warm oceans. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2026-07-05 | Bedrock | Changed: Farm animals and frogs that spawn here now use the warm-climate looks. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
-| 2026-10-20 | Java | Ported: The Tropical Island arrived in the Java Edition 3.10.0 release, with palm trees, moss carpets, melons and coral. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-11-30 | Java | Changed: The Tropical Island is now about a quarter smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
-| 2026-12-13 | Java | Added: Warm ocean ruins now also generate in the Tropical Island. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-12-13 | Java | Changed: Cows, pigs and chickens now spawn with their warm coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 03/11/2022 | Bedrock | Added: The Tropical Island biome first appeared in the Bedrock addon as sandy islands in warm oceans. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 05/07/2026 | Bedrock | Changed: Farm animals and frogs that spawn here now use the warm-climate looks. | [`b097231ae`](https://github.com/finleyaubin/ExtraBiomes/commit/b097231ae) |
+| 20/10/2026 | Java | Ported: The Tropical Island arrived in the Java Edition 3.10.0 release, with palm trees, moss carpets, melons and coral. | [Java 3.10.0](Java-3.10#3100) |
+| 30/11/2026 | Java | Changed: The Tropical Island is now about a quarter smaller. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
+| 13/12/2026 | Java | Added: Warm ocean ruins now also generate in the Tropical Island. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 13/12/2026 | Java | Changed: Cows, pigs and chickens now spawn with their warm coat here. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

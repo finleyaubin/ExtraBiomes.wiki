@@ -124,17 +124,17 @@ The Mystic Forest is a fantasy-style [swamp](https://minecraft.wiki/w/Swamp) bio
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: The Mystic Forest was added to the Bedrock addon as a purple-tinted swamp biome. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2023-12-16 | Java | Ported: An early version of the Mystic Forest was started for the Java version of the mod. | [`5f0614850`](https://github.com/finleyaubin/ExtraBiomes/commit/5f0614850) |
-| 2025-10-03 | Bedrock | Fixed: Fixed a problem with the Mystic Forest biome on Bedrock. | [`0d8f1fb4a`](https://github.com/finleyaubin/ExtraBiomes/commit/0d8f1fb4a) |
-| 2025-10-10 | Bedrock | Changed: The Mystic Forest got new visuals on Bedrock, including a purple fog and updated colours. | [`8e9686a66`](https://github.com/finleyaubin/ExtraBiomes/commit/8e9686a66) |
-| 2026-08-09 | Java | Changed: Mystic Forests started generating glowing goo on the ground on Java. | [`fe63094de`](https://github.com/finleyaubin/ExtraBiomes/commit/fe63094de) |
-| 2026-09-02 | Java | Added: The Mystic Forest gained the swamp vegetation, huge mushrooms, forest flowers and tall grass that the Bedrock version has. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
-| 2026-09-08 | Java | Changed: The Mystic Forest no longer shares its flowers, grass and mushroom patches with vanilla's versions of those features, which fixes a crash with other mods. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
-| 2026-10-05 | Java | Changed: The Mystic Forest became less common in the world. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
-| 2026-10-20 | Java | Ported: The Mystic Forest was released in the Java version of ExtraBiomes 3.10.0 as a fantasy swamp with purple trees, glowing leaves, purple fog and glowing goo. | [Java 3.10.0](Java-3.10#3100) |
-| 2026-11-29 | Java | Added: Swamp huts can now be found in the Mystic Forest. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-11-29 | Java | Fixed: The Mystic Forest was barely generating and is now much more common. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 03/11/2022 | Bedrock | Added: The Mystic Forest was added to the Bedrock addon as a purple-tinted swamp biome. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 16/12/2023 | Java | Ported: An early version of the Mystic Forest was started for the Java version of the mod. | [`5f0614850`](https://github.com/finleyaubin/ExtraBiomes/commit/5f0614850) |
+| 03/10/2025 | Bedrock | Fixed: Fixed a problem with the Mystic Forest biome on Bedrock. | [`0d8f1fb4a`](https://github.com/finleyaubin/ExtraBiomes/commit/0d8f1fb4a) |
+| 10/10/2025 | Bedrock | Changed: The Mystic Forest got new visuals on Bedrock, including a purple fog and updated colours. | [`8e9686a66`](https://github.com/finleyaubin/ExtraBiomes/commit/8e9686a66) |
+| 09/08/2026 | Java | Changed: Mystic Forests started generating glowing goo on the ground on Java. | [`fe63094de`](https://github.com/finleyaubin/ExtraBiomes/commit/fe63094de) |
+| 02/09/2026 | Java | Added: The Mystic Forest gained the swamp vegetation, huge mushrooms, forest flowers and tall grass that the Bedrock version has. | [Java 3.10.0-beta-6](Java-3.10#3100-beta-6) |
+| 08/09/2026 | Java | Changed: The Mystic Forest no longer shares its flowers, grass and mushroom patches with vanilla's versions of those features, which fixes a crash with other mods. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) |
+| 05/10/2026 | Java | Changed: The Mystic Forest became less common in the world. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
+| 20/10/2026 | Java | Ported: The Mystic Forest was released in the Java version of ExtraBiomes 3.10.0 as a fantasy swamp with purple trees, glowing leaves, purple fog and glowing goo. | [Java 3.10.0](Java-3.10#3100) |
+| 29/11/2026 | Java | Added: Swamp huts can now be found in the Mystic Forest. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 29/11/2026 | Java | Fixed: The Mystic Forest was barely generating and is now much more common. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

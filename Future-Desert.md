@@ -116,12 +116,12 @@ See [Desert Temples](Desert-Temples).
 
 | Date | Edition | Change | Source |
 |---|---|---|---|
-| 2022-11-03 | Bedrock | Added: Future Desert was added to the Bedrock addon as a desert whose sand is white concrete, with small futuristic trees. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
-| 2024-01-29 | Bedrock | Changed: Caves now generate underground in this biome. | [`07d635de9`](https://github.com/finleyaubin/ExtraBiomes/commit/07d635de9) |
-| 2026-07-19 | Java | Ported: Future Desert was brought over to the Java edition as a first rough version of the biome. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
-| 2026-07-21 | Java | Changed: The fog over the biome was changed to a pale blue-white colour. | [`44ac56c6d`](https://github.com/finleyaubin/ExtraBiomes/commit/44ac56c6d) |
-| 2026-12-13 | Java | Changed: Future Desert is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
-| 2026-12-13 | Java | Added: The Future Desert now has a circuit board design on its surface, with raised chips and copper or sea lantern traces. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 03/11/2022 | Bedrock | Added: Future Desert was added to the Bedrock addon as a desert whose sand is white concrete, with small futuristic trees. | [`5e775d950`](https://github.com/finleyaubin/ExtraBiomes/commit/5e775d950) |
+| 29/01/2024 | Bedrock | Changed: Caves now generate underground in this biome. | [`07d635de9`](https://github.com/finleyaubin/ExtraBiomes/commit/07d635de9) |
+| 19/07/2026 | Java | Ported: Future Desert was brought over to the Java edition as a first rough version of the biome. | [`41af6b52b`](https://github.com/finleyaubin/ExtraBiomes/commit/41af6b52b) |
+| 21/07/2026 | Java | Changed: The fog over the biome was changed to a pale blue-white colour. | [`44ac56c6d`](https://github.com/finleyaubin/ExtraBiomes/commit/44ac56c6d) |
+| 13/12/2026 | Java | Changed: Future Desert is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 13/12/2026 | Java | Added: The Future Desert now has a circuit board design on its surface, with raised chips and copper or sea lantern traces. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._
