@@ -1,5 +1,7 @@
 # ExtraBiomes Wiki
 
+<p align="center"><img src="images/title.png" width="600" alt="ExtraBiomes"></p>
+
 > **Work in progress.** Pages are generated from the mod's files. Anything marked `Beta` isn't in a full release yet.
 
 ExtraBiomes is a world generation mod for Minecraft, available for Java and Bedrock Edition. It adds new biomes to the Overworld, along with the mobs, blocks and structures to fill them. This wiki covers **Java Edition**.
