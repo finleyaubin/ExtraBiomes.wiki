@@ -1,6 +1,6 @@
 [Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Underground Jungle
 
-**Surface biomes:** [Floating Jungle](Floating-Jungle), [Fungle Jungle](Fungle-Jungle), [Jungle Marsh](Jungle-Marsh), [Jungle Pillars](Jungle-Pillars)
+**Surface biomes:** [Floating Jungle](Floating-Jungle), [Jungle Marsh](Jungle-Marsh), [Jungle Pillars](Jungle-Pillars)
 
 ![Underground Jungle](https://github.com/user-attachments/assets/52bbdd41-c808-4059-807d-8115e110ad3f)
 

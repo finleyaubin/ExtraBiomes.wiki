@@ -1,6 +1,6 @@
 [Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Fungle Jungle
 
-**Underground:** [Underground Jungle](Underground-Jungle), [Fungal Caves](Fungal-Caves)
+**Underground:** [Fungle Jungle Caves](Fungle-Jungle-Caves)
 
 ![Fungle Jungle](https://github.com/user-attachments/assets/0b5c0ed2-c45b-4252-b914-2a62bace8f64)
 
