@@ -4,6 +4,8 @@
 
 Generates under the [Glacier](Glacier). The ice carries on down through the caves, exposed water freezes and lava is lined with basalt. Lapis lazuli is more common down here. See [Glacier ice](Ice-and-Snow#glacier-ice), [Glacier ponds and pools](Water-and-Lava#glacier-ponds-and-pools), [Glacier lava](Water-and-Lava#glacier-lava) and [Glacier cave pillars](Caves-and-Ores#glacier-cave-pillars).
 
+![Lavafalls in a cave under a Glacier](https://github.com/user-attachments/assets/113f5a15-57cf-48d9-ab63-b409d2acc76a)
+
 ![A meltwater waterfall inside a Glacier](https://github.com/user-attachments/assets/7f8355f3-beba-4f78-9150-6da530f54578)
 
 ![Glacial caves at lava level](https://github.com/user-attachments/assets/1db2ae89-0cd4-4393-9578-3dab3a70295e)
