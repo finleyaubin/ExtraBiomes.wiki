@@ -1,6 +1,6 @@
 # ExtraBiomes Wiki
 
-<p align="center"><img src="images/title.png" width="600" alt="ExtraBiomes"></p>
+<p align="center"><img src="images/title.png" width="600" alt="ExtraBiomes Wiki"></p>
 
 > **Work in progress.** Pages are generated from the mod's files. Anything marked `Beta` isn't in a full release yet.
 
