@@ -33,6 +33,9 @@
   - [Volcanic Moss Tundra](Volcanic-Moss-Tundra)
 - [Cave Biomes](Cave-Biomes)
   - [Deep Dark Green](Deep-Dark-Green)
+  - [Fungal Caves](Fungal-Caves)
+  - [Underground Jungle](Underground-Jungle)
+  - [Underground Mesa](Underground-Mesa)
 
 </details>
 
