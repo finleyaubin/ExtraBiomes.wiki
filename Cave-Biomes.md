@@ -12,4 +12,6 @@ Biomes that only generate underground in the Overworld.
 - [Fungal Caves](Fungal-Caves)
 - [Underground Glacier](Underground-Glacier)
 - [Underground Jungle](Underground-Jungle)
+- [Underground Lush Mesa](Underground-Lush-Mesa)
 - [Underground Mesa](Underground-Mesa)
+- [Underground Netherlands](Underground-Netherlands)
