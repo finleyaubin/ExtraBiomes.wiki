@@ -34,6 +34,7 @@
 - [Cave Biomes](Cave-Biomes)
   - [Deep Dark Green](Deep-Dark-Green)
   - [Fungal Caves](Fungal-Caves)
+  - [Underground Glacier](Underground-Glacier)
   - [Underground Jungle](Underground-Jungle)
   - [Underground Mesa](Underground-Mesa)
 
