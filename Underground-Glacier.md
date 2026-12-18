@@ -1,5 +1,7 @@
 [Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Underground Glacier
 
+**Surface biomes:** [Glacier](Glacier)
+
 ![Glacial Caves](https://github.com/user-attachments/assets/bfa9304a-39a0-405d-9d6d-bd9327b3ee90)
 
 Generates under the [Glacier](Glacier). The ice carries on down through the caves, exposed water freezes and lava is lined with basalt. Lapis lazuli is more common down here. See [Glacier ice](Ice-and-Snow#glacier-ice), [Glacier ponds and pools](Water-and-Lava#glacier-ponds-and-pools), [Glacier lava](Water-and-Lava#glacier-lava) and [Glacier cave pillars](Caves-and-Ores#glacier-cave-pillars).

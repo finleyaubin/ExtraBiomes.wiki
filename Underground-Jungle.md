@@ -1,5 +1,7 @@
 [Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Underground Jungle
 
+**Surface biomes:** [Floating Jungle](Floating-Jungle), [Fungle Jungle](Fungle-Jungle), [Jungle Marsh](Jungle-Marsh), [Jungle Pillars](Jungle-Pillars)
+
 ![Underground Jungle](https://github.com/user-attachments/assets/52bbdd41-c808-4059-807d-8115e110ad3f)
 
 Generates under the [Jungle](https://minecraft.wiki/w/Jungle), sparse jungle and bamboo jungle. Cave floors are grassed over and grow jungle trees, fallen logs, moss and bamboo, with vines hanging from the ceilings. See [Jungle floor](Plants-and-Ground-Cover#jungle-floor) and [Cave vines](Caves-and-Ores#cave-vines).

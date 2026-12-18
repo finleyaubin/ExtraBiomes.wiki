@@ -1,5 +1,7 @@
 [Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Underground Netherlands
 
+**Surface biomes:** [The Netherlands](The-Netherlands), [The Netherlands Mutated](The-Netherlands-Mutated)
+
 ![The underground Netherlands](https://github.com/user-attachments/assets/a4561ef9-855a-46a8-99a9-25e2cab0d5ba)
 
 A small Nether in the Overworld, under [The Netherlands](The-Netherlands) and [The Netherlands Mutated](The-Netherlands-Mutated). The ground is netherrack down to bedrock. See [Netherrack underground](Caves-and-Ores#netherrack-underground) and [Netherrack ores](Caves-and-Ores#netherrack-ores).

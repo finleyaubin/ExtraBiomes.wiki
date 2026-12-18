@@ -1,5 +1,7 @@
 [Biomes](Biomes) › [Cave Biomes](Cave-Biomes) › Underground <a href="Lush-Mesa">Lush Mesa</a>
 
+**Surface biomes:** [Lush Mesa](Lush-Mesa), [Lush Mesa Bryce](Lush-Mesa-Bryce)
+
 ![Underground Lush Mesa](https://github.com/user-attachments/assets/0d385186-07e8-42ee-981e-e0187426b8f0)
 
 Generates under the [Lush Mesa](Lush-Mesa) and [Lush Mesa Bryce](Lush-Mesa-Bryce). It is like the [Underground Jungle](Underground-Jungle), but the caves are cut through banded terracotta instead of stone. See [Jungle floor](Plants-and-Ground-Cover#jungle-floor), [Cave vines](Caves-and-Ores#cave-vines) and [Giant Mushrooms](Giant-Mushrooms).
