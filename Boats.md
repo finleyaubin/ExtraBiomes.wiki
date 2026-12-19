@@ -26,6 +26,13 @@ A boat and a chest boat for each of the mod's boat-capable wood types. They don'
 | ID | `extrabiomes:mystic_boat` |
 | Stack size | 1 |
 
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/mystic_boat-front-right.png" width="260" alt="Mystic Boat, front right"></td><td align="center"><img src="images/boats/mystic_boat-back-left.png" width="260" alt="Mystic Boat, back left"></td><td align="center"><img src="images/boats/mystic_boat-spin.png" width="260" alt="Mystic Boat, rotating"></td></tr>
+</table>
+
 ### How to get it
 
 <table>
@@ -57,6 +64,13 @@ Crafting or smelting:
 | ID | `extrabiomes:mystic_chest_boat` |
 | Stack size | 1 |
 
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/mystic_chest_boat-front-right.png" width="260" alt="Mystic Chest Boat, front right"></td><td align="center"><img src="images/boats/mystic_chest_boat-back-left.png" width="260" alt="Mystic Chest Boat, back left"></td><td align="center"><img src="images/boats/mystic_chest_boat-spin.png" width="260" alt="Mystic Chest Boat, rotating"></td></tr>
+</table>
+
 ### How to get it
 
 <table>
@@ -82,6 +96,13 @@ Crafting or smelting:
 |---|---|
 | ID | `extrabiomes:palm_boat` |
 | Stack size | 1 |
+
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/palm_boat-front-right.png" width="260" alt="Palm Boat, front right"></td><td align="center"><img src="images/boats/palm_boat-back-left.png" width="260" alt="Palm Boat, back left"></td><td align="center"><img src="images/boats/palm_boat-spin.png" width="260" alt="Palm Boat, rotating"></td></tr>
+</table>
 
 ### How to get it
 
@@ -114,6 +135,13 @@ Crafting or smelting:
 | ID | `extrabiomes:palm_chest_boat` |
 | Stack size | 1 |
 
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/palm_chest_boat-front-right.png" width="260" alt="Palm Chest Boat, front right"></td><td align="center"><img src="images/boats/palm_chest_boat-back-left.png" width="260" alt="Palm Chest Boat, back left"></td><td align="center"><img src="images/boats/palm_chest_boat-spin.png" width="260" alt="Palm Chest Boat, rotating"></td></tr>
+</table>
+
 ### How to get it
 
 <table>
@@ -139,6 +167,13 @@ Crafting or smelting:
 |---|---|
 | ID | `extrabiomes:sky_boat` |
 | Stack size | 1 |
+
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/sky_boat-front-right.png" width="260" alt="Sky Boat, front right"></td><td align="center"><img src="images/boats/sky_boat-back-left.png" width="260" alt="Sky Boat, back left"></td><td align="center"><img src="images/boats/sky_boat-spin.png" width="260" alt="Sky Boat, rotating"></td></tr>
+</table>
 
 ### How to get it
 
@@ -171,6 +206,13 @@ Crafting or smelting:
 | ID | `extrabiomes:sky_chest_boat` |
 | Stack size | 1 |
 
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/sky_chest_boat-front-right.png" width="260" alt="Sky Chest Boat, front right"></td><td align="center"><img src="images/boats/sky_chest_boat-back-left.png" width="260" alt="Sky Chest Boat, back left"></td><td align="center"><img src="images/boats/sky_chest_boat-spin.png" width="260" alt="Sky Chest Boat, rotating"></td></tr>
+</table>
+
 ### How to get it
 
 <table>
@@ -196,6 +238,13 @@ Crafting or smelting:
 |---|---|
 | ID | `extrabiomes:gilded_sky_boat` |
 | Stack size | 1 |
+
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/gilded_sky_boat-front-right.png" width="260" alt="Gilded Sky Boat, front right"></td><td align="center"><img src="images/boats/gilded_sky_boat-back-left.png" width="260" alt="Gilded Sky Boat, back left"></td><td align="center"><img src="images/boats/gilded_sky_boat-spin.png" width="260" alt="Gilded Sky Boat, rotating"></td></tr>
+</table>
 
 ### How to get it
 
@@ -230,6 +279,13 @@ Crafting or smelting:
 | ID | `extrabiomes:gilded_sky_chest_boat` |
 | Stack size | 1 |
 
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/gilded_sky_chest_boat-front-right.png" width="260" alt="Gilded Sky Chest Boat, front right"></td><td align="center"><img src="images/boats/gilded_sky_chest_boat-back-left.png" width="260" alt="Gilded Sky Chest Boat, back left"></td><td align="center"><img src="images/boats/gilded_sky_chest_boat-spin.png" width="260" alt="Gilded Sky Chest Boat, rotating"></td></tr>
+</table>
+
 ### How to get it
 
 <table>
@@ -258,6 +314,13 @@ Crafting or smelting:
 |---|---|
 | ID | `extrabiomes:larch_boat` |
 | Stack size | 1 |
+
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/larch_boat-front-right.png" width="260" alt="Larch Boat, front right"></td><td align="center"><img src="images/boats/larch_boat-back-left.png" width="260" alt="Larch Boat, back left"></td><td align="center"><img src="images/boats/larch_boat-spin.png" width="260" alt="Larch Boat, rotating"></td></tr>
+</table>
 
 ### How to get it
 
@@ -292,6 +355,13 @@ Crafting or smelting:
 |---|---|
 | ID | `extrabiomes:larch_chest_boat` |
 | Stack size | 1 |
+
+### 3D model
+
+<table>
+<tr><th>Front right</th><th>Back left</th><th>Rotating</th></tr>
+<tr><td align="center"><img src="images/boats/larch_chest_boat-front-right.png" width="260" alt="Larch Chest Boat, front right"></td><td align="center"><img src="images/boats/larch_chest_boat-back-left.png" width="260" alt="Larch Chest Boat, back left"></td><td align="center"><img src="images/boats/larch_chest_boat-spin.png" width="260" alt="Larch Chest Boat, rotating"></td></tr>
+</table>
 
 ### How to get it
 
