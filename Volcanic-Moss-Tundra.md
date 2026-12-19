@@ -58,41 +58,27 @@ The volcanic moss tundra is a biome inspred by the landscapes found in iceland. 
 
 ## ExtraBiomes features
 
-- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
-- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
-- [Lava rivers](Water-and-Lava#lava-rivers)
-- [Volcanic moss](Plants-and-Ground-Cover#volcanic-moss)
-- [Volcanic rock formations](Rocks-and-Pillars#volcanic-rock-formations)
-- [Volcanoes](Water-and-Lava#volcanoes)
+<table>
+<tr><td><a href="Giant-Mushrooms#cave-mushrooms">Cave mushrooms</a></td><td><a href="Giant-Mushrooms#huge-glow-mushrooms">Huge glow mushrooms</a></td><td><a href="Water-and-Lava#lava-rivers">Lava rivers</a></td><td><a href="Plants-and-Ground-Cover#volcanic-moss">Volcanic moss</a></td></tr>
+<tr><td><a href="Rocks-and-Pillars#volcanic-rock-formations">Volcanic rock formations</a></td><td><a href="Water-and-Lava#volcanoes">Volcanoes</a></td><td></td><td></td></tr>
+</table>
 
 ## Vanilla features
 
-- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
-- [Andesite](https://minecraft.wiki/w/Andesite)
-- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
-- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
-- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
-- [Diorite](https://minecraft.wiki/w/Diorite)
-- [Dirt](https://minecraft.wiki/w/Dirt)
-- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
-- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
-- [Granite](https://minecraft.wiki/w/Granite)
-- [Gravel](https://minecraft.wiki/w/Gravel)
-- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
-- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
-- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
-- [Lava springs](https://minecraft.wiki/w/Spring)
-- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
-- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
-- [Snow and ice cover](https://minecraft.wiki/w/Snow)
-- [Tuff](https://minecraft.wiki/w/Tuff)
-- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
-- [Water springs](https://minecraft.wiki/w/Spring)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Amethyst_Geode">Amethyst geodes</a></td><td><a href="https://minecraft.wiki/w/Andesite">Andesite</a></td><td><a href="https://minecraft.wiki/w/Coal_Ore">Coal ore</a></td><td><a href="https://minecraft.wiki/w/Copper_Ore">Copper ore</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Diamond_Ore">Diamond ore</a></td><td><a href="https://minecraft.wiki/w/Diorite">Diorite</a></td><td><a href="https://minecraft.wiki/w/Dirt">Dirt</a></td><td><a href="https://minecraft.wiki/w/Glow_Lichen">Glow lichen</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Gold_Ore">Gold ore</a></td><td><a href="https://minecraft.wiki/w/Granite">Granite</a></td><td><a href="https://minecraft.wiki/w/Gravel">Gravel</a></td><td><a href="https://minecraft.wiki/w/Iron_Ore">Iron ore</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Lapis_Lazuli_Ore">Lapis lazuli ore</a></td><td><a href="https://minecraft.wiki/w/Lava_Lake">Lava lakes</a></td><td><a href="https://minecraft.wiki/w/Spring">Lava springs</a></td><td><a href="https://minecraft.wiki/w/Monster_Room">Monster rooms</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Redstone_Ore">Redstone ore</a></td><td><a href="https://minecraft.wiki/w/Snow">Snow and ice cover</a></td><td><a href="https://minecraft.wiki/w/Tuff">Tuff</a></td><td><a href="https://minecraft.wiki/w/Magma_Block">Underwater magma</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Spring">Water springs</a></td><td></td><td></td><td></td></tr>
+</table>
 
 ## Vanilla structures
 
-- [Stronghold](https://minecraft.wiki/w/Stronghold)
-- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Stronghold">Stronghold</a></td><td><a href="https://minecraft.wiki/w/Trial_Chambers">Trial chambers</a></td><td></td><td></td></tr>
+</table>
 
 ## Structures
 

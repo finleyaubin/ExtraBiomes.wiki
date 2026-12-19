@@ -61,31 +61,24 @@ The Netherlands is based on the real-life Netherlands on the surface, full of tu
 
 ## ExtraBiomes features
 
-- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
-- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
-- [Netherrack ores](Caves-and-Ores#netherrack-ores)
-- [Netherrack underground](Caves-and-Ores#netherrack-underground)
-- [Tulip fields](Plants-and-Ground-Cover#tulip-fields)
+<table>
+<tr><td><a href="Giant-Mushrooms#cave-mushrooms">Cave mushrooms</a></td><td><a href="Giant-Mushrooms#huge-glow-mushrooms">Huge glow mushrooms</a></td><td><a href="Caves-and-Ores#netherrack-ores">Netherrack ores</a></td><td><a href="Caves-and-Ores#netherrack-underground">Netherrack underground</a></td></tr>
+<tr><td><a href="Plants-and-Ground-Cover#tulip-fields">Tulip fields</a></td><td></td><td></td><td></td></tr>
+</table>
 
 ## Vanilla features
 
-- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
-- [Andesite](https://minecraft.wiki/w/Andesite)
-- [Diorite](https://minecraft.wiki/w/Diorite)
-- [Dirt](https://minecraft.wiki/w/Dirt)
-- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
-- [Granite](https://minecraft.wiki/w/Granite)
-- [Gravel](https://minecraft.wiki/w/Gravel)
-- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
-- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
-- [Snow and ice cover](https://minecraft.wiki/w/Snow)
-- [Tuff](https://minecraft.wiki/w/Tuff)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Amethyst_Geode">Amethyst geodes</a></td><td><a href="https://minecraft.wiki/w/Andesite">Andesite</a></td><td><a href="https://minecraft.wiki/w/Diorite">Diorite</a></td><td><a href="https://minecraft.wiki/w/Dirt">Dirt</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Glow_Lichen">Glow lichen</a></td><td><a href="https://minecraft.wiki/w/Granite">Granite</a></td><td><a href="https://minecraft.wiki/w/Gravel">Gravel</a></td><td><a href="https://minecraft.wiki/w/Lava_Lake">Lava lakes</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Monster_Room">Monster rooms</a></td><td><a href="https://minecraft.wiki/w/Snow">Snow and ice cover</a></td><td><a href="https://minecraft.wiki/w/Tuff">Tuff</a></td><td></td></tr>
+</table>
 
 ## Vanilla structures
 
-- [Stronghold](https://minecraft.wiki/w/Stronghold)
-- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
-- [Village](https://minecraft.wiki/w/Village)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Stronghold">Stronghold</a></td><td><a href="https://minecraft.wiki/w/Trial_Chambers">Trial chambers</a></td><td><a href="https://minecraft.wiki/w/Village">Village</a></td><td></td></tr>
+</table>
 
 ## Structures
 

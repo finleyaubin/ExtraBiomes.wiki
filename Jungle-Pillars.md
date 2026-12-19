@@ -68,48 +68,28 @@ This biome is a [jungle](https://minecraft.wiki/w/Jungle) with gigantic pillars 
 
 ## ExtraBiomes features
 
-- [Boulders and pebbles](Rocks-and-Pillars#boulders-and-pebbles)
-- [Bryce pillars](Rocks-and-Pillars#bryce-pillars)
-- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
-- [Cave vines](Caves-and-Ores#cave-vines)
-- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
-- [Jungle floor](Plants-and-Ground-Cover#jungle-floor)
-- [Stick piles](Plants-and-Ground-Cover#stick-piles)
-- [Stone pillars](Rocks-and-Pillars#stone-pillars)
+<table>
+<tr><td><a href="Rocks-and-Pillars#boulders-and-pebbles">Boulders and pebbles</a></td><td><a href="Rocks-and-Pillars#bryce-pillars">Bryce pillars</a></td><td><a href="Giant-Mushrooms#cave-mushrooms">Cave mushrooms</a></td><td><a href="Caves-and-Ores#cave-vines">Cave vines</a></td></tr>
+<tr><td><a href="Giant-Mushrooms#huge-glow-mushrooms">Huge glow mushrooms</a></td><td><a href="Plants-and-Ground-Cover#jungle-floor">Jungle floor</a></td><td><a href="Plants-and-Ground-Cover#stick-piles">Stick piles</a></td><td><a href="Rocks-and-Pillars#stone-pillars">Stone pillars</a></td></tr>
+</table>
 
 ## Vanilla features
 
-- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
-- [Andesite](https://minecraft.wiki/w/Andesite)
-- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
-- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
-- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
-- [Diorite](https://minecraft.wiki/w/Diorite)
-- [Dirt](https://minecraft.wiki/w/Dirt)
-- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
-- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
-- [Granite](https://minecraft.wiki/w/Granite)
-- [Grass](https://minecraft.wiki/w/Short_Grass)
-- [Gravel](https://minecraft.wiki/w/Gravel)
-- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
-- [Jungle trees](https://minecraft.wiki/w/Jungle_Tree)
-- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
-- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
-- [Lava springs](https://minecraft.wiki/w/Spring)
-- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
-- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
-- [Snow and ice cover](https://minecraft.wiki/w/Snow)
-- [Tuff](https://minecraft.wiki/w/Tuff)
-- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
-- [Water springs](https://minecraft.wiki/w/Spring)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Amethyst_Geode">Amethyst geodes</a></td><td><a href="https://minecraft.wiki/w/Andesite">Andesite</a></td><td><a href="https://minecraft.wiki/w/Coal_Ore">Coal ore</a></td><td><a href="https://minecraft.wiki/w/Copper_Ore">Copper ore</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Diamond_Ore">Diamond ore</a></td><td><a href="https://minecraft.wiki/w/Diorite">Diorite</a></td><td><a href="https://minecraft.wiki/w/Dirt">Dirt</a></td><td><a href="https://minecraft.wiki/w/Glow_Lichen">Glow lichen</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Gold_Ore">Gold ore</a></td><td><a href="https://minecraft.wiki/w/Granite">Granite</a></td><td><a href="https://minecraft.wiki/w/Short_Grass">Grass</a></td><td><a href="https://minecraft.wiki/w/Gravel">Gravel</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Iron_Ore">Iron ore</a></td><td><a href="https://minecraft.wiki/w/Jungle_Tree">Jungle trees</a></td><td><a href="https://minecraft.wiki/w/Lapis_Lazuli_Ore">Lapis lazuli ore</a></td><td><a href="https://minecraft.wiki/w/Lava_Lake">Lava lakes</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Spring">Lava springs</a></td><td><a href="https://minecraft.wiki/w/Monster_Room">Monster rooms</a></td><td><a href="https://minecraft.wiki/w/Redstone_Ore">Redstone ore</a></td><td><a href="https://minecraft.wiki/w/Snow">Snow and ice cover</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Tuff">Tuff</a></td><td><a href="https://minecraft.wiki/w/Magma_Block">Underwater magma</a></td><td><a href="https://minecraft.wiki/w/Spring">Water springs</a></td><td></td></tr>
+</table>
 
 ## Vanilla structures
 
-- [Jungle temple](https://minecraft.wiki/w/Jungle_Pyramid)
-- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
-- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
-- [Stronghold](https://minecraft.wiki/w/Stronghold)
-- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Jungle_Pyramid">Jungle temple</a></td><td><a href="https://minecraft.wiki/w/Mineshaft">Mineshaft</a></td><td><a href="https://minecraft.wiki/w/Ruined_Portal">Ruined portal</a></td><td><a href="https://minecraft.wiki/w/Stronghold">Stronghold</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Trial_Chambers">Trial chambers</a></td><td></td><td></td><td></td></tr>
+</table>
 
 ## Structures
 

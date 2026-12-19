@@ -66,49 +66,28 @@ The Grand Oasis is a [desert](https://minecraft.wiki/w/Desert) variant, with str
 
 ## ExtraBiomes features
 
-- [Cave mushrooms](Giant-Mushrooms#cave-mushrooms)
-- [Dead bushes](Plants-and-Ground-Cover#dead-bushes)
-- [Fossils](Landmarks#fossils)
-- [Huge glow mushrooms](Giant-Mushrooms#huge-glow-mushrooms)
-- [Oasis puddles](Water-and-Lava#oasis-puddles)
-- [Palm trees](Trees#palm-trees)
+<table>
+<tr><td><a href="Giant-Mushrooms#cave-mushrooms">Cave mushrooms</a></td><td><a href="Plants-and-Ground-Cover#dead-bushes">Dead bushes</a></td><td><a href="Landmarks#fossils">Fossils</a></td><td><a href="Giant-Mushrooms#huge-glow-mushrooms">Huge glow mushrooms</a></td></tr>
+<tr><td><a href="Water-and-Lava#oasis-puddles">Oasis puddles</a></td><td><a href="Trees#palm-trees">Palm trees</a></td><td></td><td></td></tr>
+</table>
 
 ## Vanilla features
 
-- [Amethyst geodes](https://minecraft.wiki/w/Amethyst_Geode)
-- [Andesite](https://minecraft.wiki/w/Andesite)
-- [Coal ore](https://minecraft.wiki/w/Coal_Ore)
-- [Copper ore](https://minecraft.wiki/w/Copper_Ore)
-- [Dead bushes](https://minecraft.wiki/w/Dead_Bush)
-- [Diamond ore](https://minecraft.wiki/w/Diamond_Ore)
-- [Diorite](https://minecraft.wiki/w/Diorite)
-- [Dirt](https://minecraft.wiki/w/Dirt)
-- [Dry grass](https://minecraft.wiki/w/Dry_Grass)
-- [Glow lichen](https://minecraft.wiki/w/Glow_Lichen)
-- [Gold ore](https://minecraft.wiki/w/Gold_Ore)
-- [Granite](https://minecraft.wiki/w/Granite)
-- [Gravel](https://minecraft.wiki/w/Gravel)
-- [Iron ore](https://minecraft.wiki/w/Iron_Ore)
-- [Lapis lazuli ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore)
-- [Lava lakes](https://minecraft.wiki/w/Lava_Lake)
-- [Lava springs](https://minecraft.wiki/w/Spring)
-- [Monster rooms](https://minecraft.wiki/w/Monster_Room)
-- [Redstone ore](https://minecraft.wiki/w/Redstone_Ore)
-- [Snow and ice cover](https://minecraft.wiki/w/Snow)
-- [Tuff](https://minecraft.wiki/w/Tuff)
-- [Underwater magma](https://minecraft.wiki/w/Magma_Block)
-- [Water springs](https://minecraft.wiki/w/Spring)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Amethyst_Geode">Amethyst geodes</a></td><td><a href="https://minecraft.wiki/w/Andesite">Andesite</a></td><td><a href="https://minecraft.wiki/w/Coal_Ore">Coal ore</a></td><td><a href="https://minecraft.wiki/w/Copper_Ore">Copper ore</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Dead_Bush">Dead bushes</a></td><td><a href="https://minecraft.wiki/w/Diamond_Ore">Diamond ore</a></td><td><a href="https://minecraft.wiki/w/Diorite">Diorite</a></td><td><a href="https://minecraft.wiki/w/Dirt">Dirt</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Dry_Grass">Dry grass</a></td><td><a href="https://minecraft.wiki/w/Glow_Lichen">Glow lichen</a></td><td><a href="https://minecraft.wiki/w/Gold_Ore">Gold ore</a></td><td><a href="https://minecraft.wiki/w/Granite">Granite</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Gravel">Gravel</a></td><td><a href="https://minecraft.wiki/w/Iron_Ore">Iron ore</a></td><td><a href="https://minecraft.wiki/w/Lapis_Lazuli_Ore">Lapis lazuli ore</a></td><td><a href="https://minecraft.wiki/w/Lava_Lake">Lava lakes</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Spring">Lava springs</a></td><td><a href="https://minecraft.wiki/w/Monster_Room">Monster rooms</a></td><td><a href="https://minecraft.wiki/w/Redstone_Ore">Redstone ore</a></td><td><a href="https://minecraft.wiki/w/Snow">Snow and ice cover</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Tuff">Tuff</a></td><td><a href="https://minecraft.wiki/w/Magma_Block">Underwater magma</a></td><td><a href="https://minecraft.wiki/w/Spring">Water springs</a></td><td></td></tr>
+</table>
 
 ## Vanilla structures
 
-- [Buried treasure](https://minecraft.wiki/w/Buried_Treasure)
-- [Mineshaft](https://minecraft.wiki/w/Mineshaft)
-- [Pillager outpost](https://minecraft.wiki/w/Pillager_Outpost)
-- [Ruined portal](https://minecraft.wiki/w/Ruined_Portal)
-- [Shipwreck](https://minecraft.wiki/w/Shipwreck)
-- [Stronghold](https://minecraft.wiki/w/Stronghold)
-- [Trial chambers](https://minecraft.wiki/w/Trial_Chambers)
-- [Village](https://minecraft.wiki/w/Village)
+<table>
+<tr><td><a href="https://minecraft.wiki/w/Buried_Treasure">Buried treasure</a></td><td><a href="https://minecraft.wiki/w/Mineshaft">Mineshaft</a></td><td><a href="https://minecraft.wiki/w/Pillager_Outpost">Pillager outpost</a></td><td><a href="https://minecraft.wiki/w/Ruined_Portal">Ruined portal</a></td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Shipwreck">Shipwreck</a></td><td><a href="https://minecraft.wiki/w/Stronghold">Stronghold</a></td><td><a href="https://minecraft.wiki/w/Trial_Chambers">Trial chambers</a></td><td><a href="https://minecraft.wiki/w/Village">Village</a></td></tr>
+</table>
 
 ## Structures
 
