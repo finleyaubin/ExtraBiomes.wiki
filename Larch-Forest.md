@@ -4,6 +4,8 @@
 
 Larch Forest is a cool forest of larch trees that generates on some of the mountain slopes where vanilla Minecraft would place a [Grove](https://minecraft.wiki/w/Grove).
 
+<a href="https://youtu.be/b5b8vU2VRQ4"><img src="https://img.youtube.com/vi/b5b8vU2VRQ4/0.jpg" width="100%" alt="Larch Forest video"></a>
+
 ## Overview
 
 | | |

@@ -6,9 +6,9 @@ The Java mod is built separately for each Minecraft version. This is what you ge
 |---|---|---|---|---|
 | **26.4.1** | Fabric, NeoForge | 3.20.0 |  | Same blocks and items |
 | **26.4** | Fabric, NeoForge | 3.20.0 |  | Same blocks and items |
-| **26.3** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | Same blocks and items |
-| **26.2** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | Same blocks and items |
-| **26.1.2** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | Same blocks and items |
+| **26.3** | Fabric, NeoForge | 3.20.0 |  | Same blocks and items |
+| **26.2** | Fabric, NeoForge | 3.20.0 |  | Same blocks and items |
+| **26.1.2** | Fabric, NeoForge | 3.20.0 |  | Same blocks and items |
 | **1.21.11** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | Same blocks and items |
 | **1.21.10** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | Same blocks and items |
 | **1.21.8** | Fabric, NeoForge | 3.10.0 | 3.20.0-beta-5 | No shelves |
