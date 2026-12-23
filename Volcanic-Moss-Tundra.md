@@ -98,6 +98,7 @@ See [Desert Temples](Desert-Temples).
 - [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ## History

@@ -1,6 +1,6 @@
 [Blocks](Blocks) › [Wood Types](Wood-Types) › <a href="Gilded-Sky-Wood-Set#gilded-sky-wood">Gilded Sky Wood</a> Set
 
-> **Java only:** <a href="Gilded-Sky-Wood-Set#gilded-sky-button">Gilded Sky Button</a>, <a href="Gilded-Sky-Wood-Set#signs-and-shelves">Gilded Sky Hanging Sign</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-pressure-plate">Gilded Sky Pressure Plate</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-sign">Gilded Sky Sign</a>.
+> **Java only:** <a href="Gilded-Sky-Wood-Set#gilded-sky-button">Gilded Sky Button</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign">Gilded Sky Hanging Sign</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-pressure-plate">Gilded Sky Pressure Plate</a>, <a href="Gilded-Sky-Wood-Set#gilded-sky-sign">Gilded Sky Sign</a>.
 
 > **Not on Minecraft 1.21.8 or older:** <a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a>.
 
@@ -18,8 +18,8 @@ A dash under *Found in* means the block doesn't generate naturally.
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
 <tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-log"><img src="images/icons/extrabiomes-gilded_sky_log.png" width="48" alt="Gilded Sky Log" title="Gilded Sky Log"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a></b><br><sub><code>extrabiomes:gilded_sky_log</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a></td><td>Yes</td></tr>
 <tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-wood"><img src="images/icons/extrabiomes-gilded_sky_wood.png" width="48" alt="Gilded Sky Wood" title="Gilded Sky Wood"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-wood">Gilded Sky Wood</a></b><br><sub><code>extrabiomes:gilded_sky_wood</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-wood">Gilded Sky Wood</a></td><td>Yes</td></tr>
-<tr><td><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_log.png" width="48" alt="Stripped Gilded Sky Log" title="Stripped Gilded Sky Log"></a></td><td><b><a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></b><br><sub><code>extrabiomes:stripped_gilded_sky_log</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></td><td>NeoForge only</td></tr>
-<tr><td><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_wood.png" width="48" alt="Stripped Gilded Sky Wood" title="Stripped Gilded Sky Wood"></a></td><td><b><a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></b><br><sub><code>extrabiomes:stripped_gilded_sky_wood</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></td><td>NeoForge only</td></tr>
+<tr><td><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_log.png" width="48" alt="Stripped Gilded Sky Log" title="Stripped Gilded Sky Log"></a></td><td><b><a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></b><br><sub><code>extrabiomes:stripped_gilded_sky_log</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></td><td>Yes</td></tr>
+<tr><td><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_wood.png" width="48" alt="Stripped Gilded Sky Wood" title="Stripped Gilded Sky Wood"></a></td><td><b><a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></b><br><sub><code>extrabiomes:stripped_gilded_sky_wood</code></sub></td><td><i>Structures:</i><br>Sky City</td><td>1 × <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></td><td>Yes</td></tr>
 </table>
 
 ## Building blocks
@@ -48,8 +48,8 @@ A dash under *Found in* means the block doesn't generate naturally.
 <table>
 <tr><th></th><th>Block</th><th>Found in</th><th>Drops</th><th>Flammable</th></tr>
 <tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-sign"><img src="images/icons/extrabiomes-gilded_sky_sign.png" width="48" alt="Gilded Sky Sign" title="Gilded Sky Sign"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-sign">Gilded Sky Sign</a></b><br><sub><code>extrabiomes:gilded_sky_sign</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-sign">Gilded Sky Sign</a></td><td>No</td></tr>
-<tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf"><img src="images/icons/extrabiomes-gilded_sky_shelf.png" width="48" alt="Gilded Sky Shelf" title="Gilded Sky Shelf"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a></b> <code>Beta</code><br><sub><code>extrabiomes:gilded_sky_shelf</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a></td><td>Fabric only</td></tr>
-<tr><td><a href="Gilded-Sky-Wood-Set#signs-and-shelves"><img src="images/icons/extrabiomes-gilded_sky_hanging_sign.png" width="48" alt="Gilded Sky Hanging Sign" title="Gilded Sky Hanging Sign"></a></td><td><b><a href="Gilded-Sky-Wood-Set#signs-and-shelves">Gilded Sky Hanging Sign</a></b><br><sub><code>extrabiomes:gilded_sky_hanging_sign</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#signs-and-shelves">Gilded Sky Hanging Sign</a></td><td>No</td></tr>
+<tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf"><img src="images/icons/extrabiomes-gilded_sky_shelf.png" width="48" alt="Gilded Sky Shelf" title="Gilded Sky Shelf"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a></b><br><sub><code>extrabiomes:gilded_sky_shelf</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a></td><td>Yes</td></tr>
+<tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign"><img src="images/icons/extrabiomes-gilded_sky_hanging_sign.png" width="48" alt="Gilded Sky Hanging Sign" title="Gilded Sky Hanging Sign"></a></td><td><b><a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign">Gilded Sky Hanging Sign</a></b><br><sub><code>extrabiomes:gilded_sky_hanging_sign</code></sub></td><td>—</td><td>1 × <a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign">Gilded Sky Hanging Sign</a></td><td>No</td></tr>
 </table>
 
 ## Crafting
@@ -103,6 +103,35 @@ A dash under *Found in* means the block doesn't generate naturally.
 </table>
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-planks">Sky Planks</a></sub>
+
+<details>
+<summary>4 other ways to make Gilded Sky Planks</summary>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-log"><img src="images/icons/extrabiomes-gilded_sky_log.png" width="48" alt="Gilded Sky Log" title="Gilded Sky Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-wood"><img src="images/icons/extrabiomes-gilded_sky_wood.png" width="48" alt="Gilded Sky Wood" title="Gilded Sky Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#gilded-sky-wood">Gilded Sky Wood</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_log.png" width="48" alt="Stripped Gilded Sky Log" title="Stripped Gilded Sky Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_wood.png" width="48" alt="Stripped Gilded Sky Wood" title="Stripped Gilded Sky Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></sub>
+
+</details>
 
 ### Gilded Sky Stairs
 
@@ -174,7 +203,7 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-sign">Sky Sign</a></sub>
 
-### Gilded Sky Shelf `Beta`
+### Gilded Sky Shelf
 
 <table>
 <tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf"><img src="images/icons/extrabiomes-gilded_sky_shelf.png" width="48" alt="Gilded Sky Shelf" title="Gilded Sky Shelf"></a></td></tr>
@@ -184,7 +213,15 @@ A dash under *Found in* means the block doesn't generate naturally.
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-shelf">Sky Shelf</a></sub>
 
-ExtraBiomes has no crafting recipe for the <a href="Gilded-Sky-Wood-Set#signs-and-shelves">Gilded Sky Hanging Sign</a>.
+### Gilded Sky Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign"><img src="images/icons/extrabiomes-gilded_sky_hanging_sign.png" width="48" alt="Gilded Sky Hanging Sign" title="Gilded Sky Hanging Sign"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-hanging-sign"><img src="images/icons/extrabiomes-sky_hanging_sign.png" width="48" alt="Sky Hanging Sign" title="Sky Hanging Sign"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td></tr>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td></tr>
+</table>
+
+<sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-hanging-sign">Sky Hanging Sign</a></sub>
 
 ## Other recipes using these blocks
 
@@ -213,3 +250,4 @@ ExtraBiomes has no crafting recipe for the <a href="Gilded-Sky-Wood-Set#signs-an
 | 28/10/2026 | Java | Added: <a href="Gilded-Sky-Wood-Set#gilded-sky-shelf">Gilded Sky Shelf</a> was added to the Java mod as a wooden shelf that works like the vanilla shelves. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) · [`30a82b99b`](https://github.com/finleyaubin/ExtraBiomes/commit/30a82b99b) |
 | 16/11/2026 | Java | Changed: The Gilded Sky wood textures got more contrast, so the grain of <a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a> and <a href="Gilded-Sky-Wood-Set#gilded-sky-planks">Gilded Sky Planks</a> stands out better. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
 | 23/11/2026 | Java | Fixed: The gold on <a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a> and the other Gilded Sky blocks now shines evenly instead of looking like a mirror. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
+| 20/12/2026 | Java | Fixed: Gilded Sky logs and wood, including stripped ones, can be crafted into <a href="Gilded-Sky-Wood-Set#gilded-sky-planks">Gilded Sky Planks</a>. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`9085e9bf4`](https://github.com/finleyaubin/ExtraBiomes/commit/9085e9bf4) |

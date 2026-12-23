@@ -1,6 +1,6 @@
 [Mobs](Mobs) › [Passive Mobs](Passive-Mobs) › Puckoo
 
-<img src="https://github.com/user-attachments/assets/10488ce4-9c84-419a-b18c-ef23c84210bd" width="100%" alt="Saddled Puckoos">
+<img src="https://github.com/user-attachments/assets/6b64bf8f-7194-4e36-8413-2305b8ffcdec" width="100%" alt="Puckoo in game">
 
 The Puckoo is a chicken, koi and duck hybrid that likes eating the moss off pebbles. Its concept was submitted by a friend of the mod's author, in the concept art below. They can be tamed, saddled and ridden like a horse. They are fast but have a hard time jumping.
 
@@ -91,6 +91,8 @@ See [Recipes](Recipes) for how to make them.
 | 28/08/2026 | Java | Added: Puckoos can spawn naturally on beaches in the Java version. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) |
 | 08/09/2026 | Java | Changed: Puckoos are about twice as common on beaches in the Java version. | [Java 3.10.0-beta-7](Java-3.10#3100-beta-7) · [`8c8d083a0`](https://github.com/finleyaubin/ExtraBiomes/commit/8c8d083a0) |
 | 28/09/2026 | Java | Fixed: Puckoos can have saddles equipped again on newer Minecraft versions. | [Java 3.10.0-beta-9](Java-3.10#3100-beta-9) · [`0014c0e8a`](https://github.com/finleyaubin/ExtraBiomes/commit/0014c0e8a) |
+| 20/12/2026 | Java | Fixed: Tamed Puckoos can be bred again with <a href="Other-Items#mossy-pebble">Mossy Pebbles</a>. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`b0c2a6002`](https://github.com/finleyaubin/ExtraBiomes/commit/b0c2a6002) |
+| 22/12/2026 | Java | Fixed: Riders sit on the Puckoo's back instead of floating above it. | [Java 3.20.0](Java-3.20#3200) · [`cf270509c`](https://github.com/finleyaubin/ExtraBiomes/commit/cf270509c) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

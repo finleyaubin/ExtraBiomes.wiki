@@ -65,7 +65,7 @@ Dead bushes on the oasis sand.
 
 Short and tall dry grass.
 
-**Generates in:** [Larch Forest](Larch-Forest) `Beta`, [Moorlands](Moorlands)
+**Generates in:** [Larch Forest](Larch-Forest), [Moorlands](Moorlands)
 
 ### Dry grass
 
@@ -154,7 +154,7 @@ Bamboo growing through the <a href="Shattered-Swamp">Shattered Swamp</a>.
 
 ## Mycelium floor
 
-Mycelium covering the ground of the <a href="Fungle-Jungle">Fungle Jungle</a>.
+Mycelium covering the ground of the <a href="Fungle-Jungle">Fungle Jungle</a>, with patches and their mushrooms on the surface.
 
 **Generates in:** [Fungle Jungle](Fungle-Jungle)
 

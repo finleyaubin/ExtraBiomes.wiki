@@ -9,7 +9,7 @@ ExtraBiomes adds nine new mushrooms, each with its own huge mushroom. Using bone
 <table align="right" width="300">
 <tr><th colspan="2">Black Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/black_mushroom.png" width="128" alt="Black Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#black-mushroom">Black Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -65,7 +65,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Blue Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/blue_mushroom.png" width="128" alt="Blue Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#blue-mushroom">Blue Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -121,7 +121,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Cyan Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/cyan_mushroom.png" width="128" alt="Cyan Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#cyan-mushroom">Cyan Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -177,7 +177,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Glow Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/glow_mushroom.png" width="128" alt="Glow Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#glow-mushroom">Glow Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>10</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -234,7 +234,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Green Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/green_mushroom.png" width="128" alt="Green Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#green-mushroom">Green Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -290,7 +290,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Orange Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/orange_mushroom.png" width="128" alt="Orange Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#orange-mushroom">Orange Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -346,7 +346,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Purple Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/purple_mushroom.png" width="128" alt="Purple Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#purple-mushroom">Purple Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -402,7 +402,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">White Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/white_mushroom.png" width="128" alt="White Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#white-mushroom">White Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>
@@ -458,7 +458,7 @@ Not used in any ExtraBiomes recipes.
 <table align="right" width="300">
 <tr><th colspan="2">Yellow Mushroom</th></tr>
 <tr><td colspan="2" align="center"><img src="images/yellow_mushroom.png" width="128" alt="Yellow Mushroom"></td></tr>
-<tr><td><b>Found in</b></td><td><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
+<tr><td><b>Found in</b></td><td><i>Surface:</i><br><a href="Fungle-Jungle">Fungle Jungle</a><br><br><i>Caves:</i><br>Under every ExtraBiomes biome<br><a href="https://minecraft.wiki/w/Mushroom_Fields">Mushroom Fields</a></td></tr>
 <tr><td><b>Drops</b></td><td>1 × <a href="Mushrooms#yellow-mushroom">Yellow Mushroom</a></td></tr>
 <tr><td><b>Light level</b></td><td>0</td></tr>
 <tr><td><b>Flammable</b></td><td>No</td></tr>

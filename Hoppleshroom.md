@@ -42,7 +42,9 @@ Hoppleshrooms are little mushrooms that come in 12 different colours. They hop a
 
 ### ExtraBiomes biomes
 
-None.
+| Biome | Group size | Weight |
+|---|---:|---:|
+| [Fungle Jungle](Fungle-Jungle) | 1–5 | 35 |
 
 ### Vanilla biomes
 

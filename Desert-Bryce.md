@@ -1,6 +1,6 @@
 [Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Desert Bryce
 
-![Desert Bryce](https://github.com/user-attachments/assets/ffd4c843-aa69-4fab-b176-daa3614c24d1)
+![Desert Bryce](https://github.com/user-attachments/assets/47d6dd3a-9dbf-4318-912a-375e7e038f9f)
 
 A [desert](https://minecraft.wiki/w/Desert) biome with towering Bryce pillars
 
@@ -94,6 +94,8 @@ See [Desert Temples](Desert-Temples).
 - [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_gold_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ## History

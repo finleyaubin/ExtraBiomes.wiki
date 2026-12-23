@@ -46,6 +46,7 @@ Equipment, throwable weapons and utility items added by ExtraBiomes.
 | 26/08/2026 | Java | Changed: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> now wears out with use instead of lasting forever. | [Java 3.10.0-beta-4](Java-3.10#3100-beta-4) · [`42954d4af`](https://github.com/finleyaubin/ExtraBiomes/commit/42954d4af) |
 | 03/10/2026 | Java | Changed: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> can now be crafted in the Java edition, using the same recipe as Bedrock. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) · [`a36d888cc`](https://github.com/finleyaubin/ExtraBiomes/commit/a36d888cc) |
 | 20/10/2026 | Java | Ported: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> came to the Java edition with the 3.10.0 release. | [Java 3.10.0](Java-3.10#3100) · [`7ad146e4e`](https://github.com/finleyaubin/ExtraBiomes/commit/7ad146e4e) |
+| 20/12/2026 | Java | Fixed: The <a href="Tools-and-Armour#frog-helmet">Frog Helmet</a> gives Water Breathing and Jump Boost on every version, and has its intended durability on 1.21.3 and up. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`5c0d9c85b`](https://github.com/finleyaubin/ExtraBiomes/commit/5c0d9c85b) |
 
 
 ## Razor Feather

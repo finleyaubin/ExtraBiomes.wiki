@@ -99,6 +99,7 @@ See [Recipes](Recipes) for how to make them.
 | 16/11/2026 | Java | Changed: Raw and cooked piranha restore more hunger. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
 | 23/11/2026 | Java | Changed: Piranha textures on Java were rebuilt with surface depth detail. | [`d67d7abcb`](https://github.com/finleyaubin/ExtraBiomes/commit/d67d7abcb) |
 | 12/12/2026 | Java | Changed: Raw and cooked piranha now count as fish and as food for wolves, and raw piranha is safe to eat raw. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 20/12/2026 | Java | Fixed: Piranhas no longer heal to full health when the world is reloaded. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`b0c2a6002`](https://github.com/finleyaubin/ExtraBiomes/commit/b0c2a6002) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

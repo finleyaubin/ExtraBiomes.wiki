@@ -6,7 +6,7 @@ Lakes, streams, volcanoes and fire.
 
 Small lakes left in hollows in the forest floor.
 
-**Generates in:** [Larch Forest](Larch-Forest) `Beta`
+**Generates in:** [Larch Forest](Larch-Forest)
 
 ### Kettle lake
 

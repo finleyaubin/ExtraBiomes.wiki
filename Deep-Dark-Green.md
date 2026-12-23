@@ -89,6 +89,7 @@ This is a sub-biome to the [deep dark](https://minecraft.wiki/w/Deep_Dark), wher
 - [`#minecraft:is_jungle`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:mineshaft_blocking`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))

@@ -2,7 +2,7 @@
 
 A city of buildings on cloud islands, joined by paths.
 
-<img width="100%" alt="Sky City" src="https://github.com/user-attachments/assets/a4748f97-ffcc-4d73-a02e-485e7ecce3f5">
+<img width="100%" alt="Sky City" src="https://github.com/user-attachments/assets/ca1ea023-df90-4280-ab1e-0c569a10a671">
 
 ## Where it generates
 

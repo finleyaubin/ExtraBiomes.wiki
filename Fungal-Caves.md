@@ -2,6 +2,8 @@
 
 ![Fungal Caves](https://github.com/user-attachments/assets/5657894a-a994-4334-abd4-82a3c58de211)
 
+![Overhauled Mushroom Island](https://github.com/user-attachments/assets/4ffbaeaa-b181-47c4-a1d7-0c69a265989a)
+
 Generates under mushroom islands ([Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields)). Patches of mycelium cover the cave floors, growing small and huge mushrooms in all the mod's colours. See [Giant Mushrooms](Giant-Mushrooms).
 
 ## Mycelium floor

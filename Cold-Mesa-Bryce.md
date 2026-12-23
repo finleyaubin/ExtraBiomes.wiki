@@ -96,6 +96,7 @@ Also like the frozen mesa plateau, this is a variant of the frozen mesa, but ins
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_badlands`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_snow_foxes`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))

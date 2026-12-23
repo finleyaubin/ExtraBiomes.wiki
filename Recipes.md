@@ -1,4 +1,4 @@
-All 145 recipes added by ExtraBiomes, by how they're made.
+All 154 recipes added by ExtraBiomes, by how they're made.
 
 ## In this section
 

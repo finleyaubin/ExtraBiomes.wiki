@@ -80,7 +80,7 @@ Huge jungle trees, in three variants.
 
 Larches, both full grown and young, with some young spruce mixed in.
 
-**Generates in:** [Larch Forest](Larch-Forest) `Beta`
+**Generates in:** [Larch Forest](Larch-Forest)
 
 ### Larch 1
 

@@ -109,6 +109,7 @@ This biomes is the <a href="https://minecraft.wiki/w/Ice_Spikes">Ice Spikes</a> 
 - [`#minecraft:has_structure/village_taiga`](https://minecraft.wiki/w/Village)
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_taiga`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_snow_foxes`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))

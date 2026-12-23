@@ -244,7 +244,7 @@ Wind-shaped banks of snow, in sixteen variants ranging from low mounds to enormo
 
 Ragged patches of snow below the snowline, like a first snowfall.
 
-**Generates in:** [Larch Forest](Larch-Forest) `Beta`
+**Generates in:** [Larch Forest](Larch-Forest)
 
 ### Snow patch
 

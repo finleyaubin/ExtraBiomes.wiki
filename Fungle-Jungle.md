@@ -32,28 +32,21 @@ the fungal jungle emerges when a [jungle](https://minecraft.wiki/w/Jungle) meets
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| [Tree Frog](Tree-Frog) | 2–3 | 25 | 25.5% |
-| [Worm](Worm) | 1–3 | 25 | 25.5% |
-| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 12.2% |
-| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 10.2% |
-| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 10.2% |
-| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 8.2% |
-| [Mooshroom](https://minecraft.wiki/w/Mooshroom) | 4–8 | 8 | 8.2% |
+| [Hoppleshroom](Hoppleshroom) | 1–5 | 35 | 26.3% |
+| [Tree Frog](Tree-Frog) | 2–3 | 25 | 18.8% |
+| [Worm](Worm) | 1–3 | 25 | 18.8% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 9.0% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 7.5% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 7.5% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 6.0% |
+| [Mooshroom](https://minecraft.wiki/w/Mooshroom) | 4–8 | 8 | 6.0% |
 
 ### Monster
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| [Creeper](https://minecraft.wiki/w/Creeper) | 4 | 100 | 17.2% |
-| [Skeleton](https://minecraft.wiki/w/Skeleton) | 4 | 100 | 17.2% |
-| [Slime](https://minecraft.wiki/w/Slime) | 4 | 100 | 17.2% |
-| [Spider](https://minecraft.wiki/w/Spider) | 4 | 100 | 17.2% |
-| [Zombie](https://minecraft.wiki/w/Zombie) | 4 | 95 | 16.4% |
-| [Harpy](Harpy) | 1 | 50 | 8.6% |
-| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 2.6% |
-| [Enderman](https://minecraft.wiki/w/Enderman) | 1–4 | 10 | 1.7% |
-| [Witch](https://minecraft.wiki/w/Witch) | 1 | 5 | 0.9% |
-| [Zombie Villager](https://minecraft.wiki/w/Zombie_Villager) | 1 | 5 | 0.9% |
+| [Harpy](Harpy) | 1 | 50 | 76.9% |
+| [Giant Tortoise](Giant-Tortoise) | 1–2 | 15 | 23.1% |
 
 ### Underground water creature
 
@@ -104,6 +97,7 @@ the fungal jungle emerges when a [jungle](https://minecraft.wiki/w/Jungle) meets
 - [`#extrabiomes:gets_boulders`](https://wiki.fabricmc.net/tutorial:tags)
 - [`#extrabiomes:gets_mushroom_island_features`](https://wiki.fabricmc.net/tutorial:tags)
 - [`#extrabiomes:gets_stick_piles`](https://wiki.fabricmc.net/tutorial:tags)
+- [`#extrabiomes:spawns_hoppleshroom`](https://wiki.fabricmc.net/tutorial:tags)
 - [`#minecraft:has_structure/jungle_temple`](https://minecraft.wiki/w/Jungle_Pyramid)
 - [`#minecraft:has_structure/mineshaft`](https://minecraft.wiki/w/Mineshaft)
 - [`#minecraft:has_structure/ruined_portal_jungle`](https://minecraft.wiki/w/Ruined_Portal)
@@ -127,6 +121,8 @@ the fungal jungle emerges when a [jungle](https://minecraft.wiki/w/Jungle) meets
 | 28/11/2026 | Java | Changed: Vanilla jungle temples can now generate in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
 | 29/11/2026 | Java | Fixed: Fixed podzol, mud, coarse dirt and mycelium patches appearing underwater in Fungle Jungle. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
 | 30/11/2026 | Java | Changed: Fungle Jungle is bigger and easier to find in Java Edition 3.20.0 Beta 2. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`81b912f8a`](https://github.com/finleyaubin/ExtraBiomes/commit/81b912f8a) |
+| 20/12/2026 | Java | Added: Patches of mycelium with mushrooms appear on the surface. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`549c37439`](https://github.com/finleyaubin/ExtraBiomes/commit/549c37439) |
+| 20/12/2026 | Java | Changed: Giant Tortoises are the only monster that spawns, and Hoppleshrooms are the most common animal. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`d24eda7cb`](https://github.com/finleyaubin/ExtraBiomes/commit/d24eda7cb) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

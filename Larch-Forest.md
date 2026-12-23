@@ -1,10 +1,6 @@
 [Biomes](Biomes) › [Surface Biomes](Surface-Biomes) › Larch Forest
 
-> **Java only.** This biome isn't in the Bedrock add-on.
-
-> **Beta.** This biome isn't in a full release yet (the latest is 3.10.0) and may change.
-
-<img width="100%" alt="Larch Forest" src="https://github.com/user-attachments/assets/4f81362d-56f7-42a0-a5ca-6d918fa20420">
+<img width="100%" alt="Larch Forest" src="https://github.com/user-attachments/assets/b75b2d7d-8074-4b6c-872b-e2172ade902d">
 
 Larch Forest is a cool forest of larch trees that generates on some of the mountain slopes where vanilla Minecraft would place a [Grove](https://minecraft.wiki/w/Grove).
 
@@ -107,6 +103,7 @@ Larch Forest is a cool forest of larch trees that generates on some of the mount
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_forest`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ## History
@@ -120,6 +117,7 @@ Larch Forest is a cool forest of larch trees that generates on some of the mount
 | 30/11/2026 | Java | Added: Pillager outposts, abandoned camps and trail ruins now generate in the Larch Forest. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`58ad2b712`](https://github.com/finleyaubin/ExtraBiomes/commit/58ad2b712) |
 | 12/12/2026 | Java | Changed: Cows, pigs and chickens in the Larch Forest now spawn with a cold coat. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
 | 12/12/2026 | Java | Changed: Wolves in the Larch Forest now have their own snowy coat instead of the default pale wolf. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 22/12/2026 | Bedrock | Ported: The Larch Forest came to the Bedrock add-on in version 3.2.0. | [Bedrock 3.2.0-beta-1](Bedrock-3.2#320-beta-1) · [`e02bb33e8`](https://github.com/finleyaubin/ExtraBiomes/commit/e02bb33e8) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

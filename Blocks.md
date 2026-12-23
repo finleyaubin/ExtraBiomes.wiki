@@ -1,6 +1,6 @@
 ExtraBiomes adds 135 blocks. Each page lists where its blocks generate, what they drop, whether they burn, their IDs and their recipes.
 
-<img src="https://github.com/user-attachments/assets/b664a534-c310-4971-bcfc-e02434d9d464" width="100%" alt="All of the blocks added by the mod">
+<img src="https://github.com/user-attachments/assets/37fc29bd-7bed-4c54-9e94-e18a149d5e5a" width="100%" alt="All of the blocks added by the mod">
 
 The 5 wood sets (88 blocks) are under [Wood Types](Wood-Types). Everything else:
 

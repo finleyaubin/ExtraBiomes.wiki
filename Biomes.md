@@ -13,14 +13,14 @@ Biomes that generate at the surface of the Overworld.
 | [Deep Dark Forest](Deep-Dark-Forest) | 0.3 | 0.8 | Yes | [Harpy](Harpy), [Worm](Worm) |
 | [Desert Bryce](Desert-Bryce) | 2 | 0 | No | [Harpy](Harpy), [Worm](Worm) |
 | [Floating Jungle](Floating-Jungle) | 0.95 | 0.9 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
-| [Fungle Jungle](Fungle-Jungle) | 0.95 | 0.9 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
+| [Fungle Jungle](Fungle-Jungle) | 0.95 | 0.9 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Hoppleshroom](Hoppleshroom), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
 | [Future Desert](Future-Desert) | 2 | 0 | No | [Harpy](Harpy), [Worm](Worm) |
 | [Glacier](Glacier) | 0.3 | 1 | Yes | [Harpy](Harpy), [Worm](Worm) |
 | [Grand Oasis](Grand-Oasis) | 2 | 0 | No | [Harpy](Harpy), [Jellyfish](Jellyfish), [Puckoo](Puckoo), [Worm](Worm) |
 | [Jellyfish Fields](Jellyfish-Fields) | 0.5 | 0.5 | Yes | [Harpy](Harpy), [Jellyfish](Jellyfish), [Worm](Worm) |
 | [Jungle Marsh](Jungle-Marsh) | 0.95 | 0.9 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
 | [Jungle Pillars](Jungle-Pillars) | 0.95 | 0.9 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
-| [Larch Forest](Larch-Forest) `Beta` | 0.25 | 0.6 | Yes | [Harpy](Harpy), [Worm](Worm) |
+| [Larch Forest](Larch-Forest) | 0.25 | 0.6 | Yes | [Harpy](Harpy), [Worm](Worm) |
 | [Lush Mesa](Lush-Mesa) | 2 | 0.7 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
 | [Lush Mesa Bryce](Lush-Mesa-Bryce) | 2 | 0.7 | Yes | [Giant Tortoise](Giant-Tortoise), [Harpy](Harpy), [Piranha](Piranha), [Tree Frog](Tree-Frog), [Worm](Worm) |
 | [Moorlands](Moorlands) | 0.5 | 0.5 | Yes | [Harpy](Harpy), [Tree Frog](Tree-Frog), [Worm](Worm) |

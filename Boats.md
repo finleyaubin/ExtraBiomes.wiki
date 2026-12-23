@@ -14,8 +14,8 @@ A boat and a chest boat for each of the mod's boat-capable wood types. They don'
 | <a href="Boats#sky-chest-boat"><img src="images/icons/extrabiomes-sky_chest_boat.png" width="48" alt="Sky Chest Boat" title="Sky Chest Boat"></a> | [Sky Chest Boat](#sky-chest-boat) | `extrabiomes:sky_chest_boat` |
 | <a href="Boats#gilded-sky-boat"><img src="images/icons/extrabiomes-gilded_sky_boat.png" width="48" alt="Gilded Sky Boat" title="Gilded Sky Boat"></a> | [Gilded Sky Boat](#gilded-sky-boat) | `extrabiomes:gilded_sky_boat` |
 | <a href="Boats#gilded-sky-chest-boat"><img src="images/icons/extrabiomes-gilded_sky_chest_boat.png" width="48" alt="Gilded Sky Chest Boat" title="Gilded Sky Chest Boat"></a> | [Gilded Sky Chest Boat](#gilded-sky-chest-boat) | `extrabiomes:gilded_sky_chest_boat` |
-| <a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a> | [Larch Boat](#larch-boat) `Beta` | `extrabiomes:larch_boat` |
-| <a href="Boats#larch-chest-boat"><img src="images/icons/extrabiomes-larch_chest_boat.png" width="48" alt="Larch Chest Boat" title="Larch Chest Boat"></a> | [Larch Chest Boat](#larch-chest-boat) `Beta` | `extrabiomes:larch_chest_boat` |
+| <a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a> | [Larch Boat](#larch-boat) | `extrabiomes:larch_boat` |
+| <a href="Boats#larch-chest-boat"><img src="images/icons/extrabiomes-larch_chest_boat.png" width="48" alt="Larch Chest Boat" title="Larch Chest Boat"></a> | [Larch Chest Boat](#larch-chest-boat) | `extrabiomes:larch_chest_boat` |
 
 ## Mystic Boat
 
@@ -306,8 +306,6 @@ Crafting or smelting:
 
 ## Larch Boat
 
-> **Beta.** This item isn't in a full release yet (the latest is 3.10.0) and may change.
-
 <a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a>
 
 | | |
@@ -346,8 +344,6 @@ Crafting or smelting:
 
 
 ## Larch Chest Boat
-
-> **Beta.** This item isn't in a full release yet (the latest is 3.10.0) and may change.
 
 <a href="Boats#larch-chest-boat"><img src="images/icons/extrabiomes-larch_chest_boat.png" width="48" alt="Larch Chest Boat" title="Larch Chest Boat"></a>
 

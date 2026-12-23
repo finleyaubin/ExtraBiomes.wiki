@@ -19,7 +19,7 @@
   - [Jellyfish Fields](Jellyfish-Fields)
   - [Jungle Marsh](Jungle-Marsh)
   - [Jungle Pillars](Jungle-Pillars)
-  - [Larch Forest](Larch-Forest) `Beta`
+  - [Larch Forest](Larch-Forest)
   - [Lush Mesa](Lush-Mesa)
   - [Lush Mesa Bryce](Lush-Mesa-Bryce)
   - [Moorlands](Moorlands)
@@ -80,7 +80,7 @@
   - [Mystic Wood Set](Mystic-Wood-Set)
   - [Sky Wood Set](Sky-Wood-Set)
   - [Gilded Sky Wood Set](Gilded-Sky-Wood-Set)
-  - [Larch Wood Set](Larch-Wood-Set) `Beta`
+  - [Larch Wood Set](Larch-Wood-Set)
 - [Mushrooms](Mushrooms)
 - [Black Sandstone](Black-Sandstone)
 - [Clouds](Clouds)
@@ -146,6 +146,7 @@
   - [Java 3.20](Java-3.20)
   - [Java 3.10](Java-3.10)
 - [Bedrock Changelog](Bedrock-Changelog)
+  - [Bedrock 3.2](Bedrock-3.2)
   - [Bedrock 3.1](Bedrock-3.1)
   - [Bedrock 3.0](Bedrock-3.0)
   - [Bedrock 2.0](Bedrock-2.0)

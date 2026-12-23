@@ -142,6 +142,8 @@ The tropical island biomes can be found in [warm oceans](https://minecraft.wiki/
 - [`#minecraft:is_ocean`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:required_ocean_monument_surrounding`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_coral_variant_zombie_nautilus`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:water_on_map_outlines`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 

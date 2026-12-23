@@ -108,6 +108,7 @@ Crafting or smelting:
 | 03/10/2026 | Java | Changed: Throwing a pebble needs a short charge: hold right-click and release, like a bow. Releasing early keeps the pebble. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
 | 05/10/2026 | Java | Fixed: Placing a pebble no longer wipes out redstone, levers and other small blocks, and pebbles no longer replace tree trunks in the world. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) |
 | 29/11/2026 | Java | Changed: Pebbles can be found as extra loot in chests. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 20/12/2026 | Java | Fixed: Placing a Pebble in Creative no longer uses it up. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`5c0d9c85b`](https://github.com/finleyaubin/ExtraBiomes/commit/5c0d9c85b) |
 
 
 ## Mossy Pebble
@@ -149,4 +150,5 @@ Crafting or smelting:
 | 29/08/2026 | Java | Fixed: Breaking a mossy pebble block now drops the mossy pebble. | [Java 3.10.0-beta-5](Java-3.10#3100-beta-5) · [`68d379b9c`](https://github.com/finleyaubin/ExtraBiomes/commit/68d379b9c) |
 | 12/09/2026 | Bedrock | Changed: Puckoos actively seek out nearby mossy pebbles before eating them, and eat them reliably once they arrive. | [Bedrock 3.1.0-beta-3](Bedrock-3.1#310-beta-3) |
 | 29/11/2026 | Java | Changed: Mossy pebbles can be found as extra loot in chests. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
+| 20/12/2026 | Java | Fixed: A thrown <a href="Other-Items#mossy-pebble">Mossy Pebble</a> is now its own projectile instead of a regular Pebble. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`5c0d9c85b`](https://github.com/finleyaubin/ExtraBiomes/commit/5c0d9c85b) |
 

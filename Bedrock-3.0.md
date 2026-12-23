@@ -34,7 +34,7 @@ Every biome, block, wood type, and structure has been migrated to Mojang's moder
 - All textures namespaced `extrabiomes_` to avoid cross-addon collisions.
 - Palm, Mystic, and Sky wood sets reworked and functional, including waterlogging.
 - Palm saplings have a custom model and grow correctly; palm/mushroom blocks break on water contact.
-- <a href="Palm-Wood-Set#tree-logs-and-wood">Palm leaves</a> decay correctly and persist after placement.
+- Palm leaves decay correctly and persist after placement.
 - Fixed dense cloud brick slabs/stairs, mushroom loot tables, pebbles, and stick pile rotation.
 
 ##### Mobs / Entities

@@ -108,6 +108,7 @@ The taiga spikes biome is a variation of the [ice spikes](https://minecraft.wiki
 - [`#minecraft:has_structure/village_taiga`](https://minecraft.wiki/w/Village)
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_taiga`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_white_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 

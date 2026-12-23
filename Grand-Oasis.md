@@ -160,6 +160,8 @@ See [Desert Temples](Desert-Temples).
 - [`#minecraft:is_hill`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_mountain`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_gold_rabbits`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ## History

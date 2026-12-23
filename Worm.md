@@ -17,7 +17,7 @@ The worm can be found throughout the overworld, but most commonly in the rain or
 <details>
 <summary>Spoilers: what happens when Archie and Ciaran breed</summary>
 
-Rename one worm **Archie** (with a capital A and the rest in lower case) and another **Ciaran** (capital letters don't matter), using name tags.
+Rename one worm **Archie** and another **Ciaran** (capital letters don't matter), using name tags.
 
 - **Looks:** Archie grows a very long, thin extra tail, about 7 blocks of it, many times the length of the worm itself. Ciaran loses its rear segment, so it is half as long.
 
@@ -27,7 +27,7 @@ Rename one worm **Archie** (with a capital A and the rest in lower case) and ano
 
 - **Breeding them:** put both in a composter with compost in it, the same as for normal breeding. The composter still uses up one level of compost and both worms get their 5 minute cooldown, but no baby worm comes out.
 - **What happens instead (Java):** a ring of lightning bolts starts to strike 50 blocks out from the composter's exit, two opposite bolts every fifth of a second, working their way round the full circle in about 6 seconds. When the ring closes, a horse named **Peter** appears at the exit with a random colour and stats. Every player within 100 blocks sees the title "Peter the horse is here" with the subtitle "Run." in red.
-- **On Bedrock:** the same pair simply produces a baby worm named **Pete**, and the names are matched without caring about capital letters.
+- **On Bedrock:** the same pair simply produces a baby worm named **Pete**.
 
 </details>
 
@@ -92,6 +92,7 @@ See [Recipes](Recipes) for how to make them.
 | 03/10/2026 | Java | Added: Two worms placed in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) |
 | 10/10/2026 | Bedrock | Added: Two worms in a composter with compost breed a new worm, using up one level of compost. The parents then wait 5 minutes before they can breed again. | [Bedrock 3.1.0-beta-4](Bedrock-3.1#310-beta-4) · [`78464becd`](https://github.com/finleyaubin/ExtraBiomes/commit/78464becd) |
 | 25/10/2026 | Java | Changed: The worm breeding easter egg was updated. | [Java 3.20.0-beta-1](Java-3.20#3200-beta-1) |
+| 20/12/2026 | Java | Changed: Capital letters no longer matter when naming a worm for the easter egg. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`b0c2a6002`](https://github.com/finleyaubin/ExtraBiomes/commit/b0c2a6002) |
 
 ---
 _Java Edition. Stats, biomes, drops and weights are read from the mod's files._

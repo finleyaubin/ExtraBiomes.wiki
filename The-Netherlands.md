@@ -111,6 +111,7 @@ See [Windmill](Windmill).
 | 03/10/2026 | Java | Changed: The tulips in The Netherlands are now planted in neat colour stripes, as they are on Bedrock, instead of being scattered at random. | [Java 3.10.0-beta-10](Java-3.10#3100-beta-10) · [`0416f03aa`](https://github.com/finleyaubin/ExtraBiomes/commit/0416f03aa) |
 | 08/10/2026 | Java | Changed: The Netherlands became about seven times more common, so its tulip version now takes the larger share of the mutated and normal Netherlands. | [Java 3.10.0-beta-11](Java-3.10#3100-beta-11) · [`c9e6f82dd`](https://github.com/finleyaubin/ExtraBiomes/commit/c9e6f82dd) |
 | 28/11/2026 | Java | Added: Plains villages can now generate in The Netherlands. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) · [`6f986b9af`](https://github.com/finleyaubin/ExtraBiomes/commit/6f986b9af) |
+| 20/12/2026 | Java | Fixed: Emerald ore generates in The Netherlands. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`296d7c209`](https://github.com/finleyaubin/ExtraBiomes/commit/296d7c209) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

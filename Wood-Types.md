@@ -10,7 +10,7 @@ Each wood type has logs, wood and stripped versions of both, planks, stairs, a s
 <tr><td><a href="Mystic-Wood-Set#mystic-planks"><img src="images/icons/extrabiomes-mystic_planks.png" width="48" alt="Mystic Planks" title="Mystic Planks"></a></td><td><a href="Mystic-Wood-Set"><b>Mystic Wood Set</b></a></td><td align="right">18</td><td>Wood from mystic trees.</td></tr>
 <tr><td><a href="Sky-Wood-Set#sky-planks"><img src="images/icons/extrabiomes-sky_planks.png" width="48" alt="Sky Planks" title="Sky Planks"></a></td><td><a href="Sky-Wood-Set"><b>Sky Wood Set</b></a></td><td align="right">18</td><td>Wood from the sky trees that grow around the Sky City.</td></tr>
 <tr><td><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a></td><td><a href="Gilded-Sky-Wood-Set"><b>Gilded Sky Wood Set</b></a></td><td align="right">16</td><td>A golden variant of sky wood, found in the Sky City.</td></tr>
-<tr><td><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td><a href="Larch-Wood-Set"><b>Larch Wood Set</b></a> <code>Beta</code></td><td align="right">18</td><td>Wood from larch trees.</td></tr>
+<tr><td><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td><a href="Larch-Wood-Set"><b>Larch Wood Set</b></a></td><td align="right">18</td><td>Wood from larch trees.</td></tr>
 </table>
 
 ## In this section
@@ -19,4 +19,4 @@ Each wood type has logs, wood and stripped versions of both, planks, stairs, a s
 - [Mystic Wood Set](Mystic-Wood-Set)
 - [Sky Wood Set](Sky-Wood-Set)
 - [Gilded Sky Wood Set](Gilded-Sky-Wood-Set)
-- [Larch Wood Set](Larch-Wood-Set) `Beta`
+- [Larch Wood Set](Larch-Wood-Set)

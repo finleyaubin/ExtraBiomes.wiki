@@ -6,7 +6,7 @@ Boulders, spires and other rock formations on the surface.
 
 Patches of stone, andesite, diorite, granite, calcite, tuff, cobblestone, mossy cobblestone or blackstone, with pebbles scattered on them.
 
-**Generates in:** [Charred Forest](Charred-Forest), [Deep Dark Forest](Deep-Dark-Forest), [Deep Dark Green](Deep-Dark-Green), [Floating Jungle](Floating-Jungle), [Fungle Jungle](Fungle-Jungle), [Jungle Marsh](Jungle-Marsh), [Jungle Pillars](Jungle-Pillars), [Larch Forest](Larch-Forest) `Beta`, [Lush Mesa](Lush-Mesa), [Lush Mesa Bryce](Lush-Mesa-Bryce), [Moorlands](Moorlands)
+**Generates in:** [Charred Forest](Charred-Forest), [Deep Dark Forest](Deep-Dark-Forest), [Deep Dark Green](Deep-Dark-Green), [Floating Jungle](Floating-Jungle), [Fungle Jungle](Fungle-Jungle), [Jungle Marsh](Jungle-Marsh), [Jungle Pillars](Jungle-Pillars), [Larch Forest](Larch-Forest), [Lush Mesa](Lush-Mesa), [Lush Mesa Bryce](Lush-Mesa-Bryce), [Moorlands](Moorlands)
 
 ### Small pebbles
 
@@ -121,7 +121,7 @@ Short and tall dripstone spikes that rise from packed mud.
 
 Lone boulders left behind by ice. Andesite on the Glacier, and granite, diorite or andesite in the <a href="Larch-Forest">Larch Forest</a>.
 
-**Generates in:** [Glacier](Glacier), [Larch Forest](Larch-Forest) `Beta`
+**Generates in:** [Glacier](Glacier), [Larch Forest](Larch-Forest)
 
 ### Glacier erratic
 
@@ -154,7 +154,7 @@ Seams of gravel running through the ice and snow.
 
 Mossy cobblestone boulders on the forest floor.
 
-**Generates in:** [Larch Forest](Larch-Forest) `Beta`
+**Generates in:** [Larch Forest](Larch-Forest)
 
 ### Mossy rock
 

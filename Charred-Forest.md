@@ -30,12 +30,11 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 
 | Mob | Group size | Weight | Share |
 |---|---:|---:|---:|
-| [Worm](Worm) | 1–3 | 25 | 35.7% |
-| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 17.1% |
-| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 14.3% |
-| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 14.3% |
-| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 11.4% |
-| [Bat](https://minecraft.wiki/w/Bat) | 4 | 5 | 7.1% |
+| [Worm](Worm) | 1–3 | 25 | 38.5% |
+| [Sheep](https://minecraft.wiki/w/Sheep) | 4 | 12 | 18.5% |
+| [Chicken](https://minecraft.wiki/w/Chicken) | 4 | 10 | 15.4% |
+| [Pig](https://minecraft.wiki/w/Pig) | 4 | 10 | 15.4% |
+| [Cow](https://minecraft.wiki/w/Cow) | 4 | 8 | 12.3% |
 
 ### Monster
 
@@ -98,6 +97,7 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_forest`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_warm_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_warm_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 
 ## History
@@ -115,6 +115,7 @@ The Charred Forest is a biome found in warm climates where it was so hot that al
 | 12/10/2026 | Java | Fixed: Charred trees now grow from single saplings; before, saplings planted in the Charred Forest did not grow. | [Java 3.10.0-beta-12](Java-3.10#3100-beta-12) · [`df15ed9b1`](https://github.com/finleyaubin/ExtraBiomes/commit/df15ed9b1) |
 | 13/12/2026 | Java | Changed: The Charred Forest is bigger and easier to find. | [Java 3.20.0-beta-2](Java-3.20#3200-beta-2) |
 | 13/12/2026 | Java | Changed: Cows, pigs and chickens can now spawn with the warm coat here, like the other hot biomes. | [Java 3.20.0-beta-3](Java-3.20#3200-beta-3) |
+| 20/12/2026 | Java | Fixed: Removed extra bat spawning. | [Java 3.20.0-beta-5](Java-3.20#3200-beta-5) · [`296d7c209`](https://github.com/finleyaubin/ExtraBiomes/commit/296d7c209) |
 
 ---
 _Java Edition. Everything below the description is generated from the mod's files._

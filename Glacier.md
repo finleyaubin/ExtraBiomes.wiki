@@ -106,6 +106,7 @@ The glacier is an extremely deep block of ice stretching from the top of the gla
 - [`#minecraft:has_structure/stronghold`](https://minecraft.wiki/w/Stronghold)
 - [`#minecraft:has_structure/trial_chambers`](https://minecraft.wiki/w/Trial_Chambers)
 - [`#minecraft:is_overworld`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
+- [`#minecraft:spawns_cold_variant_farm_animals`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variant_frogs`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_cold_variants_underground`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))
 - [`#minecraft:spawns_snow_foxes`](https://minecraft.wiki/w/Biome_tag_(Java_Edition))

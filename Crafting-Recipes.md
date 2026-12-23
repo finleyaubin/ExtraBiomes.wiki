@@ -1,6 +1,6 @@
 [Recipes](Recipes) › Crafting Recipes
 
-115 recipes. Generated from the mod's files (Java Edition).
+124 recipes. Generated from the mod's files (Java Edition).
 
 ## Bait
 
@@ -214,6 +214,16 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-fence-gate">Sky Fence Gate</a></sub>
 
+## Gilded Sky Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Gilded-Sky-Wood-Set#gilded-sky-hanging-sign"><img src="images/icons/extrabiomes-gilded_sky_hanging_sign.png" width="48" alt="Gilded Sky Hanging Sign" title="Gilded Sky Hanging Sign"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#sky-hanging-sign"><img src="images/icons/extrabiomes-sky_hanging_sign.png" width="48" alt="Sky Hanging Sign" title="Sky Hanging Sign"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td></tr>
+<tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td></tr>
+</table>
+
+<sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-hanging-sign">Sky Hanging Sign</a></sub>
+
 ## Gilded Sky Log
 
 <table>
@@ -234,6 +244,30 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-planks">Sky Planks</a></sub>
 
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-log"><img src="images/icons/extrabiomes-gilded_sky_log.png" width="48" alt="Gilded Sky Log" title="Gilded Sky Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#gilded-sky-log">Gilded Sky Log</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#gilded-sky-wood"><img src="images/icons/extrabiomes-gilded_sky_wood.png" width="48" alt="Gilded Sky Wood" title="Gilded Sky Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#gilded-sky-wood">Gilded Sky Wood</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_log.png" width="48" alt="Stripped Gilded Sky Log" title="Stripped Gilded Sky Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Log</a></sub>
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="Gilded-Sky-Wood-Set#logs-and-wood"><img src="images/icons/extrabiomes-stripped_gilded_sky_wood.png" width="48" alt="Stripped Gilded Sky Wood" title="Stripped Gilded Sky Wood"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Gilded-Sky-Wood-Set#gilded-sky-planks"><img src="images/icons/extrabiomes-gilded_sky_planks.png" width="48" alt="Gilded Sky Planks" title="Gilded Sky Planks"></a> <b>×4</b></td></tr>
+</table>
+
+<sub>Shapeless: 1× <a href="Gilded-Sky-Wood-Set#logs-and-wood">Stripped Gilded Sky Wood</a></sub>
+
 ## Gilded Sky Pressure Plate
 
 <table>
@@ -244,7 +278,7 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> + 1× <a href="Sky-Wood-Set#sky-pressure-plate">Sky Pressure Plate</a></sub>
 
-## Gilded Sky Shelf `Beta`
+## Gilded Sky Shelf
 
 <table>
 <tr><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Gold_Nugget"><img src="images/icons/minecraft-gold_nugget.png" width="48" alt="Gold Nugget" title="Gold Nugget"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Gilded-Sky-Wood-Set#gilded-sky-shelf"><img src="images/icons/extrabiomes-gilded_sky_shelf.png" width="48" alt="Gilded Sky Shelf" title="Gilded Sky Shelf"></a></td></tr>
@@ -323,7 +357,7 @@
 
 <sub>1× <a href="https://minecraft.wiki/w/String">String</a> + 2× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
-## Larch Boat `Beta`
+## Larch Boat
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a></td></tr>
@@ -332,7 +366,7 @@
 
 <sub>5× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Button `Beta`
+## Larch Button
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#larch-button"><img src="images/icons/extrabiomes-larch_button.png" width="48" alt="Larch Button" title="Larch Button"></a></td></tr>
@@ -340,7 +374,7 @@
 
 <sub>Shapeless: 1× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Chest Boat `Beta`
+## Larch Chest Boat
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Chest"><img src="images/icons/minecraft-chest.png" width="48" alt="Chest" title="Chest"></a></td><td align="center" width="80" height="64"><a href="Boats#larch-boat"><img src="images/icons/extrabiomes-larch_boat.png" width="48" alt="Larch Boat" title="Larch Boat"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Boats#larch-chest-boat"><img src="images/icons/extrabiomes-larch_chest_boat.png" width="48" alt="Larch Chest Boat" title="Larch Chest Boat"></a></td></tr>
@@ -348,7 +382,7 @@
 
 <sub>Shapeless: 1× <a href="https://minecraft.wiki/w/Chest">Chest</a> + 1× <a href="Boats#larch-boat">Larch Boat</a></sub>
 
-## Larch Door `Beta`
+## Larch Door
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#larch-door"><img src="images/icons/extrabiomes-larch_door.png" width="48" alt="Larch Door" title="Larch Door"></a> <b>×3</b></td></tr>
@@ -358,7 +392,7 @@
 
 <sub>6× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Fence `Beta`
+## Larch Fence
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#larch-fence"><img src="images/icons/extrabiomes-larch_fence.png" width="48" alt="Larch Fence" title="Larch Fence"></a> <b>×3</b></td></tr>
@@ -367,7 +401,7 @@
 
 <sub>4× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a> + 2× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
-## Larch Fence Gate `Beta`
+## Larch Fence Gate
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Stick"><img src="images/icons/minecraft-stick.png" width="48" alt="Stick" title="Stick"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#larch-fence-gate"><img src="images/icons/extrabiomes-larch_fence_gate.png" width="48" alt="Larch Fence Gate" title="Larch Fence Gate"></a> <b>×3</b></td></tr>
@@ -376,7 +410,17 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Stick">Stick</a> + 2× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Planks `Beta`
+## Larch Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#larch-hanging-sign"><img src="images/icons/extrabiomes-larch_hanging_sign.png" width="48" alt="Larch Hanging Sign" title="Larch Hanging Sign"></a> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td></tr>
+</table>
+
+<sub>2× <a href="https://minecraft.wiki/w/Iron_Chain">Iron Chain</a> + 6× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></sub>
+
+## Larch Planks
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a> <b>×4</b></td></tr>
@@ -402,7 +446,7 @@
 
 <sub>Shapeless: 1× <a href="Larch-Wood-Set#stripped-larch-wood">Stripped Larch Wood</a></sub>
 
-## Larch Pressure Plate `Beta`
+## Larch Pressure Plate
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#larch-pressure-plate"><img src="images/icons/extrabiomes-larch_pressure_plate.png" width="48" alt="Larch Pressure Plate" title="Larch Pressure Plate"></a> <b>×2</b></td></tr>
@@ -410,7 +454,7 @@
 
 <sub>2× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Shelf `Beta`
+## Larch Shelf
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#larch-shelf"><img src="images/icons/extrabiomes-larch_shelf.png" width="48" alt="Larch Shelf" title="Larch Shelf"></a> <b>×6</b></td></tr>
@@ -420,7 +464,7 @@
 
 <sub>6× <a href="Larch-Wood-Set#tree-logs-and-wood">Stripped Larch Log</a></sub>
 
-## Larch Sign `Beta`
+## Larch Sign
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#larch-sign"><img src="images/icons/extrabiomes-larch_sign.png" width="48" alt="Larch Sign" title="Larch Sign"></a> <b>×3</b></td></tr>
@@ -430,7 +474,7 @@
 
 <sub>6× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a> + 1× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
-## Larch Slab `Beta`
+## Larch Slab
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="1">→</td><td align="center" width="100" rowspan="1"><a href="Larch-Wood-Set#larch-slab"><img src="images/icons/extrabiomes-larch_slab.png" width="48" alt="Larch Slab" title="Larch Slab"></a> <b>×6</b></td></tr>
@@ -438,7 +482,7 @@
 
 <sub>3× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Stairs `Beta`
+## Larch Stairs
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Larch-Wood-Set#larch-stairs"><img src="images/icons/extrabiomes-larch_stairs.png" width="48" alt="Larch Stairs" title="Larch Stairs"></a> <b>×4</b></td></tr>
@@ -448,7 +492,7 @@
 
 <sub>6× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Trapdoor `Beta`
+## Larch Trapdoor
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#larch-planks"><img src="images/icons/extrabiomes-larch_planks.png" width="48" alt="Larch Planks" title="Larch Planks"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#larch-trapdoor"><img src="images/icons/extrabiomes-larch_trapdoor.png" width="48" alt="Larch Trapdoor" title="Larch Trapdoor"></a> <b>×2</b></td></tr>
@@ -457,7 +501,7 @@
 
 <sub>6× <a href="Larch-Wood-Set#larch-planks">Larch Planks</a></sub>
 
-## Larch Wood `Beta`
+## Larch Wood
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-larch_log.png" width="48" alt="Larch Log" title="Larch Log"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#larch-wood"><img src="images/icons/extrabiomes-larch_wood.png" width="48" alt="Larch Wood" title="Larch Wood"></a> <b>×3</b></td></tr>
@@ -536,6 +580,16 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Stick">Stick</a> + 2× <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a></sub>
 
+## Mystic Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Mystic-Wood-Set#mystic-hanging-sign"><img src="images/icons/extrabiomes-mystic_hanging_sign.png" width="48" alt="Mystic Hanging Sign" title="Mystic Hanging Sign"></a> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td></tr>
+</table>
+
+<sub>2× <a href="https://minecraft.wiki/w/Iron_Chain">Iron Chain</a> + 6× <a href="Mystic-Wood-Set#tree-logs-and-wood">Stripped Mystic Log</a></sub>
+
 ## Mystic Planks
 
 <table>
@@ -570,7 +624,7 @@
 
 <sub>2× <a href="Mystic-Wood-Set#mystic-planks">Mystic Planks</a></sub>
 
-## Mystic Shelf `Beta`
+## Mystic Shelf
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="80" height="64"><a href="Mystic-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_mystic_log.png" width="48" alt="Stripped Mystic Log" title="Stripped Mystic Log"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Mystic-Wood-Set#mystic-shelf"><img src="images/icons/extrabiomes-mystic_shelf.png" width="48" alt="Mystic Shelf" title="Mystic Shelf"></a> <b>×6</b></td></tr>
@@ -689,6 +743,16 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Stick">Stick</a> + 2× <a href="Palm-Wood-Set#palm-planks">Palm Planks</a></sub>
 
+## Palm Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Palm-Wood-Set#palm-hanging-sign"><img src="images/icons/extrabiomes-palm_hanging_sign.png" width="48" alt="Palm Hanging Sign" title="Palm Hanging Sign"></a> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td></tr>
+</table>
+
+<sub>2× <a href="https://minecraft.wiki/w/Iron_Chain">Iron Chain</a> + 6× <a href="Palm-Wood-Set#tree-logs-and-wood">Stripped Palm Log</a></sub>
+
 ## Palm Planks
 
 <table>
@@ -723,7 +787,7 @@
 
 <sub>2× <a href="Palm-Wood-Set#palm-planks">Palm Planks</a></sub>
 
-## Palm Shelf `Beta`
+## Palm Shelf
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="80" height="64"><a href="Palm-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_palm_log.png" width="48" alt="Stripped Palm Log" title="Stripped Palm Log"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Palm-Wood-Set#palm-shelf"><img src="images/icons/extrabiomes-palm_shelf.png" width="48" alt="Palm Shelf" title="Palm Shelf"></a> <b>×6</b></td></tr>
@@ -840,6 +904,16 @@
 
 <sub>4× <a href="https://minecraft.wiki/w/Stick">Stick</a> + 2× <a href="Sky-Wood-Set#sky-planks">Sky Planks</a></sub>
 
+## Sky Hanging Sign
+
+<table>
+<tr><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="80" height="64">&nbsp;</td><td align="center" width="80" height="64"><a href="https://minecraft.wiki/w/Iron_Chain"><img src="images/icons/minecraft-iron_chain.png" width="48" alt="Iron Chain" title="Iron Chain"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Sky-Wood-Set#sky-hanging-sign"><img src="images/icons/extrabiomes-sky_hanging_sign.png" width="48" alt="Sky Hanging Sign" title="Sky Hanging Sign"></a> <b>×6</b></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td></tr>
+<tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td></tr>
+</table>
+
+<sub>2× <a href="https://minecraft.wiki/w/Iron_Chain">Iron Chain</a> + 6× <a href="Sky-Wood-Set#tree-logs-and-wood">Stripped Sky Log</a></sub>
+
 ## Sky Planks
 
 <table>
@@ -874,7 +948,7 @@
 
 <sub>2× <a href="Sky-Wood-Set#sky-planks">Sky Planks</a></sub>
 
-## Sky Shelf `Beta`
+## Sky Shelf
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="80" height="64"><a href="Sky-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_sky_log.png" width="48" alt="Stripped Sky Log" title="Stripped Sky Log"></a></td><td align="center" width="40" rowspan="3">→</td><td align="center" width="100" rowspan="3"><a href="Sky-Wood-Set#sky-shelf"><img src="images/icons/extrabiomes-sky_shelf.png" width="48" alt="Sky Shelf" title="Sky Shelf"></a> <b>×6</b></td></tr>
@@ -966,7 +1040,7 @@
 
 <sub>9× <a href="https://minecraft.wiki/w/Stick">Stick</a></sub>
 
-## Stripped Larch Wood `Beta`
+## Stripped Larch Wood
 
 <table>
 <tr><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="80" height="64"><a href="Larch-Wood-Set#tree-logs-and-wood"><img src="images/icons/extrabiomes-stripped_larch_log.png" width="48" alt="Stripped Larch Log" title="Stripped Larch Log"></a></td><td align="center" width="40" rowspan="2">→</td><td align="center" width="100" rowspan="2"><a href="Larch-Wood-Set#stripped-larch-wood"><img src="images/icons/extrabiomes-stripped_larch_wood.png" width="48" alt="Stripped Larch Wood" title="Stripped Larch Wood"></a> <b>×3</b></td></tr>
